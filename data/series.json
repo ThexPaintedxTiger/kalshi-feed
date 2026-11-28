@@ -2673,6 +2673,24 @@
   "KXNCAAFBIG12WINS": "Sports",
   "KXNCAAFACCWINS": "Sports",
   "KXNCAAFAACQUAL": "Sports",
-  "KXNLLGAME": "Sports"
+  "KXNLLGAME": "Sports",
+  "KXLIGAMXADVANCE": "Sports",
+  "KXRTTV": "Entertainment",
+  "KXRAINCMHM": "Climate and Weather",
+  "KXCONMEBOLLIB1HTOTAL": "Sports",
+  "KXCONMEBOLLIB1HSPREAD": "Sports",
+  "KXCONMEBOLLIB1HBTTS": "Sports",
+  "KXCONMEBOLLIB1H": "Sports",
+  "KXFRA14MATCH": "Sports",
+  "KXHSINCHUCITYMAYOR": "Elections",
+  "KXKEELUNGMAYOR": "Elections",
+  "KXMACBOOKPRICE": "Financials",
+  "KXGADATACENTERS": "Science and Technology",
+  "KXTAIPEIMAYOR": "Elections",
+  "KXVICTORIANSTATE": "Elections",
+  "KXTAICHUNGMAYOR": "Elections",
+  "KXTAIPEIMAYORMOVD": "Elections",
+  "KXTAIPEIMAYORCOMBO": "Elections",
+  "KXNEWTAIPEIMAYOR": "Elections"
  }
 }
