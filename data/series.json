@@ -3049,6 +3049,21 @@
   "KXTOPSONGSPOTIFY": "Entertainment",
   "KXTOPARTISTRUNNERUP": "Entertainment",
   "KXTOPALBUMSPOTIFY": "Entertainment",
-  "KXTOPARTIST": "Entertainment"
+  "KXTOPARTIST": "Entertainment",
+  "KXUPFDEFINITION": "Politics",
+  "KXFIVE": "Financials",
+  "KXSIENNAMSRP": "Economics",
+  "KXSNOWFLAKE": "Financials",
+  "KXCRMREV": "Financials",
+  "KXCRMEPS": "Financials",
+  "KXGRECUPGAME": "Sports",
+  "KXGRECUPSPREAD": "Sports",
+  "KXGRECUPTOTAL": "Sports",
+  "KXGRECUPBTTS": "Sports",
+  "KXEARNINGSMENTIONCBRL": "Mentions",
+  "KXTOPALBUMRUNNERUPUSA": "Entertainment",
+  "KXBRICS": "Politics",
+  "KXEFTA2SENATE": "Politics",
+  "KXEARNINGSMENTIONM": "Mentions"
  }
 }
