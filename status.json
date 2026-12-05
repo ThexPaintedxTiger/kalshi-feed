@@ -1,0 +1,121 @@
+{
+ "updated": "2026-12-05T22:43:48.471Z",
+ "trade": {
+  "answer": "No — don't trade real money yet",
+  "tone": "bad",
+  "why": "Nothing beats the market. 3644 live markets resolved; the market's own Brier is 0.1415. Best so far: nn -0.0001 Brier vs market (not significant). Missing evidence: a model whose peeking-safe range stays below zero on 100+ live markets (3644 resolved so far, 1780 events) with picks profitable after fees over 100+ picks.",
+  "next": "Let it keep collecting. The answer changes automatically when a strategy reaches SUCCESS on the live record."
+ },
+ "learning": [
+  "Live record: 3644 of 3668 predictions resolved so far (1780 separate events).",
+  "longshot: retired — 2026-11-10: FAILURE_RETIRE (no measurable edge after 832 resolved; backtest 1334, no difference). Owner approved.",
+  "memory: retired — 2026-11-12: turned off (config v10). 1,164 resolved live markets: Brier vs market +0.0031 (worse), no pick edge. memory.mjs stays as a feature source for the models.",
+  "nn: no edge — needs: whole peeking-safe range below 0 (upper end now +0.0169); 75 more picks; picks' P&L range above 0 (lower end now -1.07)",
+  "crypto_fair: no edge — needs: whole peeking-safe range below 0 (upper end now +0.0621); picks' P&L range above 0 (lower end now -0.1497)",
+  "weather_nws: retired — 2026-11-12: turned OFF (config v10), not retired. +0.335 Brier vs market, 4/30 paper wins: it read one NWS airport station while Kalshi settles on a Synoptic Data metro index. Comes back only after a rebuild against the settlement methodology passes its regression test.",
+  "ensemble: no edge — needs: whole peeking-safe range below 0 (upper end now +0.004); 83 more picks; picks' P&L range above 0 (lower end now -1.07)",
+  "calib: no edge — needs: whole peeking-safe range below 0 (upper end now +0.0042); 96 more picks; picks' P&L range above 0 (lower end now -1.07)",
+  "ladder: no edge — needs: whole peeking-safe range below 0 (upper end now +0.0525); 80 more picks; picks' P&L range above 0 (lower end now -1.07)",
+  "weather_idx: off track — needs: whole peeking-safe range below 0 (upper end now +0.3974); picks' P&L range above 0 (lower end now -0.3269)",
+  "llm: insufficient — needs: 100 more resolved markets; whole peeking-safe range below 0; 100 more picks; picks' P&L range above 0",
+  "Neural network: tested on 10014 past markets it never saw → worse than market (out-of-sample) (Brier 0.1776 vs market 0.1775).",
+  "Training history: 93 runs; data grew 736 → 12518 markets; gap vs market 0.0014 → 0.0002 (below 0 = better than market).",
+  "Network learning check: gap vs market by amount of training data 2504→+0, 5008→+0.0007, 7512→+0.0001, 10016→+0 (shrinking = learning; ~0 = copying the market).",
+  "Backtest: 9942 past markets scored.",
+  "Network data: 3180 live + 9338 backtest markets — it reads the whole history, nothing is dropped."
+ ],
+ "watchlist": [
+  {
+   "title": "Indiana wins by over 14.5 points",
+   "cat": "Sports",
+   "resolvesAt": "2026-12-06T04:00:00.000Z",
+   "predictor": "ladder",
+   "status": "NO_EDGE",
+   "side": "no",
+   "price": 0.53,
+   "ev": 0.1141,
+   "url": "https://kalshi.com/markets/kxncaafspread"
+  }
+ ],
+ "checks": [
+  {
+   "name": "Pipeline ran recently",
+   "ok": true,
+   "detail": "last scan 3 min ago (cloud)"
+  },
+  {
+   "name": "Scans on schedule (every 10 min)",
+   "ok": false,
+   "detail": "1 scans in the last 3 h (expect ~18)"
+  },
+  {
+   "name": "Live daemon heartbeat",
+   "ok": false,
+   "detail": "no heartbeat (daemon not running; cloud fallback only)"
+  },
+  {
+   "name": "New predictions are being logged",
+   "ok": true,
+   "detail": "10 logged in the last hour"
+  },
+  {
+   "name": "Outcomes are being collected",
+   "ok": true,
+   "detail": "4292/4300 predictions due >24 h ago have an official result; 2 newer ones awaiting Kalshi's settlement"
+  },
+  {
+   "name": "Scorecard matches the logs",
+   "ok": true,
+   "detail": "scorecard counts 3668, log has 3668 (+760 shadow rows scored separately)"
+  },
+  {
+   "name": "Leakage eval is 0 (no future data in predictions or training)",
+   "ok": true,
+   "detail": "0 violations across 7 checks"
+  },
+  {
+   "name": "No duplicate predictions",
+   "ok": true,
+   "detail": "7 repeat rows ignored (first logged row counts)"
+  },
+  {
+   "name": "Backtest sample unbiased",
+   "ok": true,
+   "detail": "YES 0.4658 vs price 0.4709"
+  },
+  {
+   "name": "Network checked in the last 2 h",
+   "ok": true,
+   "detail": "trained 3 min ago on 12518 markets"
+  },
+  {
+   "name": "Bet-size safety held (≤5% per bet)",
+   "ok": true,
+   "detail": "largest bet 4.9324%"
+  },
+  {
+   "name": "Paper money adds up",
+   "ok": true,
+   "detail": "14 portfolios checked"
+  },
+  {
+   "name": "Outside data: Coinbase crypto agent",
+   "ok": true,
+   "detail": "0/0 markets got an outside estimate, 3 min ago"
+  },
+  {
+   "name": "Outside data: weather agent",
+   "ok": true,
+   "detail": "0/0 markets got an outside estimate, 3 min ago"
+  },
+  {
+   "name": "Storage has room (archive + limits)",
+   "ok": true,
+   "detail": "5.2734 MB in GitHub · 0 files archived"
+  }
+ ],
+ "problems": 2,
+ "needs": [
+  "The live daemon isn't running on your computer. Start it with start.sh (Mac/Linux) or start.cmd (Windows); see docs/manual.md. Until then only the 10-minute cloud fallback runs."
+ ]
+}

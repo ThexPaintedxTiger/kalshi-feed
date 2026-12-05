@@ -1,0 +1,191 @@
+{
+ "at": "2026-12-05T22:43:48.468Z",
+ "health": null,
+ "source": "cloud fallback (prices as logged, not live)",
+ "markets": [
+  {
+   "k": "KXNCAAFGAME-26DEC05TEXUGA-TEX",
+   "title": "Texas wins",
+   "cat": "Sports",
+   "event": "KXNCAAFGAME-26DEC05TEXUGA",
+   "res": "2026-12-06T00:00:00.000Z",
+   "logged": true,
+   "b": 0.07,
+   "a": 0.08,
+   "mid": 0.075,
+   "est": {
+    "market": 0.075,
+    "ensemble": 0.069,
+    "calib": 0.0735,
+    "nn": 0.075
+   },
+   "synced": false
+  },
+  {
+   "k": "KXNCAAFGAME-26DEC05INDUCLA-UCLA",
+   "title": "UCLA wins",
+   "cat": "Sports",
+   "event": "KXNCAAFGAME-26DEC05INDUCLA",
+   "res": "2026-12-06T04:00:00.000Z",
+   "logged": true,
+   "b": 0.14,
+   "a": 0.15,
+   "mid": 0.145,
+   "est": {
+    "market": 0.145,
+    "ensemble": 0.1369,
+    "calib": 0.1445,
+    "nn": 0.145
+   },
+   "synced": false
+  },
+  {
+   "k": "KXNCAAMBGAME-26DEC05ORUARK-ORU",
+   "title": "Oral Roberts wins",
+   "cat": "Sports",
+   "event": "KXNCAAMBGAME-26DEC05ORUARK",
+   "res": "2026-12-06T00:00:00.000Z",
+   "logged": true,
+   "b": 0.11,
+   "a": 0.12,
+   "mid": 0.115,
+   "est": {
+    "market": 0.115,
+    "ensemble": 0.1077,
+    "calib": 0.1081,
+    "nn": 0.115
+   },
+   "synced": false
+  },
+  {
+   "k": "KXNCAAFSPREAD-26DEC05INDUCLA-IND15",
+   "title": "Indiana wins by over 14.5 points",
+   "cat": "Sports",
+   "event": "KXNCAAFSPREAD-26DEC05INDUCLA",
+   "res": "2026-12-06T04:00:00.000Z",
+   "logged": true,
+   "b": 0.47,
+   "a": 0.48,
+   "mid": 0.475,
+   "est": {
+    "market": 0.475,
+    "ladder": 0.3359,
+    "ensemble": 0.4713,
+    "calib": 0.487,
+    "nn": 0.475
+   },
+   "synced": false
+  },
+  {
+   "k": "KXNCAAFGAME-26DEC05MONTTARL-MONT",
+   "title": "Montana wins",
+   "cat": "Sports",
+   "event": "KXNCAAFGAME-26DEC05MONTTARL",
+   "res": "2026-12-06T00:00:00.000Z",
+   "logged": true,
+   "b": 0.09,
+   "a": 0.1,
+   "mid": 0.095,
+   "est": {
+    "market": 0.095,
+    "ensemble": 0.0884,
+    "calib": 0.0841,
+    "nn": 0.095
+   },
+   "synced": false
+  },
+  {
+   "k": "KXPGATOUR-HEWC26-SSCH",
+   "title": "Hero World Challenge: Scottie Scheffler wins",
+   "cat": "Sports",
+   "event": "KXPGATOUR-HEWC26",
+   "res": "2026-12-06T00:00:00.000Z",
+   "logged": true,
+   "b": 0.38,
+   "a": 0.39,
+   "mid": 0.385,
+   "est": {
+    "market": 0.385,
+    "ensemble": 0.3788,
+    "calib": 0.393,
+    "nn": 0.385
+   },
+   "synced": false
+  },
+  {
+   "k": "KXNBAGAME-26DEC05BOSDET-BOS",
+   "title": "Boston wins",
+   "cat": "Sports",
+   "event": "KXNBAGAME-26DEC05BOSDET",
+   "res": "2026-12-06T03:30:00.000Z",
+   "logged": true,
+   "b": 0.65,
+   "a": 0.66,
+   "mid": 0.655,
+   "est": {
+    "market": 0.655,
+    "ensemble": 0.6571,
+    "calib": 0.6599,
+    "nn": 0.655
+   },
+   "synced": false
+  },
+  {
+   "k": "KXNCAAFSPREAD-26DEC05TEXUGA-UGA22",
+   "title": "Georgia wins by over 21.5 points",
+   "cat": "Sports",
+   "event": "KXNCAAFSPREAD-26DEC05TEXUGA",
+   "res": "2026-12-06T00:00:00.000Z",
+   "logged": true,
+   "b": 0.49,
+   "a": 0.5,
+   "mid": 0.495,
+   "est": {
+    "market": 0.495,
+    "ladder": 0.495,
+    "ensemble": 0.4922,
+    "calib": 0.4944,
+    "nn": 0.495
+   },
+   "synced": false
+  },
+  {
+   "k": "KXNCAAFTOTAL-26DEC05TEXUGA-49",
+   "title": "Full Game: Over 48.5 points scored",
+   "cat": "Sports",
+   "event": "KXNCAAFTOTAL-26DEC05TEXUGA",
+   "res": "2026-12-06T00:00:00.000Z",
+   "logged": true,
+   "b": 0.55,
+   "a": 0.56,
+   "mid": 0.555,
+   "est": {
+    "market": 0.555,
+    "ladder": 0.555,
+    "ensemble": 0.5542,
+    "calib": 0.553,
+    "nn": 0.555
+   },
+   "synced": false
+  },
+  {
+   "k": "KXNCAAFTEAMTOTAL-26DEC05TEXUGA-TEX14",
+   "title": "Texas over 13.5 points scored",
+   "cat": "Sports",
+   "event": "KXNCAAFTEAMTOTAL-26DEC05TEXUGA",
+   "res": "2026-12-06T00:00:00.000Z",
+   "logged": true,
+   "b": 0.48,
+   "a": 0.49,
+   "mid": 0.485,
+   "est": {
+    "market": 0.485,
+    "ladder": 0.485,
+    "ensemble": 0.4823,
+    "calib": 0.4669,
+    "nn": 0.485
+   },
+   "synced": false
+  }
+ ]
+}

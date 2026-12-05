@@ -1,0 +1,998 @@
+{
+ "updated": "2026-12-05T22:43:46.620Z",
+ "note": "Simulation only. Brier/log loss: lower is better. brierVsMarket < 0 means better than the market price. Intervals are 95%, counted per event. No edge is claimed below 100 resolved predictions.",
+ "predictions": 3668,
+ "resolved": 3644,
+ "excludedLeakage": 0,
+ "events": 1780,
+ "predictors": {
+  "market": {
+   "n": 3644,
+   "brier": {
+    "mean": 0.1365,
+    "lo": 0.129,
+    "hi": 0.144,
+    "events": 1780
+   },
+   "logLoss": {
+    "mean": 0.4214,
+    "lo": 0.4014,
+    "hi": 0.4413,
+    "events": 1780
+   },
+   "brierVsMarket": {
+    "mean": 0,
+    "lo": 0,
+    "hi": 0,
+    "events": 1780
+   },
+   "verdict": "baseline",
+   "picks": {
+    "n": 0,
+    "wins": 0,
+    "pnlPerContract": {
+     "mean": null,
+     "lo": null,
+     "hi": null,
+     "events": 0
+    },
+    "totalPnl": 0,
+    "profitable": false
+   },
+   "calibration": [
+    {
+     "bin": "0-10%",
+     "n": 761,
+     "avgP": 0.0533,
+     "hitRate": 0.042
+    },
+    {
+     "bin": "10-20%",
+     "n": 398,
+     "avgP": 0.1462,
+     "hitRate": 0.1332
+    },
+    {
+     "bin": "20-30%",
+     "n": 366,
+     "avgP": 0.2443,
+     "hitRate": 0.2186
+    },
+    {
+     "bin": "30-40%",
+     "n": 290,
+     "avgP": 0.3484,
+     "hitRate": 0.3379
+    },
+    {
+     "bin": "40-50%",
+     "n": 361,
+     "avgP": 0.4465,
+     "hitRate": 0.4044
+    },
+    {
+     "bin": "50-60%",
+     "n": 327,
+     "avgP": 0.5415,
+     "hitRate": 0.5229
+    },
+    {
+     "bin": "60-70%",
+     "n": 232,
+     "avgP": 0.6436,
+     "hitRate": 0.6207
+    },
+    {
+     "bin": "70-80%",
+     "n": 232,
+     "avgP": 0.7478,
+     "hitRate": 0.7629
+    },
+    {
+     "bin": "80-90%",
+     "n": 223,
+     "avgP": 0.8515,
+     "hitRate": 0.8206
+    },
+    {
+     "bin": "90-100%",
+     "n": 454,
+     "avgP": 0.9438,
+     "hitRate": 0.967
+    }
+   ]
+  },
+  "longshot": {
+   "n": 1015,
+   "brier": {
+    "mean": 0.1609,
+    "lo": 0.142,
+    "hi": 0.1798,
+    "events": 348
+   },
+   "logLoss": {
+    "mean": 0.4865,
+    "lo": 0.4349,
+    "hi": 0.5382,
+    "events": 348
+   },
+   "brierVsMarket": {
+    "mean": 0.0004,
+    "lo": -0.0006,
+    "hi": 0.0014,
+    "events": 348
+   },
+   "verdict": "no measurable difference",
+   "picks": {
+    "n": 0,
+    "wins": 0,
+    "pnlPerContract": {
+     "mean": null,
+     "lo": null,
+     "hi": null,
+     "events": 0
+    },
+    "totalPnl": 0,
+    "profitable": false
+   },
+   "calibration": [
+    {
+     "bin": "0-10%",
+     "n": 197,
+     "avgP": 0.051,
+     "hitRate": 0.0508
+    },
+    {
+     "bin": "10-20%",
+     "n": 118,
+     "avgP": 0.1403,
+     "hitRate": 0.178
+    },
+    {
+     "bin": "20-30%",
+     "n": 92,
+     "avgP": 0.2466,
+     "hitRate": 0.2935
+    },
+    {
+     "bin": "30-40%",
+     "n": 74,
+     "avgP": 0.3584,
+     "hitRate": 0.4595
+    },
+    {
+     "bin": "40-50%",
+     "n": 101,
+     "avgP": 0.4505,
+     "hitRate": 0.4752
+    },
+    {
+     "bin": "50-60%",
+     "n": 100,
+     "avgP": 0.5463,
+     "hitRate": 0.67
+    },
+    {
+     "bin": "60-70%",
+     "n": 68,
+     "avgP": 0.6404,
+     "hitRate": 0.7353
+    },
+    {
+     "bin": "70-80%",
+     "n": 65,
+     "avgP": 0.7514,
+     "hitRate": 0.7538
+    },
+    {
+     "bin": "80-90%",
+     "n": 80,
+     "avgP": 0.8514,
+     "hitRate": 0.825
+    },
+    {
+     "bin": "90-100%",
+     "n": 120,
+     "avgP": 0.9507,
+     "hitRate": 0.9417
+    }
+   ]
+  },
+  "memory": {
+   "n": 841,
+   "brier": {
+    "mean": 0.1399,
+    "lo": 0.1199,
+    "hi": 0.1599,
+    "events": 281
+   },
+   "logLoss": {
+    "mean": 0.4309,
+    "lo": 0.3739,
+    "hi": 0.4879,
+    "events": 281
+   },
+   "brierVsMarket": {
+    "mean": 0.0023,
+    "lo": -0.001,
+    "hi": 0.0057,
+    "events": 281
+   },
+   "verdict": "no measurable difference",
+   "picks": {
+    "n": 125,
+    "wins": 52,
+    "pnlPerContract": {
+     "mean": -0.0258,
+     "lo": -0.1215,
+     "hi": 0.0699,
+     "events": 52
+    },
+    "totalPnl": -11.62,
+    "profitable": false
+   },
+   "calibration": [
+    {
+     "bin": "0-10%",
+     "n": 190,
+     "avgP": 0.0495,
+     "hitRate": 0.0368
+    },
+    {
+     "bin": "10-20%",
+     "n": 94,
+     "avgP": 0.1484,
+     "hitRate": 0.1596
+    },
+    {
+     "bin": "20-30%",
+     "n": 90,
+     "avgP": 0.2479,
+     "hitRate": 0.2889
+    },
+    {
+     "bin": "30-40%",
+     "n": 51,
+     "avgP": 0.3498,
+     "hitRate": 0.451
+    },
+    {
+     "bin": "40-50%",
+     "n": 69,
+     "avgP": 0.4451,
+     "hitRate": 0.5507
+    },
+    {
+     "bin": "50-60%",
+     "n": 48,
+     "avgP": 0.5532,
+     "hitRate": 0.6042
+    },
+    {
+     "bin": "60-70%",
+     "n": 47,
+     "avgP": 0.6372,
+     "hitRate": 0.6809
+    },
+    {
+     "bin": "70-80%",
+     "n": 41,
+     "avgP": 0.7468,
+     "hitRate": 0.8049
+    },
+    {
+     "bin": "80-90%",
+     "n": 66,
+     "avgP": 0.8527,
+     "hitRate": 0.7576
+    },
+    {
+     "bin": "90-100%",
+     "n": 145,
+     "avgP": 0.9486,
+     "hitRate": 0.9793
+    }
+   ]
+  },
+  "nn": {
+   "n": 2949,
+   "brier": {
+    "mean": 0.1304,
+    "lo": 0.1224,
+    "hi": 0.1383,
+    "events": 1540
+   },
+   "logLoss": {
+    "mean": 0.4049,
+    "lo": 0.3837,
+    "hi": 0.4261,
+    "events": 1540
+   },
+   "brierVsMarket": {
+    "mean": -0.0001,
+    "lo": -0.0003,
+    "hi": 0.0002,
+    "events": 1540
+   },
+   "verdict": "no measurable difference",
+   "picks": {
+    "n": 25,
+    "wins": 19,
+    "pnlPerContract": {
+     "mean": 0.2767,
+     "lo": 0.062,
+     "hi": 0.4914,
+     "events": 8
+    },
+    "totalPnl": 5.82,
+    "profitable": false
+   },
+   "calibration": [
+    {
+     "bin": "0-10%",
+     "n": 677,
+     "avgP": 0.0526,
+     "hitRate": 0.0414
+    },
+    {
+     "bin": "10-20%",
+     "n": 318,
+     "avgP": 0.1508,
+     "hitRate": 0.1321
+    },
+    {
+     "bin": "20-30%",
+     "n": 290,
+     "avgP": 0.245,
+     "hitRate": 0.2172
+    },
+    {
+     "bin": "30-40%",
+     "n": 241,
+     "avgP": 0.3483,
+     "hitRate": 0.332
+    },
+    {
+     "bin": "40-50%",
+     "n": 265,
+     "avgP": 0.4482,
+     "hitRate": 0.3736
+    },
+    {
+     "bin": "50-60%",
+     "n": 239,
+     "avgP": 0.5433,
+     "hitRate": 0.477
+    },
+    {
+     "bin": "60-70%",
+     "n": 177,
+     "avgP": 0.6488,
+     "hitRate": 0.5819
+    },
+    {
+     "bin": "70-80%",
+     "n": 178,
+     "avgP": 0.7484,
+     "hitRate": 0.7753
+    },
+    {
+     "bin": "80-90%",
+     "n": 174,
+     "avgP": 0.8526,
+     "hitRate": 0.8103
+    },
+    {
+     "bin": "90-100%",
+     "n": 390,
+     "avgP": 0.9448,
+     "hitRate": 0.9692
+    }
+   ]
+  },
+  "crypto_fair": {
+   "n": 876,
+   "brier": {
+    "mean": 0.1716,
+    "lo": 0.1587,
+    "hi": 0.1844,
+    "events": 444
+   },
+   "logLoss": {
+    "mean": 0.5167,
+    "lo": 0.4849,
+    "hi": 0.5485,
+    "events": 444
+   },
+   "brierVsMarket": {
+    "mean": 0.003,
+    "lo": -0.0009,
+    "hi": 0.007,
+    "events": 444
+   },
+   "verdict": "no measurable difference",
+   "picks": {
+    "n": 313,
+    "wins": 128,
+    "pnlPerContract": {
+     "mean": -0.0035,
+     "lo": -0.0539,
+     "hi": 0.0469,
+     "events": 230
+    },
+    "totalPnl": -5.32,
+    "profitable": false
+   },
+   "calibration": [
+    {
+     "bin": "0-10%",
+     "n": 86,
+     "avgP": 0.0571,
+     "hitRate": 0.0581
+    },
+    {
+     "bin": "10-20%",
+     "n": 173,
+     "avgP": 0.1557,
+     "hitRate": 0.1965
+    },
+    {
+     "bin": "20-30%",
+     "n": 122,
+     "avgP": 0.2467,
+     "hitRate": 0.2131
+    },
+    {
+     "bin": "30-40%",
+     "n": 94,
+     "avgP": 0.3501,
+     "hitRate": 0.2979
+    },
+    {
+     "bin": "40-50%",
+     "n": 111,
+     "avgP": 0.4511,
+     "hitRate": 0.2703
+    },
+    {
+     "bin": "50-60%",
+     "n": 97,
+     "avgP": 0.5459,
+     "hitRate": 0.4742
+    },
+    {
+     "bin": "60-70%",
+     "n": 89,
+     "avgP": 0.6471,
+     "hitRate": 0.6404
+    },
+    {
+     "bin": "70-80%",
+     "n": 47,
+     "avgP": 0.7492,
+     "hitRate": 0.7447
+    },
+    {
+     "bin": "80-90%",
+     "n": 36,
+     "avgP": 0.8418,
+     "hitRate": 0.9167
+    },
+    {
+     "bin": "90-100%",
+     "n": 21,
+     "avgP": 0.9462,
+     "hitRate": 1
+    }
+   ]
+  },
+  "weather_nws": {
+   "n": 56,
+   "brier": {
+    "mean": 0.3954,
+    "lo": 0.2652,
+    "hi": 0.5256,
+    "events": 24
+   },
+   "logLoss": {
+    "mean": 1.6014,
+    "lo": 0.9898,
+    "hi": 2.2131,
+    "events": 24
+   },
+   "brierVsMarket": {
+    "mean": 0.2571,
+    "lo": 0.1245,
+    "hi": 0.3898,
+    "events": 24
+   },
+   "verdict": "worse than market (Brier)",
+   "picks": {
+    "n": 47,
+    "wins": 14,
+    "pnlPerContract": {
+     "mean": -0.0722,
+     "lo": -0.217,
+     "hi": 0.0727,
+     "events": 24
+    },
+    "totalPnl": -2.55,
+    "profitable": false
+   },
+   "calibration": [
+    {
+     "bin": "0-10%",
+     "n": 8,
+     "avgP": 0.0319,
+     "hitRate": 0.25
+    },
+    {
+     "bin": "10-20%",
+     "n": 1,
+     "avgP": 0.128,
+     "hitRate": 0
+    },
+    {
+     "bin": "30-40%",
+     "n": 3,
+     "avgP": 0.3514,
+     "hitRate": 0.3333
+    },
+    {
+     "bin": "40-50%",
+     "n": 3,
+     "avgP": 0.4362,
+     "hitRate": 0
+    },
+    {
+     "bin": "60-70%",
+     "n": 2,
+     "avgP": 0.6945,
+     "hitRate": 0.5
+    },
+    {
+     "bin": "70-80%",
+     "n": 5,
+     "avgP": 0.7504,
+     "hitRate": 0.6
+    },
+    {
+     "bin": "80-90%",
+     "n": 3,
+     "avgP": 0.852,
+     "hitRate": 0.3333
+    },
+    {
+     "bin": "90-100%",
+     "n": 31,
+     "avgP": 0.9867,
+     "hitRate": 0.4839
+    }
+   ]
+  },
+  "ensemble": {
+   "n": 2179,
+   "brier": {
+    "mean": 0.1327,
+    "lo": 0.1237,
+    "hi": 0.1416,
+    "events": 1303
+   },
+   "logLoss": {
+    "mean": 0.4113,
+    "lo": 0.3869,
+    "hi": 0.4357,
+    "events": 1303
+   },
+   "brierVsMarket": {
+    "mean": -0.0001,
+    "lo": -0.0005,
+    "hi": 0.0004,
+    "events": 1303
+   },
+   "verdict": "no measurable difference",
+   "picks": {
+    "n": 17,
+    "wins": 9,
+    "pnlPerContract": {
+     "mean": -0.1314,
+     "lo": -0.3618,
+     "hi": 0.099,
+     "events": 14
+    },
+    "totalPnl": -2.04,
+    "profitable": false
+   },
+   "calibration": [
+    {
+     "bin": "0-10%",
+     "n": 488,
+     "avgP": 0.0476,
+     "hitRate": 0.0451
+    },
+    {
+     "bin": "10-20%",
+     "n": 257,
+     "avgP": 0.1503,
+     "hitRate": 0.1245
+    },
+    {
+     "bin": "20-30%",
+     "n": 211,
+     "avgP": 0.2444,
+     "hitRate": 0.2464
+    },
+    {
+     "bin": "30-40%",
+     "n": 181,
+     "avgP": 0.3505,
+     "hitRate": 0.3204
+    },
+    {
+     "bin": "40-50%",
+     "n": 211,
+     "avgP": 0.4485,
+     "hitRate": 0.346
+    },
+    {
+     "bin": "50-60%",
+     "n": 192,
+     "avgP": 0.5425,
+     "hitRate": 0.4479
+    },
+    {
+     "bin": "60-70%",
+     "n": 133,
+     "avgP": 0.6501,
+     "hitRate": 0.6241
+    },
+    {
+     "bin": "70-80%",
+     "n": 133,
+     "avgP": 0.7482,
+     "hitRate": 0.7068
+    },
+    {
+     "bin": "80-90%",
+     "n": 116,
+     "avgP": 0.8525,
+     "hitRate": 0.8276
+    },
+    {
+     "bin": "90-100%",
+     "n": 257,
+     "avgP": 0.9485,
+     "hitRate": 0.965
+    }
+   ]
+  },
+  "calib": {
+   "n": 2179,
+   "brier": {
+    "mean": 0.1329,
+    "lo": 0.124,
+    "hi": 0.1419,
+    "events": 1303
+   },
+   "logLoss": {
+    "mean": 0.4122,
+    "lo": 0.3878,
+    "hi": 0.4365,
+    "events": 1303
+   },
+   "brierVsMarket": {
+    "mean": 0.0002,
+    "lo": -0.0004,
+    "hi": 0.0008,
+    "events": 1303
+   },
+   "verdict": "no measurable difference",
+   "picks": {
+    "n": 4,
+    "wins": 3,
+    "pnlPerContract": {
+     "mean": 0.1275,
+     "lo": -0.3556,
+     "hi": 0.6106,
+     "events": 4
+    },
+    "totalPnl": 0.51,
+    "profitable": false
+   },
+   "calibration": [
+    {
+     "bin": "0-10%",
+     "n": 482,
+     "avgP": 0.0497,
+     "hitRate": 0.0498
+    },
+    {
+     "bin": "10-20%",
+     "n": 245,
+     "avgP": 0.1486,
+     "hitRate": 0.102
+    },
+    {
+     "bin": "20-30%",
+     "n": 216,
+     "avgP": 0.2419,
+     "hitRate": 0.2454
+    },
+    {
+     "bin": "30-40%",
+     "n": 205,
+     "avgP": 0.3512,
+     "hitRate": 0.3171
+    },
+    {
+     "bin": "40-50%",
+     "n": 211,
+     "avgP": 0.4513,
+     "hitRate": 0.3649
+    },
+    {
+     "bin": "50-60%",
+     "n": 180,
+     "avgP": 0.5433,
+     "hitRate": 0.4611
+    },
+    {
+     "bin": "60-70%",
+     "n": 128,
+     "avgP": 0.6479,
+     "hitRate": 0.5859
+    },
+    {
+     "bin": "70-80%",
+     "n": 137,
+     "avgP": 0.7452,
+     "hitRate": 0.708
+    },
+    {
+     "bin": "80-90%",
+     "n": 113,
+     "avgP": 0.8542,
+     "hitRate": 0.823
+    },
+    {
+     "bin": "90-100%",
+     "n": 262,
+     "avgP": 0.9476,
+     "hitRate": 0.9618
+    }
+   ]
+  },
+  "ladder": {
+   "n": 953,
+   "brier": {
+    "mean": 0.1543,
+    "lo": 0.1423,
+    "hi": 0.1663,
+    "events": 512
+   },
+   "logLoss": {
+    "mean": 0.4623,
+    "lo": 0.4323,
+    "hi": 0.4923,
+    "events": 512
+   },
+   "brierVsMarket": {
+    "mean": 0.0014,
+    "lo": -0.0004,
+    "hi": 0.0033,
+    "events": 512
+   },
+   "verdict": "no measurable difference",
+   "picks": {
+    "n": 20,
+    "wins": 10,
+    "pnlPerContract": {
+     "mean": -0.0593,
+     "lo": -0.2608,
+     "hi": 0.1423,
+     "events": 9
+    },
+    "totalPnl": -0.12,
+    "profitable": false
+   },
+   "calibration": [
+    {
+     "bin": "0-10%",
+     "n": 144,
+     "avgP": 0.051,
+     "hitRate": 0.0347
+    },
+    {
+     "bin": "10-20%",
+     "n": 75,
+     "avgP": 0.1486,
+     "hitRate": 0.1333
+    },
+    {
+     "bin": "20-30%",
+     "n": 77,
+     "avgP": 0.2455,
+     "hitRate": 0.1818
+    },
+    {
+     "bin": "30-40%",
+     "n": 88,
+     "avgP": 0.3491,
+     "hitRate": 0.3068
+    },
+    {
+     "bin": "40-50%",
+     "n": 129,
+     "avgP": 0.4465,
+     "hitRate": 0.3488
+    },
+    {
+     "bin": "50-60%",
+     "n": 122,
+     "avgP": 0.5421,
+     "hitRate": 0.4508
+    },
+    {
+     "bin": "60-70%",
+     "n": 95,
+     "avgP": 0.6468,
+     "hitRate": 0.5684
+    },
+    {
+     "bin": "70-80%",
+     "n": 89,
+     "avgP": 0.7426,
+     "hitRate": 0.7079
+    },
+    {
+     "bin": "80-90%",
+     "n": 56,
+     "avgP": 0.8506,
+     "hitRate": 0.8036
+    },
+    {
+     "bin": "90-100%",
+     "n": 78,
+     "avgP": 0.9443,
+     "hitRate": 0.9872
+    }
+   ]
+  },
+  "weather_idx": {
+   "n": 151,
+   "brier": {
+    "mean": 0.2646,
+    "lo": 0.2311,
+    "hi": 0.2981,
+    "events": 106
+   },
+   "logLoss": {
+    "mean": 0.7488,
+    "lo": 0.6615,
+    "hi": 0.836,
+    "events": 106
+   },
+   "brierVsMarket": {
+    "mean": 0.14,
+    "lo": 0.0947,
+    "hi": 0.1854,
+    "events": 106
+   },
+   "verdict": "worse than market (Brier)",
+   "picks": {
+    "n": 138,
+    "wins": 24,
+    "pnlPerContract": {
+     "mean": -0.0427,
+     "lo": -0.1007,
+     "hi": 0.0153,
+     "events": 101
+    },
+    "totalPnl": -5.7,
+    "profitable": false
+   },
+   "calibration": [
+    {
+     "bin": "0-10%",
+     "n": 5,
+     "avgP": 0.0642,
+     "hitRate": 0.8
+    },
+    {
+     "bin": "10-20%",
+     "n": 9,
+     "avgP": 0.1709,
+     "hitRate": 0
+    },
+    {
+     "bin": "20-30%",
+     "n": 7,
+     "avgP": 0.2457,
+     "hitRate": 0.4286
+    },
+    {
+     "bin": "30-40%",
+     "n": 11,
+     "avgP": 0.3471,
+     "hitRate": 0.0909
+    },
+    {
+     "bin": "40-50%",
+     "n": 16,
+     "avgP": 0.4508,
+     "hitRate": 0.4375
+    },
+    {
+     "bin": "50-60%",
+     "n": 44,
+     "avgP": 0.54,
+     "hitRate": 0.4773
+    },
+    {
+     "bin": "60-70%",
+     "n": 32,
+     "avgP": 0.6612,
+     "hitRate": 0.6563
+    },
+    {
+     "bin": "70-80%",
+     "n": 17,
+     "avgP": 0.7425,
+     "hitRate": 0.4118
+    },
+    {
+     "bin": "80-90%",
+     "n": 10,
+     "avgP": 0.8406,
+     "hitRate": 0.5
+    }
+   ]
+  }
+ },
+ "byCategory": {
+  "Sports": {
+   "n": 368,
+   "brierMarket": 0.1881
+  },
+  "Commodities": {
+   "n": 401,
+   "brierMarket": 0.1569
+  },
+  "Politics": {
+   "n": 105,
+   "brierMarket": 0.1362
+  },
+  "Financials": {
+   "n": 326,
+   "brierMarket": 0.1372
+  },
+  "Economics": {
+   "n": 365,
+   "brierMarket": 0.0787
+  },
+  "?": {
+   "n": 118,
+   "brierMarket": 0.1533
+  },
+  "Crypto": {
+   "n": 1185,
+   "brierMarket": 0.1648
+  },
+  "Climate and Weather": {
+   "n": 642,
+   "brierMarket": 0.1136
+  },
+  "Entertainment": {
+   "n": 66,
+   "brierMarket": 0.1358
+  },
+  "Elections": {
+   "n": 6,
+   "brierMarket": 0.0534
+  },
+  "Science and Technology": {
+   "n": 62,
+   "brierMarket": 0.0033
+  }
+ }
+}
