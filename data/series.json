@@ -3141,6 +3141,13 @@
   "KXNBBTOTAL": "Sports",
   "KXPARDONSYEAR": "Politics",
   "KXRATEPAYERLAW": "Politics",
-  "KXBILLS": "Politics"
+  "KXBILLS": "Politics",
+  "KXF1EXACTFINISH": "Sports",
+  "KXGEOSLGAME": "Sports",
+  "KXCBATOTAL": "Sports",
+  "KXCBASPREAD": "Sports",
+  "KXCBDECISIONINDIA": "Economics",
+  "KXBBYCCD": "Financials",
+  "KXAMZNCCD": "Financials"
  }
 }
