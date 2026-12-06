@@ -4406,3 +4406,9 @@
 {"ticker":"KXXRPD-26DEC0512-T0.6999","result":"yes","raw":"yes","status":"finalized","settledAt":"2026-12-05T17:31:19.021538Z","closedAt":"2026-12-05T17:00:00Z","checkedAt":"2026-12-05T22:40:44.068Z","via":"rest"}
 {"ticker":"KXXRPD-26DEC0512-T0.7199","result":"yes","raw":"yes","status":"finalized","settledAt":"2026-12-05T17:31:19.021538Z","closedAt":"2026-12-05T17:00:00Z","checkedAt":"2026-12-05T22:40:44.068Z","via":"rest"}
 {"ticker":"KXXRPD-26DEC0517-T0.7199","result":"yes","raw":"yes","status":"finalized","settledAt":"2026-12-05T22:31:44.068838Z","closedAt":"2026-12-05T22:00:00Z","checkedAt":"2026-12-05T22:40:44.068Z","via":"rest"}
+{"ticker":"KXNCAAFGAME-26DEC05TEXUGA-TEX","result":"no","raw":"no","status":"finalized","settledAt":"2026-12-06T00:54:49.812229Z","closedAt":"2026-12-06T00:49:46Z","checkedAt":"2026-12-06T03:31:47.133Z","via":"rest"}
+{"ticker":"KXNCAAMBGAME-26DEC05ORUARK-ORU","result":"no","raw":"no","status":"finalized","settledAt":"2026-12-05T23:14:19.088822Z","closedAt":"2026-12-05T23:12:33Z","checkedAt":"2026-12-06T03:31:47.133Z","via":"rest"}
+{"ticker":"KXNCAAFGAME-26DEC05MONTTARL-MONT","result":"no","raw":"no","status":"finalized","settledAt":"2026-12-06T00:22:34.101907Z","closedAt":"2026-12-06T00:20:03Z","checkedAt":"2026-12-06T03:31:47.133Z","via":"rest"}
+{"ticker":"KXNCAAFSPREAD-26DEC05TEXUGA-UGA22","result":"no","raw":"no","status":"finalized","settledAt":"2026-12-06T00:53:39.243743Z","closedAt":"2026-12-06T00:49:38Z","checkedAt":"2026-12-06T03:31:47.133Z","via":"rest"}
+{"ticker":"KXNCAAFTOTAL-26DEC05TEXUGA-49","result":"yes","raw":"yes","status":"finalized","settledAt":"2026-12-06T00:53:24.109886Z","closedAt":"2026-12-06T00:49:22Z","checkedAt":"2026-12-06T03:31:47.133Z","via":"rest"}
+{"ticker":"KXNCAAFTEAMTOTAL-26DEC05TEXUGA-TEX14","result":"yes","raw":"yes","status":"finalized","settledAt":"2026-12-06T00:19:24.015501Z","closedAt":"2026-12-06T00:15:20Z","checkedAt":"2026-12-06T03:31:47.133Z","via":"rest"}
