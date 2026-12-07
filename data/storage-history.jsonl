@@ -25,3 +25,4 @@
 {"date":"2026-12-04","repoMB":14.1367,"hotMB":{"predictions":3.6709,"backtest":5.0054,"snapshots":0,"updates":0,"maker":0.5374,"facts":0},"archiveMB":{"predictions":0,"backtest":0,"snapshots":0,"updates":0,"maker":0,"facts":0}}
 {"date":"2026-12-05","repoMB":null,"hotMB":{"predictions":3.806,"backtest":5.1418,"snapshots":0,"updates":0,"maker":0.5569,"facts":0},"archiveMB":{"predictions":0,"backtest":0,"snapshots":0,"updates":0,"maker":0,"facts":0}}
 {"date":"2026-12-06","repoMB":5.3438,"hotMB":{"predictions":3.94,"backtest":5.4127,"snapshots":0,"updates":0,"maker":0.5928,"facts":0},"archiveMB":{"predictions":0,"backtest":0,"snapshots":0,"updates":0,"maker":0,"facts":0}}
+{"date":"2026-12-07","repoMB":5.7002,"hotMB":{"predictions":4.0869,"backtest":5.6257,"snapshots":0,"updates":0,"maker":0.6195,"facts":0},"archiveMB":{"predictions":0,"backtest":0,"snapshots":0,"updates":0,"maker":0,"facts":0}}
