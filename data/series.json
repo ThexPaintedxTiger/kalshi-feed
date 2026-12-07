@@ -3171,6 +3171,19 @@
   "KXWINDSPEEDCHI": "Climate and Weather",
   "KXBTCPRICE": "Crypto",
   "KXXRPMINY": "Crypto",
-  "KXMOBILEGAMEAD": "Entertainment"
+  "KXMOBILEGAMEAD": "Entertainment",
+  "KXRAINDSAN": "Climate and Weather",
+  "KXTEENARRAY": "Financials",
+  "KXPUBLIXCC": "Financials",
+  "KXLONGHORNCC": "Financials",
+  "KXFIVECC": "Financials",
+  "KXDALCC": "Financials",
+  "KXCHILISCC": "Financials",
+  "KXCBRLCC": "Financials",
+  "KXBBYCC": "Financials",
+  "KXAPPLEBEESCC": "Financials",
+  "KXALDICC": "Financials",
+  "KXMAGAINCSPEND": "Politics",
+  "KXAMERICAPACSPEND": "Politics"
  }
 }
