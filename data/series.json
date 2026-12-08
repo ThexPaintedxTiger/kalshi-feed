@@ -3190,6 +3190,13 @@
   "KXDGFT": "Financials",
   "KXDDSFT": "Financials",
   "KXCOFFEEARRAY": "Financials",
-  "KXCNKFT": "Financials"
+  "KXCNKFT": "Financials",
+  "KXSERIECCUPGAME": "Sports",
+  "KXSERIECCUPADVANCE": "Sports",
+  "KXTRUMPDCGOLFDAYS": "Politics",
+  "KXBROWNOUTPERFORMRCP": "Elections",
+  "KXOHACTONBROWN": "Elections",
+  "KXLSBGAME": "Sports",
+  "KXPGAR3TOP10": "Sports"
  }
 }
