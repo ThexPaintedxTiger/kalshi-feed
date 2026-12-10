@@ -3233,6 +3233,25 @@
   "KXCRITICSSCORE": "Entertainment",
   "KXNORTHCYPRUSPARLI": "Elections",
   "KXCLOSERAKTXSEN": "Elections",
-  "KXCLOSERMETXSEN": "Elections"
+  "KXCLOSERMETXSEN": "Elections",
+  "KX5YRRATEEVENT": "Financials",
+  "KXECONSTATCPIYOY": "Economics",
+  "KXECONSTATCORECPIYOY": "Economics",
+  "KXCPIYOY": "Economics",
+  "KXCPICOREGOODSMOM": "Economics",
+  "KXCPICOREYOY": "Economics",
+  "KXLIGAMXROUND": "Sports",
+  "KXNFLAFCSOUTH": "Sports",
+  "KXNFLAFCWEST": "Sports",
+  "KXNFLAFCEAST": "Sports",
+  "KXNFLAFCCHAMP": "Sports",
+  "KXSB": "Sports",
+  "KXNFLPLAYOFF": "Sports",
+  "KXMARALAGO": "Politics",
+  "KXMEXMINWAGEFRONT": "Politics",
+  "KXGGNOM": "Entertainment",
+  "KXMEXMINWAGE": "Politics",
+  "KXNCAAFBOWLGAME": "Sports",
+  "KXCRITICSVIS": "Entertainment"
  }
 }
