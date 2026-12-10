@@ -163,3 +163,9 @@ What we changed because the data (or a mistake) taught us something. Newest firs
   `.github/workflows/pages.yml` now deploys the `site` branch itself after every "Kalshi feed" run and on every push to `site`.
   Verified 08:34 UTC: it deployed with the Pages settings as they were (no owner step) and the page showed data 1 minute old.
   Undo: delete the workflow.
+- 2026-12-10 (**Paper Lab added, owner-requested**). `lab/` + `.github/workflows/paper-lab.yml`: a separate paper-only lab that reads
+  `data/` and writes only `lab/out/` (backtest of 4 simple algorithms, walk-forward brain replay with one-change-at-a-time tuning kept
+  only if it improves the unseen 30%, and a live paper trader on public data). Finding on 2026-12-10: on the unseen period the tuned
+  rules went from 44.1% win / -6.7% return (every signal) to 56.2% / +1.2% on 121 bets: not significant, not an edge claim. Also found:
+  a forecast-only weather model (Open-Meteo archive, per-station bias) lost to Kalshi prices on 57 settled weather markets (Brier 0.245
+  vs 0.145). Nothing here touches the predictors, verdicts or money. Undo: delete `lab/` and the workflow.
