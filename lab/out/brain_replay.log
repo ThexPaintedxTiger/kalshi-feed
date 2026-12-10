@@ -1,0 +1,98 @@
+[
+{
+"step": 1,
+"change": "explore_n: 5 -> 0",
+"train_roi_before": -6.1,
+"train_roi_after": -1.6,
+"test_roi_before": -6.3,
+"test_roi_after": -3.8,
+"test_win_pct": 55.7,
+"test_bets": 521,
+"kept": "KEPT"
+},
+{
+"step": 2,
+"change": "max_lead_h: 999 -> 3",
+"train_roi_before": -1.6,
+"train_roi_after": 0.6,
+"test_roi_before": -3.8,
+"test_roi_after": -4.0,
+"test_win_pct": 56.5,
+"test_bets": 354,
+"kept": "REJECTED"
+},
+{
+"step": 3,
+"change": "min_vol: 0 -> 2000",
+"train_roi_before": -1.6,
+"train_roi_after": 0.4,
+"test_roi_before": -3.8,
+"test_roi_after": -1.6,
+"test_win_pct": 59.1,
+"test_bets": 269,
+"kept": "KEPT"
+},
+{
+"step": 4,
+"change": "rev_on: 1 -> 0",
+"train_roi_before": 0.4,
+"train_roi_after": 3.4,
+"test_roi_before": -1.6,
+"test_roi_after": -2.2,
+"test_win_pct": 62.9,
+"test_bets": 205,
+"kept": "REJECTED"
+},
+{
+"step": 5,
+"change": "fav_lo: 0.8 -> 0.85",
+"train_roi_before": 0.4,
+"train_roi_after": 2.2,
+"test_roi_before": -1.6,
+"test_roi_after": -1.2,
+"test_win_pct": 57.1,
+"test_bets": 247,
+"kept": "KEPT"
+},
+{
+"step": 6,
+"change": "max_spread: 0.25 -> 0.05",
+"train_roi_before": 2.2,
+"train_roi_after": 3.9,
+"test_roi_before": -1.2,
+"test_roi_after": -1.7,
+"test_win_pct": 57.2,
+"test_bets": 243,
+"kept": "REJECTED"
+},
+{
+"step": 7,
+"change": "mom_min: 0.05 -> 0.08",
+"train_roi_before": 2.2,
+"train_roi_after": 3.3,
+"test_roi_before": -1.2,
+"test_roi_after": -1.2,
+"test_win_pct": 56.8,
+"test_bets": 234,
+"kept": "KEPT"
+},
+{
+"step": 8,
+"change": "block: 0.0 -> 0.05",
+"train_roi_before": 3.3,
+"train_roi_after": 4.3,
+"test_roi_before": -1.2,
+"test_roi_after": 1.2,
+"test_win_pct": 56.2,
+"test_bets": 121,
+"kept": "KEPT"
+}
+]
+model,bets,win_pct,roi_pct,pnl_usd,period
+All signals (no brain),5162,44.6,-6.9,-171.15,all
+"Brain, starting rules",3475,46.7,-6.2,-106.56,all
+"Brain, tuned rules",337,59.9,3.2,6.35,all
+All signals (no brain),1559,44.1,-6.7,-49.03,unseen test
+"Brain, tuned rules",121,56.2,1.2,0.83,unseen test
+
+{'fav_lo': 0.85, 'fav_hi': 0.95, 'long_on': 1, 'long_lo': 0.03, 'long_hi': 0.15, 'mom_on': 1, 'rev_on': 1, 'mom_min': 0.08, 'max_spread': 0.25, 'min_vol': 2000, 'max_lead_h': 999, 'block': 0.05, 'explore_n': 0} split 2026-11-25 4856

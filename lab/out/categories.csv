@@ -1,0 +1,12 @@
+category,markets,market_brier,favorite_right_pct,favorite_bets,favorite_roi_pct,longshot_bets,longshot_roi_pct,momentum_bets,momentum_roi_pct,reversion_bets,reversion_roi_pct
+Science and Technology,68,0.0038,100.0,5,10.1,66,-100.0,1,-100.0,0,
+Elections,6,0.0534,100.0,0,,4,-100.0,2,-5.7,2,-17.4
+Economics,390,0.082,87.7,141,-0.6,282,-59.3,8,-31.2,10,5.7
+Climate and Weather,762,0.118,83.6,269,-3.6,414,-35.8,91,-10.3,109,-7.0
+Financials,354,0.1324,80.8,91,2.9,130,-75.7,77,11.9,83,-26.0
+Entertainment,74,0.1359,82.4,17,-21.6,44,-24.2,1,104.1,1,-100.0
+Politics,127,0.1425,80.3,42,-7.0,74,-3.0,10,-10.7,13,-0.5
+Uncategorized,118,0.1533,78.0,41,4.3,34,-100.0,5,-46.2,6,58.7
+Commodities,419,0.1596,73.0,108,0.1,132,-60.4,136,-17.5,147,3.5
+Crypto,1313,0.1641,75.6,458,-2.4,365,-31.8,279,-14.7,290,-0.7
+Sports,1225,0.1832,72.2,338,-3.1,289,-22.1,266,11.0,281,-26.1

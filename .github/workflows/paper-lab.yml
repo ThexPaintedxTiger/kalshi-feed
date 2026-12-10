@@ -1,0 +1,38 @@
+name: Paper Lab
+# Paper trading only. Reads data/ (never writes it) and the public Kalshi API; writes lab/out/.
+on:
+  schedule:
+    - cron: "17 11 * * *"     # daily: backtest + brain replay (one-change-at-a-time tuning)
+    - cron: "7,37 * * * *"    # every 30 min: live paper trader on public market data
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: paper-lab
+  cancel-in-progress: false
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Daily brain replay
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 11 * * *'
+        run: bash lab/run.sh
+      - name: Live paper trader
+        run: cd lab/out && python3 ../paper_lab.py || echo "paper trader skipped (API unreachable)"
+      - name: Commit lab/out
+        run: |
+          git config user.name "paper-lab-bot"
+          git config user.email "paper-lab-bot@users.noreply.github.com"
+          git add lab/out
+          git diff --cached --quiet && exit 0
+          git commit -qm "Paper Lab: update lab/out"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i*7))
+          done
+          exit 1

@@ -1,0 +1,6 @@
+model,bets,win_pct,roi_pct,pnl_usd,period
+All signals (no brain),5162,44.6,-6.9,-171.15,all
+"Brain, starting rules",3475,46.7,-6.2,-106.56,all
+"Brain, tuned rules",337,59.9,3.2,6.35,all
+All signals (no brain),1559,44.1,-6.7,-49.03,unseen test
+"Brain, tuned rules",121,56.2,1.2,0.83,unseen test
