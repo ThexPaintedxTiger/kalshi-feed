@@ -1,0 +1,590 @@
+{
+ "at": "2026-12-12T10:35:30.301Z",
+ "health": null,
+ "source": "cloud fallback (prices as logged, not live)",
+ "markets": [
+  {
+   "k": "KXBTCD-26DEC1206-T47699.99",
+   "title": "Bitcoin price on Dec 12, 2026? — $47,700 or above",
+   "cat": "Crypto",
+   "event": "KXBTCD-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.5,
+   "a": 0.51,
+   "mid": 0.505,
+   "est": {
+    "market": 0.505,
+    "crypto_fair": 0.5227,
+    "ladder": 0.505,
+    "ensemble": 0.5029,
+    "calib": 0.4965,
+    "nn": 0.4987
+   },
+   "synced": false
+  },
+  {
+   "k": "KXTEMPMIAH-26DEC1206-T56.99",
+   "title": "Will the temp in Miami be above 56.99° on Dec 12, 2026 at 6am EST? — 57° or above",
+   "cat": "Climate and Weather",
+   "event": "KXTEMPMIAH-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.03,
+   "a": 0.04,
+   "mid": 0.035,
+   "est": {
+    "market": 0.035,
+    "weather_idx": 0.4454,
+    "ensemble": 0.0309,
+    "calib": 0.0328,
+    "nn": 0.0342
+   },
+   "synced": false
+  },
+  {
+   "k": "KXTSAD-26DEC11-T2500000",
+   "title": "At least 2,500,000 passengers TSA passenger screenings on December 11, 2026?",
+   "cat": "Economics",
+   "event": "KXTSAD-26DEC11",
+   "res": "2026-12-12T11:59:00.000Z",
+   "logged": true,
+   "b": 0.83,
+   "a": 0.86,
+   "mid": 0.845,
+   "est": {
+    "market": 0.845,
+    "ensemble": 0.8477,
+    "calib": 0.8545,
+    "nn": 0.8417
+   },
+   "synced": false
+  },
+  {
+   "k": "KXBTCD-26DEC1206-T47799.99",
+   "title": "Bitcoin price on Dec 12, 2026? — $47,800 or above",
+   "cat": "Crypto",
+   "event": "KXBTCD-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.14,
+   "a": 0.15,
+   "mid": 0.145,
+   "est": {
+    "market": 0.145,
+    "crypto_fair": 0.2017,
+    "ladder": 0.145,
+    "ensemble": 0.149,
+    "calib": 0.1317,
+    "nn": 0.1419
+   },
+   "synced": false
+  },
+  {
+   "k": "KXTEMPNYCHS-26DEC1206-T38.99",
+   "title": "Will the temp in New York City be above 38.99° on Dec 12, 2026 at 6am EST? — 39° or above",
+   "cat": "Climate and Weather",
+   "event": "KXTEMPNYCHS-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.49,
+   "a": 0.53,
+   "mid": 0.51,
+   "est": {
+    "market": 0.51,
+    "weather_idx": 0.5169,
+    "ensemble": 0.503,
+    "calib": 0.4957,
+    "nn": 0.5037
+   },
+   "synced": false
+  },
+  {
+   "k": "KXETHD-26DEC1206-T1464.99",
+   "title": "Ethereum price at Dec 12, 2026 at 6am EST? — $1,465 or above",
+   "cat": "Crypto",
+   "event": "KXETHD-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.18,
+   "a": 0.2,
+   "mid": 0.19,
+   "est": {
+    "market": 0.19,
+    "crypto_fair": 0.3151,
+    "ensemble": 0.2093,
+    "calib": 0.171,
+    "nn": 0.1861
+   },
+   "synced": false
+  },
+  {
+   "k": "KXTEMPMIAH-26DEC1206-T55.99",
+   "title": "Will the temp in Miami be above 55.99° on Dec 12, 2026 at 6am EST? — 56° or above",
+   "cat": "Climate and Weather",
+   "event": "KXTEMPMIAH-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.95,
+   "a": 0.97,
+   "mid": 0.96,
+   "est": {
+    "market": 0.96,
+    "weather_idx": 0.6036,
+    "ensemble": 0.9625,
+    "calib": 0.9586,
+    "nn": 0.959
+   },
+   "synced": false
+  },
+  {
+   "k": "KXETHD-26DEC1206-T1459.99",
+   "title": "Ethereum price at Dec 12, 2026 at 6am EST? — $1,460 or above",
+   "cat": "Crypto",
+   "event": "KXETHD-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.92,
+   "a": 0.93,
+   "mid": 0.925,
+   "est": {
+    "market": 0.925,
+    "crypto_fair": 0.8857,
+    "ensemble": 0.9187,
+    "calib": 0.9258,
+    "nn": 0.9232
+   },
+   "synced": false
+  },
+  {
+   "k": "KXTEMPLAXHS-26DEC1206-T54.99",
+   "title": "Will the temp in Coastal Los Angeles be above 54.99° on Dec 12, 2026 at 6am EST? — 55° or above",
+   "cat": "Climate and Weather",
+   "event": "KXTEMPLAXHS-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.78,
+   "a": 0.81,
+   "mid": 0.795,
+   "est": {
+    "market": 0.795,
+    "weather_idx": 0.5693,
+    "ensemble": 0.7968,
+    "calib": 0.796,
+    "nn": 0.7908
+   },
+   "synced": false
+  },
+  {
+   "k": "KXXRPD-26DEC1206-T0.7799",
+   "title": "Ripple price at Dec 12, 2026 at 6am EST? — $0.77991 or above",
+   "cat": "Crypto",
+   "event": "KXXRPD-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.68,
+   "a": 0.72,
+   "mid": 0.7,
+   "est": {
+    "market": 0.7,
+    "crypto_fair": 0.7344,
+    "ensemble": 0.7093,
+    "calib": 0.701,
+    "nn": 0.6946
+   },
+   "synced": false
+  },
+  {
+   "k": "KXTEMPCHIHS-26DEC1206-T36.99",
+   "title": "Will the temp in Chicago Metro Area be above 36.99° on Dec 12, 2026 at 6am EST? — 37° or above",
+   "cat": "Climate and Weather",
+   "event": "KXTEMPCHIHS-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.95,
+   "a": 0.99,
+   "mid": 0.97,
+   "est": {
+    "market": 0.97,
+    "weather_idx": 0.5651,
+    "ensemble": 0.9721,
+    "calib": 0.9719,
+    "nn": 0.9693
+   },
+   "synced": false
+  },
+  {
+   "k": "KXBTC-26DEC1206-B47750",
+   "title": "Bitcoin price range on Dec 12, 2026? — $47,700 to 47,799.99",
+   "cat": "Crypto",
+   "event": "KXBTC-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.36,
+   "a": 0.37,
+   "mid": 0.365,
+   "est": {
+    "market": 0.365,
+    "crypto_fair": 0.3217,
+    "ensemble": 0.3418,
+    "calib": 0.3551,
+    "nn": 0.3591
+   },
+   "synced": false
+  },
+  {
+   "k": "KXTEMPCHIHS-26DEC1206-T37.99",
+   "title": "Will the temp in Chicago Metro Area be above 37.99° on Dec 12, 2026 at 6am EST? — 38° or above",
+   "cat": "Climate and Weather",
+   "event": "KXTEMPCHIHS-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.03,
+   "a": 0.06,
+   "mid": 0.045,
+   "est": {
+    "market": 0.045,
+    "weather_idx": 0.4067,
+    "ensemble": 0.04,
+    "calib": 0.0419,
+    "nn": 0.0439
+   },
+   "synced": false
+  },
+  {
+   "k": "KXBTC-26DEC1206-B47650",
+   "title": "Bitcoin price range on Dec 12, 2026? — $47,600 to 47,699.99",
+   "cat": "Crypto",
+   "event": "KXBTC-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.36,
+   "a": 0.37,
+   "mid": 0.365,
+   "est": {
+    "market": 0.365,
+    "crypto_fair": 0.3057,
+    "ensemble": 0.3371,
+    "calib": 0.3513,
+    "nn": 0.3591
+   },
+   "synced": false
+  },
+  {
+   "k": "KXSOLD-26DEC1206-T57.9999",
+   "title": "SOL price on Dec 12, 2026? — $58 or above",
+   "cat": "Crypto",
+   "event": "KXSOLD-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.45,
+   "a": 0.48,
+   "mid": 0.465,
+   "est": {
+    "market": 0.465,
+    "crypto_fair": 0.4275,
+    "ladder": 0.465,
+    "ensemble": 0.4458,
+    "calib": 0.4585,
+    "nn": 0.4587
+   },
+   "synced": false
+  },
+  {
+   "k": "KXETH-26DEC1206-B1462",
+   "title": "Ethereum price at Dec 12, 2026 at 6am EST? — $1,460 to 1,464.99",
+   "cat": "Crypto",
+   "event": "KXETH-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.71,
+   "a": 0.72,
+   "mid": 0.715,
+   "est": {
+    "market": 0.715,
+    "crypto_fair": 0.57,
+    "ensemble": 0.6759,
+    "calib": 0.7101,
+    "nn": 0.7098
+   },
+   "synced": false
+  },
+  {
+   "k": "KXSOLD-26DEC1206-T57.7499",
+   "title": "SOL price on Dec 12, 2026? — $57.75 or above",
+   "cat": "Crypto",
+   "event": "KXSOLD-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.93,
+   "a": 0.94,
+   "mid": 0.935,
+   "est": {
+    "market": 0.935,
+    "crypto_fair": 0.9111,
+    "ladder": 0.935,
+    "ensemble": 0.9321,
+    "calib": 0.9356,
+    "nn": 0.9334
+   },
+   "synced": false
+  },
+  {
+   "k": "KXXRP-26DEC1206-B0.7899500",
+   "title": "Ripple price at Dec 12, 2026 at 6am EST? — $0.78 to 0.7999",
+   "cat": "Crypto",
+   "event": "KXXRP-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.66,
+   "a": 0.71,
+   "mid": 0.685,
+   "est": {
+    "market": 0.685,
+    "crypto_fair": 0.7164,
+    "ensemble": 0.6929,
+    "calib": 0.6881,
+    "nn": 0.6795
+   },
+   "synced": false
+  },
+  {
+   "k": "KXBNBD-26DEC1206-T449.99",
+   "title": "BNB price on Dec 12, 2026? — $450 or above",
+   "cat": "Crypto",
+   "event": "KXBNBD-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.53,
+   "a": 0.57,
+   "mid": 0.55,
+   "est": {
+    "market": 0.55,
+    "crypto_fair": 0.5,
+    "ensemble": 0.5299,
+    "calib": 0.5368,
+    "nn": 0.5437
+   },
+   "synced": false
+  },
+  {
+   "k": "KXXRP-26DEC1206-B0.7699500",
+   "title": "Ripple price at Dec 12, 2026 at 6am EST? — $0.76 to 0.7799",
+   "cat": "Crypto",
+   "event": "KXXRP-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.27,
+   "a": 0.32,
+   "mid": 0.295,
+   "est": {
+    "market": 0.295,
+    "crypto_fair": 0.2656,
+    "ensemble": 0.2754,
+    "calib": 0.2602,
+    "nn": 0.2898
+   },
+   "synced": false
+  },
+  {
+   "k": "KXSOLE-26DEC1206-B57.875",
+   "title": "SOL price on Dec 12, 2026? — $57.75 to 57.9999",
+   "cat": "Crypto",
+   "event": "KXSOLE-26DEC1206",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.45,
+   "a": 0.5,
+   "mid": 0.475,
+   "est": {
+    "market": 0.475,
+    "crypto_fair": 0.4835,
+    "ensemble": 0.4694,
+    "calib": 0.4612,
+    "nn": 0.4687
+   },
+   "synced": false
+  },
+  {
+   "k": "KXITFMATCH-26DEC12MAZTOD-MAZ",
+   "title": "Manuel Mazza wins",
+   "cat": "Sports",
+   "event": "KXITFMATCH-26DEC12MAZTOD",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.7,
+   "a": 0.71,
+   "mid": 0.705,
+   "est": {
+    "market": 0.705,
+    "ensemble": 0.7042,
+    "calib": 0.715,
+    "nn": 0.6997
+   },
+   "synced": false
+  },
+  {
+   "k": "KXT20MATCH-26DEC120410PSCMR-MR",
+   "title": "Melbourne Renegades wins",
+   "cat": "Sports",
+   "event": "KXT20MATCH-26DEC120410PSCMR",
+   "res": "2026-12-12T13:10:00.000Z",
+   "logged": true,
+   "b": 0.17,
+   "a": 0.18,
+   "mid": 0.175,
+   "est": {
+    "market": 0.175,
+    "ensemble": 0.1643,
+    "calib": 0.1597,
+    "nn": 0.1714
+   },
+   "synced": false
+  },
+  {
+   "k": "KXCS2GAME-26DEC120700NAVIG2-NAVI",
+   "title": "Natus Vincere wins",
+   "cat": "Sports",
+   "event": "KXCS2GAME-26DEC120700NAVIG2",
+   "res": "2026-12-12T16:00:00.000Z",
+   "logged": true,
+   "b": 0.92,
+   "a": 0.93,
+   "mid": 0.925,
+   "est": {
+    "market": 0.925,
+    "ensemble": 0.9281,
+    "calib": 0.9278,
+    "nn": 0.9232
+   },
+   "synced": false
+  },
+  {
+   "k": "KXITFMATCH-26DEC12DOMJER-JER",
+   "title": "Aljaz Jeran wins",
+   "cat": "Sports",
+   "event": "KXITFMATCH-26DEC12DOMJER",
+   "res": "2026-12-12T11:30:00.000Z",
+   "logged": true,
+   "b": 0.76,
+   "a": 0.77,
+   "mid": 0.765,
+   "est": {
+    "market": 0.765,
+    "ensemble": 0.7661,
+    "calib": 0.7635,
+    "nn": 0.7604
+   },
+   "synced": false
+  },
+  {
+   "k": "KXALEAGUEGAME-26DEC12VICNUJ-VIC",
+   "title": "Melbourne Victory wins",
+   "cat": "Sports",
+   "event": "KXALEAGUEGAME-26DEC12VICNUJ",
+   "res": "2026-12-12T11:40:00.000Z",
+   "logged": true,
+   "b": 0.92,
+   "a": 0.94,
+   "mid": 0.93,
+   "est": {
+    "market": 0.93,
+    "ensemble": 0.9331,
+    "calib": 0.9304,
+    "nn": 0.9283
+   },
+   "synced": false
+  },
+  {
+   "k": "KXCS2GAME-26DEC120700FURIAONE-FURIA",
+   "title": "FURIA wins",
+   "cat": "Sports",
+   "event": "KXCS2GAME-26DEC120700FURIAONE",
+   "res": "2026-12-12T16:00:00.000Z",
+   "logged": true,
+   "b": 0.81,
+   "a": 0.82,
+   "mid": 0.815,
+   "est": {
+    "market": 0.815,
+    "ensemble": 0.8172,
+    "calib": 0.8249,
+    "nn": 0.8111
+   },
+   "synced": false
+  },
+  {
+   "k": "KXITFWMATCH-26DEC12POPTRE-POP",
+   "title": "Maria Sara Popa wins",
+   "cat": "Sports",
+   "event": "KXITFWMATCH-26DEC12POPTRE",
+   "res": "2026-12-12T11:00:00.000Z",
+   "logged": true,
+   "b": 0.64,
+   "a": 0.65,
+   "mid": 0.645,
+   "est": {
+    "market": 0.645,
+    "ensemble": 0.6423,
+    "calib": 0.6526,
+    "nn": 0.6392
+   },
+   "synced": false
+  },
+  {
+   "k": "KXATPCHALLENGERMATCH-26DEC12IVAKAR-IVA",
+   "title": "Ivan Ivanov wins",
+   "cat": "Sports",
+   "event": "KXATPCHALLENGERMATCH-26DEC12IVAKAR",
+   "res": "2026-12-12T13:00:00.000Z",
+   "logged": true,
+   "b": 0.21,
+   "a": 0.22,
+   "mid": 0.215,
+   "est": {
+    "market": 0.215,
+    "ensemble": 0.2038,
+    "calib": 0.1897,
+    "nn": 0.2108
+   },
+   "synced": false
+  },
+  {
+   "k": "KXITFWMATCH-26DEC12SORDVO-DVO",
+   "title": "Anna Dvorackova wins",
+   "cat": "Sports",
+   "event": "KXITFWMATCH-26DEC12SORDVO",
+   "res": "2026-12-12T11:30:00.000Z",
+   "logged": true,
+   "b": 0.25,
+   "a": 0.3,
+   "mid": 0.275,
+   "est": {
+    "market": 0.275,
+    "ensemble": 0.2634,
+    "calib": 0.2695,
+    "nn": 0.27
+   },
+   "synced": false
+  },
+  {
+   "k": "KXIDNSLSPREAD-26DEC12PEJBAU-PEJ2",
+   "title": "Persija wins by more than 1.5 goals?",
+   "cat": "Sports",
+   "event": "KXIDNSLSPREAD-26DEC12PEJBAU",
+   "res": "2026-12-12T16:00:00.000Z",
+   "logged": true,
+   "b": 0.38,
+   "a": 0.39,
+   "mid": 0.385,
+   "est": {
+    "market": 0.385,
+    "ladder": 0.385,
+    "ensemble": 0.3747,
+    "calib": 0.3795,
+    "nn": 0.379
+   },
+   "synced": false
+  }
+ ]
+}
