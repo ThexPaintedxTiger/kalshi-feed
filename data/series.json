@@ -3546,6 +3546,20 @@
   "KXURCMATCH": "Sports",
   "KXGOLDTHRESHOLD": "Commodities",
   "KXNFLH2HWINS": "Sports",
-  "KXCANCPIYOY": "Economics"
+  "KXCANCPIYOY": "Economics",
+  "KXLIDOMTOTAL": "Sports",
+  "KXLIDOMSPREAD": "Sports",
+  "KXORCLREV": "Financials",
+  "KXORCLEPS": "Financials",
+  "KXVIETNAMDEAL": "Politics",
+  "KXCOMEYNDIDISMISS": "Politics",
+  "KXWORDOFTHEYEAR": "Entertainment",
+  "KXCONGRESSTRADES": "Politics",
+  "KXLAMANSIONVIP": "Entertainment",
+  "KXF1ACTION": "Sports",
+  "KXBCLGAME": "Sports",
+  "KXBCLTOTAL": "Sports",
+  "KXSOL55VS60": "Crypto",
+  "KXETH1400VS1500": "Crypto"
  }
 }
