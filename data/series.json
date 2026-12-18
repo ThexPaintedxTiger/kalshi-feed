@@ -3542,6 +3542,10 @@
   "KXMICHELINLOSE": "Entertainment",
   "KXMICHELINEARN": "Entertainment",
   "KXALBUMDEBUT": "Entertainment",
-  "KXNFLDIVUNDEFEATED": "Sports"
+  "KXNFLDIVUNDEFEATED": "Sports",
+  "KXURCMATCH": "Sports",
+  "KXGOLDTHRESHOLD": "Commodities",
+  "KXNFLH2HWINS": "Sports",
+  "KXCANCPIYOY": "Economics"
  }
 }
