@@ -1,0 +1,41 @@
+{
+ "at": "2026-12-19T06:57:21.873Z",
+ "hotMB": {
+  "predictions": 5.397,
+  "backtest": 7.4854,
+  "snapshots": 0,
+  "updates": 0,
+  "maker": 0.9063,
+  "facts": 0
+ },
+ "archiveMB": {
+  "predictions": 0,
+  "backtest": 0,
+  "snapshots": 0,
+  "updates": 0,
+  "maker": 0,
+  "facts": 0
+ },
+ "archivedFiles": 0,
+ "archiveRows": 0,
+ "archiveSavedMB": 0,
+ "archiveFailures": [],
+ "oversizeHot": [],
+ "repoMB": 6.5469,
+ "repoGrowthMBPerDay": 0.0905,
+ "daysToRepoLimit": 11243,
+ "repoLimitMB": 1024,
+ "localCopyMB": 0,
+ "ticksMB": 0,
+ "freeDiskGB": 85.8195,
+ "limits": {
+  "maxHotMB": 40,
+  "repoLimitMB": 1024,
+  "warnDays": 90,
+  "minFreeGB": 5,
+  "note": "archive.mjs moves hot logs older than last month (or over maxHotMB) to data/archive/ as verified gzip; storage.mjs watches sizes."
+ },
+ "ok": true,
+ "problems": [],
+ "host": "cloud"
+}

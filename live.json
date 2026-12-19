@@ -1,0 +1,243 @@
+{
+ "at": "2026-12-19T06:57:21.887Z",
+ "health": null,
+ "source": "cloud fallback (prices as logged, not live)",
+ "markets": [
+  {
+   "k": "KXTSAD-26DEC18-T2700000",
+   "title": "At least 2,700,000 passengers TSA passenger screenings on December 18, 2026?",
+   "cat": "Economics",
+   "event": "KXTSAD-26DEC18",
+   "res": "2026-12-19T11:59:00.000Z",
+   "logged": true,
+   "b": 0.46,
+   "a": 0.54,
+   "mid": 0.5,
+   "est": {
+    "market": 0.5,
+    "ensemble": 0.4982,
+    "calib": 0.5219,
+    "nn": 0.4965
+   },
+   "synced": false
+  },
+  {
+   "k": "KXLOWTSEA-26DEC18-B43.5",
+   "title": "Will the minimum temperature be 43-44° on Dec 18, 2026? — 43° to 44°",
+   "cat": "Climate and Weather",
+   "event": "KXLOWTSEA-26DEC18",
+   "res": "2026-12-19T07:59:00.000Z",
+   "logged": true,
+   "b": 0.95,
+   "a": 0.99,
+   "mid": 0.97,
+   "est": {
+    "market": 0.97,
+    "ensemble": 0.9727,
+    "calib": 0.9743,
+    "nn": 0.9696
+   },
+   "synced": false
+  },
+  {
+   "k": "KXLOWTSEA-26DEC18-B41.5",
+   "title": "Will the minimum temperature be 41-42° on Dec 18, 2026? — 41° to 42°",
+   "cat": "Climate and Weather",
+   "event": "KXLOWTSEA-26DEC18",
+   "res": "2026-12-19T07:59:00.000Z",
+   "logged": true,
+   "b": 0.02,
+   "a": 0.06,
+   "mid": 0.04,
+   "est": {
+    "market": 0.04,
+    "ensemble": 0.0362,
+    "calib": 0.041,
+    "nn": 0.0395
+   },
+   "synced": false
+  },
+  {
+   "k": "KXNCAAWBGAME-26DEC19BALLSF-SF",
+   "title": "San Francisco wins",
+   "cat": "Sports",
+   "event": "KXNCAAWBGAME-26DEC19BALLSF",
+   "res": "2026-12-19T08:30:00.000Z",
+   "logged": true,
+   "b": 0.58,
+   "a": 0.59,
+   "mid": 0.585,
+   "est": {
+    "market": 0.585,
+    "ensemble": 0.5857,
+    "calib": 0.5987,
+    "nn": 0.5816
+   },
+   "synced": false
+  },
+  {
+   "k": "KXJLEAGUEGAME-26DEC19MITTOK-TOK",
+   "title": "Tokyo wins",
+   "cat": "Sports",
+   "event": "KXJLEAGUEGAME-26DEC19MITTOK",
+   "res": "2026-12-19T08:00:00.000Z",
+   "logged": true,
+   "b": 0.14,
+   "a": 0.17,
+   "mid": 0.155,
+   "est": {
+    "market": 0.155,
+    "ensemble": 0.1474,
+    "calib": 0.1421,
+    "nn": 0.1532
+   },
+   "synced": false
+  },
+  {
+   "k": "KXATPCHALLENGERMATCH-26DEC19MILMOR-MOR",
+   "title": "Hiroki Moriya wins",
+   "cat": "Sports",
+   "event": "KXATPCHALLENGERMATCH-26DEC19MILMOR",
+   "res": "2026-12-19T09:00:00.000Z",
+   "logged": true,
+   "b": 0.68,
+   "a": 0.69,
+   "mid": 0.685,
+   "est": {
+    "market": 0.685,
+    "ensemble": 0.6884,
+    "calib": 0.7011,
+    "nn": 0.682
+   },
+   "synced": false
+  },
+  {
+   "k": "KXVALORANTGAME-26DEC182230100TFNC-FNC",
+   "title": "Fnatic wins",
+   "cat": "Sports",
+   "event": "KXVALORANTGAME-26DEC182230100TFNC",
+   "res": "2026-12-19T07:30:00.000Z",
+   "logged": true,
+   "b": 0.58,
+   "a": 0.6,
+   "mid": 0.59,
+   "est": {
+    "market": 0.59,
+    "ensemble": 0.5908,
+    "calib": 0.6018,
+    "nn": 0.5866
+   },
+   "synced": false
+  },
+  {
+   "k": "KXJLEAGUETOTAL-26DEC19MITTOK-1",
+   "title": "Will over 0.5 goals be scored? — Over 0.5 goals scored",
+   "cat": "Sports",
+   "event": "KXJLEAGUETOTAL-26DEC19MITTOK",
+   "res": "2026-12-19T09:00:00.000Z",
+   "logged": true,
+   "b": 0.17,
+   "a": 0.23,
+   "mid": 0.2,
+   "est": {
+    "market": 0.2,
+    "ensemble": 0.1921,
+    "calib": 0.1869,
+    "nn": 0.1978
+   },
+   "synced": false
+  },
+  {
+   "k": "KXJLEAGUEGAME-26DEC19KASVER-KAS",
+   "title": "Kashima wins",
+   "cat": "Sports",
+   "event": "KXJLEAGUEGAME-26DEC19KASVER",
+   "res": "2026-12-19T09:00:00.000Z",
+   "logged": true,
+   "b": 0.95,
+   "a": 0.96,
+   "mid": 0.955,
+   "est": {
+    "market": 0.955,
+    "ensemble": 0.9585,
+    "calib": 0.9601,
+    "nn": 0.9544
+   },
+   "synced": false
+  },
+  {
+   "k": "KXJLEAGUEGAME-26DEC19AVISHI-SHI",
+   "title": "Shimizu wins",
+   "cat": "Sports",
+   "event": "KXJLEAGUEGAME-26DEC19AVISHI",
+   "res": "2026-12-19T08:30:00.000Z",
+   "logged": true,
+   "b": 0.21,
+   "a": 0.22,
+   "mid": 0.215,
+   "est": {
+    "market": 0.215,
+    "ensemble": 0.2072,
+    "calib": 0.2112,
+    "nn": 0.2127
+   },
+   "synced": false
+  },
+  {
+   "k": "KXNCAAWBSPREAD-26DEC19BALLSF-SF4",
+   "title": "San Francisco wins by over 3.5 points",
+   "cat": "Sports",
+   "event": "KXNCAAWBSPREAD-26DEC19BALLSF",
+   "res": "2026-12-19T08:30:00.000Z",
+   "logged": true,
+   "b": 0.38,
+   "a": 0.41,
+   "mid": 0.395,
+   "est": {
+    "market": 0.395,
+    "ladder": 0.356,
+    "ensemble": 0.3901,
+    "calib": 0.3947,
+    "nn": 0.3917
+   },
+   "synced": false
+  },
+  {
+   "k": "KXNCAAWBTOTAL-26DEC19BALLSF-140",
+   "title": "Full Game: Over 139.5 points scored",
+   "cat": "Sports",
+   "event": "KXNCAAWBTOTAL-26DEC19BALLSF",
+   "res": "2026-12-19T08:30:00.000Z",
+   "logged": true,
+   "b": 0.47,
+   "a": 0.5,
+   "mid": 0.485,
+   "est": {
+    "market": 0.485,
+    "ladder": 0.485,
+    "ensemble": 0.4825,
+    "calib": 0.4777,
+    "nn": 0.4815
+   },
+   "synced": false
+  },
+  {
+   "k": "KXJLEAGUEGAME-26DEC19VIKMAR-VIK",
+   "title": "Kobe wins",
+   "cat": "Sports",
+   "event": "KXJLEAGUEGAME-26DEC19VIKMAR",
+   "res": "2026-12-19T09:00:00.000Z",
+   "logged": true,
+   "b": 0.38,
+   "a": 0.39,
+   "mid": 0.385,
+   "est": {
+    "market": 0.385,
+    "ensemble": 0.3799,
+    "calib": 0.3948,
+    "nn": 0.3817
+   },
+   "synced": false
+  }
+ ]
+}

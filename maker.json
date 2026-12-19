@@ -1,0 +1,14 @@
+{
+ "start": 10,
+ "equity": -310.11,
+ "orders": 7010,
+ "fills": 4755,
+ "fillRate": 0.6783,
+ "settled": 4755,
+ "wins": 1851,
+ "pnl": -320.11,
+ "perFill": -0.0673,
+ "roundTrips": 1715,
+ "markets": 3505,
+ "note": "One contract per side at the quoted best bid/offer; filled only when a later real trade crosses (queue ahead respected); held to settlement; maker fee always charged. Winning less than half of fills at a small spread = adverse selection."
+}
