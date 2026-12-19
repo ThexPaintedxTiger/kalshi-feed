@@ -3565,6 +3565,17 @@
   "KXCHEUNGOUT": "Politics",
   "KXARMAHOUSEVOTE": "Politics",
   "KXARGFALKLANDS": "Politics",
-  "KXTHEVOICE": "Entertainment"
+  "KXTHEVOICE": "Entertainment",
+  "KXHKPLTOTAL": "Sports",
+  "KXHKPLGAME": "Sports",
+  "KXHKPLBTTS": "Sports",
+  "KXNBACUP1STTEAM": "Sports",
+  "KXKENYAUSMINERALS": "Politics",
+  "KXOHSENSWORNIN": "Politics",
+  "KXKEYSTONESNOW": "Climate and Weather",
+  "KXEARNINGSMENTIONORCL": "Mentions",
+  "KXMICHELINNYC3": "Entertainment",
+  "KXPAPER": "Economics",
+  "KXOCCPPI": "Financials"
  }
 }
