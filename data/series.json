@@ -3646,6 +3646,13 @@
   "KXBNBLGAME": "Sports",
   "KXPADATACENTERS": "Science and Technology",
   "KXEFTAHOUSEVOTE": "Politics",
-  "KXEFTAHOUSECOUNT": "Politics"
+  "KXEFTAHOUSECOUNT": "Politics",
+  "KXHKPLSPREAD": "Sports",
+  "KXCBDECISIONJAPAN": "Economics",
+  "KXEARNINGSMENTIONBB": "Mentions",
+  "KXEARNINGSMENTIONMU": "Mentions",
+  "KXEARNINGSMENTIONNKE": "Mentions",
+  "KXJPNCPIYOY": "Economics",
+  "KXEFTA2SUIT": "Politics"
  }
 }
