@@ -3703,6 +3703,22 @@
   "KXCOMPANYACTIONLAYOFF": "Financials",
   "KXSP500REMOVEQ": "Financials",
   "KXWTIHIT": "Commodities",
-  "KXRTCOMPARE": "Entertainment"
+  "KXRTCOMPARE": "Entertainment",
+  "KXNPSREORG": "Politics",
+  "KXTOPSONGS": "Entertainment",
+  "KXTOPALBUMRECORDSWAG": "Entertainment",
+  "KXRANKLISTSONGGOL": "Entertainment",
+  "KX1SONGJUSTINBIEBER": "Entertainment",
+  "KX1ALBUM": "Entertainment",
+  "KXBIRCHSWINN": "Science and Technology",
+  "KXFLDENGUE": "Science and Technology",
+  "KXTBCOUNT": "Science and Technology",
+  "KXCORPUSCHRISTIMAYOR": "Elections",
+  "KXNCAAWBTOPAPRANK": "Sports",
+  "KXSEASNOWM": "Climate and Weather",
+  "KXGAVOTECHARGE": "Politics",
+  "KXSENEGALIMF": "Politics",
+  "KXWAVERINCON": "Climate and Weather",
+  "KXAREQUIPAGOV": "Elections"
  }
 }
