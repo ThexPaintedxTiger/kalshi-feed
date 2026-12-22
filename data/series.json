@@ -3699,6 +3699,10 @@
   "KXNFLPLAYOFFHOST": "Sports",
   "KXNCAAFMATCHUP": "Sports",
   "KXEPLSTANDINGS": "Sports",
-  "KXBBCHARTTOP3": "Entertainment"
+  "KXBBCHARTTOP3": "Entertainment",
+  "KXCOMPANYACTIONLAYOFF": "Financials",
+  "KXSP500REMOVEQ": "Financials",
+  "KXWTIHIT": "Commodities",
+  "KXRTCOMPARE": "Entertainment"
  }
 }
