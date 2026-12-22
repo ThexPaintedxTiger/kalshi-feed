@@ -3719,6 +3719,22 @@
   "KXGAVOTECHARGE": "Politics",
   "KXSENEGALIMF": "Politics",
   "KXWAVERINCON": "Climate and Weather",
-  "KXAREQUIPAGOV": "Elections"
+  "KXAREQUIPAGOV": "Elections",
+  "KXITASUPERCUPTEAMTOTAL": "Sports",
+  "KXITASUPERCUPSCORE": "Sports",
+  "KXITASUPERCUPFTTS": "Sports",
+  "KXITASUPERCUPGAME": "Sports",
+  "KXITASUPERCUPADVANCE": "Sports",
+  "KXITASUPERCUP1H": "Sports",
+  "KXUSDNOKAD": "Financials",
+  "KXUSDCHFAD": "Financials",
+  "KXGBPUSDAD": "Financials",
+  "KXAUDUSDAD": "Financials",
+  "KXUSDTHBAD": "Financials",
+  "KXUSDKRWAD": "Financials",
+  "KXUSDHKDAD": "Financials",
+  "KXUSDCNHAD": "Financials",
+  "KXLOWCSBGR": "Climate and Weather",
+  "KXNFLPLAYOFFC": "Sports"
  }
 }
