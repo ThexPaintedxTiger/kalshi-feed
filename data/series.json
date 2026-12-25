@@ -3787,6 +3787,8 @@
   "KXBRENTTHRESHOLD": "Commodities",
   "KXUSDSGDAD": "Financials",
   "KXUSDHUFAD": "Financials",
-  "KXWAVENYHARBOR": "Climate and Weather"
+  "KXWAVENYHARBOR": "Climate and Weather",
+  "KXRAINXMASEVE": "Climate and Weather",
+  "KXSNOWXMASEVE": "Climate and Weather"
  }
 }
