@@ -1,0 +1,208 @@
+{
+ "at": "2026-12-26T12:01:18.659Z",
+ "health": null,
+ "source": "cloud fallback (prices as logged, not live)",
+ "markets": [
+  {
+   "k": "KXTRUMPACTD-26DEC25-YES",
+   "title": "Will Trump issue a presidential action on Dec 25, 2026? — Yes",
+   "cat": "Politics",
+   "event": "KXTRUMPACTD-26DEC25",
+   "res": "2026-12-26T15:00:00.000Z",
+   "logged": true,
+   "b": 0.01,
+   "a": 0.11,
+   "mid": 0.06,
+   "est": {
+    "market": 0.06,
+    "ensemble": 0.0556,
+    "calib": 0.0576,
+    "nn": 0.0605
+   },
+   "synced": false
+  },
+  {
+   "k": "KXEPLGAME-26DEC26AVLLEE-AVL",
+   "title": "Aston Villa wins",
+   "cat": "Sports",
+   "event": "KXEPLGAME-26DEC26AVLLEE",
+   "res": "2026-12-26T15:30:00.000Z",
+   "logged": true,
+   "b": 0.44,
+   "a": 0.45,
+   "mid": 0.445,
+   "est": {
+    "market": 0.445,
+    "ensemble": 0.4499,
+    "calib": 0.4647,
+    "nn": 0.4472
+   },
+   "synced": false
+  },
+  {
+   "k": "KXT20MATCH-26DEC260515MSPSC-MS",
+   "title": "Melbourne Stars wins",
+   "cat": "Sports",
+   "event": "KXT20MATCH-26DEC260515MSPSC",
+   "res": "2026-12-26T14:15:00.000Z",
+   "logged": true,
+   "b": 0.41,
+   "a": 0.42,
+   "mid": 0.415,
+   "est": {
+    "market": 0.415,
+    "ensemble": 0.4185,
+    "calib": 0.4247,
+    "nn": 0.4172
+   },
+   "synced": false
+  },
+  {
+   "k": "KXEPLTOTAL-26DEC26AVLLEE-3",
+   "title": "Will over 2.5 goals be scored? — Over 2.5 goals scored",
+   "cat": "Sports",
+   "event": "KXEPLTOTAL-26DEC26AVLLEE",
+   "res": "2026-12-26T16:30:00.000Z",
+   "logged": true,
+   "b": 0.53,
+   "a": 0.54,
+   "mid": 0.535,
+   "est": {
+    "market": 0.535,
+    "ladder": 0.535,
+    "ensemble": 0.5437,
+    "calib": 0.5693,
+    "nn": 0.5372
+   },
+   "synced": false
+  },
+  {
+   "k": "KXEPLBTTS-26DEC26AVLLEE-BTTS",
+   "title": "Both Teams To Score",
+   "cat": "Sports",
+   "event": "KXEPLBTTS-26DEC26AVLLEE",
+   "res": "2026-12-26T16:30:00.000Z",
+   "logged": true,
+   "b": 0.59,
+   "a": 0.6,
+   "mid": 0.595,
+   "est": {
+    "market": 0.595,
+    "ensemble": 0.6057,
+    "calib": 0.6278,
+    "nn": 0.5972
+   },
+   "synced": false
+  },
+  {
+   "k": "KXTHAIL1GAME-26DEC26BURBGK-BUR",
+   "title": "Buriram wins",
+   "cat": "Sports",
+   "event": "KXTHAIL1GAME-26DEC26BURBGK",
+   "res": "2026-12-26T14:00:00.000Z",
+   "logged": true,
+   "b": 0.92,
+   "a": 0.93,
+   "mid": 0.925,
+   "est": {
+    "market": 0.925,
+    "ensemble": 0.9334,
+    "calib": 0.9341,
+    "nn": 0.9256
+   },
+   "synced": false
+  },
+  {
+   "k": "KXCBAGAME-26DEC260635QINSHAX-SHAX",
+   "title": "Shanxi Loongs wins",
+   "cat": "Sports",
+   "event": "KXCBAGAME-26DEC260635QINSHAX",
+   "res": "2026-12-26T14:35:00.000Z",
+   "logged": true,
+   "b": 0.61,
+   "a": 0.62,
+   "mid": 0.615,
+   "est": {
+    "market": 0.615,
+    "ensemble": 0.6256,
+    "calib": 0.6121,
+    "nn": 0.6171
+   },
+   "synced": false
+  },
+  {
+   "k": "KXTHAIL1TOTAL-26DEC26BURBGK-3",
+   "title": "Will over 2.5 goals be scored? — Over 2.5 goals scored",
+   "cat": "Sports",
+   "event": "KXTHAIL1TOTAL-26DEC26BURBGK",
+   "res": "2026-12-26T15:00:00.000Z",
+   "logged": true,
+   "b": 0.54,
+   "a": 0.55,
+   "mid": 0.545,
+   "est": {
+    "market": 0.545,
+    "ladder": 0.545,
+    "ensemble": 0.5539,
+    "calib": 0.5726,
+    "nn": 0.5472
+   },
+   "synced": false
+  },
+  {
+   "k": "KXCBAGAME-26DEC260635GSTBED-GST",
+   "title": "Guangdong Southern Tigers wins",
+   "cat": "Sports",
+   "event": "KXCBAGAME-26DEC260635GSTBED",
+   "res": "2026-12-26T14:35:00.000Z",
+   "logged": true,
+   "b": 0.17,
+   "a": 0.18,
+   "mid": 0.175,
+   "est": {
+    "market": 0.175,
+    "ensemble": 0.1702,
+    "calib": 0.176,
+    "nn": 0.1763
+   },
+   "synced": false
+  },
+  {
+   "k": "KXEPLSPREAD-26DEC26AVLLEE-AVL2",
+   "title": "Aston Villa wins by more than 1.5 goals?",
+   "cat": "Sports",
+   "event": "KXEPLSPREAD-26DEC26AVLLEE",
+   "res": "2026-12-26T16:30:00.000Z",
+   "logged": true,
+   "b": 0.21,
+   "a": 0.23,
+   "mid": 0.22,
+   "est": {
+    "market": 0.22,
+    "ladder": 0.1433,
+    "ensemble": 0.2163,
+    "calib": 0.2297,
+    "nn": 0.2216
+   },
+   "synced": false
+  },
+  {
+   "k": "KXTHAIL1GAME-26DEC26PRAAYU-PRA",
+   "title": "Prachuap FC wins",
+   "cat": "Sports",
+   "event": "KXTHAIL1GAME-26DEC26PRAAYU",
+   "res": "2026-12-26T14:30:00.000Z",
+   "logged": true,
+   "b": 0.47,
+   "a": 0.48,
+   "mid": 0.475,
+   "est": {
+    "market": 0.475,
+    "ensemble": 0.4808,
+    "calib": 0.4788,
+    "nn": 0.4773
+   },
+   "synced": false
+  }
+ ]
+}

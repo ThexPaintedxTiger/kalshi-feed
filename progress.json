@@ -1,0 +1,285 @@
+{
+ "updated": "2026-12-26T12:01:16.604Z",
+ "goal": "IN_PROGRESS",
+ "resolved": 5936,
+ "health": {
+  "ok": false,
+  "warmingUp": false,
+  "checks": {
+   "runsLast24h": {
+    "value": 5,
+    "target": 100,
+    "ok": false
+   },
+   "newPredictionsLast24h": {
+    "value": 166,
+    "target": 50,
+    "ok": true
+   },
+   "leakage": {
+    "value": 0,
+    "target": 0,
+    "max": true,
+    "ok": true
+   },
+   "unresolvedBacklog": {
+    "value": 7,
+    "target": 0,
+    "max": true,
+    "ok": false
+   }
+  }
+ },
+ "predictors": {
+  "longshot": {
+   "status": "RETIRED",
+   "rec": "2026-11-10: FAILURE_RETIRE (no measurable edge after 832 resolved; backtest 1334, no difference). Owner approved.",
+   "n": 1015,
+   "brierVsMarket": 0.0004,
+   "picks": 0,
+   "trend": "no new resolved data since last snapshot",
+   "snap": {
+    "n": 1015,
+    "mean": 0.0004,
+    "width": 0.002
+   },
+   "backtest": {
+    "n": 1334,
+    "brierVsMarket": -0.0002,
+    "verdict": "no measurable difference",
+    "picks": 0,
+    "pnlPerContract": null
+   },
+   "sequence": {
+    "lo": -0.074581,
+    "hi": 0.075389,
+    "mean": 0.000404,
+    "alpha": 0.0029411764705882353,
+    "bound": 1,
+    "note": "valid however often it is looked at"
+   }
+  },
+  "memory": {
+   "status": "RETIRED",
+   "rec": "2026-11-12: turned off (config v10). 1,164 resolved live markets: Brier vs market +0.0031 (worse), no pick edge. memory.mjs stays as a feature source for the models.",
+   "n": 841,
+   "brierVsMarket": 0.0023,
+   "picks": 125,
+   "trend": "no new resolved data since last snapshot",
+   "snap": {
+    "n": 841,
+    "mean": 0.0023,
+    "width": 0.0067
+   },
+   "backtest": {
+    "n": 1805,
+    "brierVsMarket": 0.0001,
+    "verdict": "no measurable difference",
+    "picks": 30,
+    "pnlPerContract": -0.0573
+   },
+   "sequence": {
+    "lo": -0.090697,
+    "hi": 0.095306,
+    "mean": 0.002305,
+    "alpha": 0.0029411764705882353,
+    "bound": 1,
+    "note": "valid however often it is looked at"
+   }
+  },
+  "nn": {
+   "status": "NO_EDGE",
+   "rec": "needs: whole peeking-safe range below 0 (upper end now +0.0093); 75 more picks; picks' P&L range above 0 (lower end now -1.07)",
+   "n": 5241,
+   "brierVsMarket": 0.0003,
+   "picks": 25,
+   "trend": "+144 resolved, interval narrowing",
+   "snap": {
+    "n": 5241,
+    "mean": 0.0003,
+    "width": 0.0003
+   },
+   "backtest": null,
+   "sequence": {
+    "lo": -0.008765,
+    "hi": 0.009293,
+    "mean": 0.000264,
+    "alpha": 0.0029411764705882353,
+    "bound": 1,
+    "note": "valid however often it is looked at"
+   }
+  },
+  "crypto_fair": {
+   "status": "NO_EDGE",
+   "rec": "needs: whole peeking-safe range below 0 (upper end now +0.035); picks' P&L range above 0 (lower end now -0.1271)",
+   "n": 1595,
+   "brierVsMarket": 0.0043,
+   "picks": 585,
+   "trend": "+67 resolved, interval narrowing",
+   "snap": {
+    "n": 1595,
+    "mean": 0.0043,
+    "width": 0.0059
+   },
+   "backtest": {
+    "n": 7535,
+    "brierVsMarket": 0.0017,
+    "verdict": "no measurable difference",
+    "picks": 4340,
+    "pnlPerContract": 0.0129
+   },
+   "sequence": {
+    "lo": -0.026454,
+    "hi": 0.034979,
+    "mean": 0.004323,
+    "alpha": 0.0029411764705882353,
+    "bound": 1,
+    "note": "valid however often it is looked at"
+   }
+  },
+  "weather_nws": {
+   "status": "RETIRED",
+   "rec": "2026-11-12: turned OFF (config v10), not retired. +0.335 Brier vs market, 4/30 paper wins: it read one NWS airport station while Kalshi settles on a Synoptic Data metro index. Comes back only after a rebuild against the settlement methodology passes its regression test.",
+   "n": 56,
+   "brierVsMarket": 0.2571,
+   "picks": 47,
+   "trend": "no new resolved data since last snapshot",
+   "snap": {
+    "n": 56,
+    "mean": 0.2571,
+    "width": 0.2653
+   },
+   "backtest": null,
+   "sequence": {
+    "lo": -0.854913,
+    "hi": 1,
+    "mean": 0.257135,
+    "alpha": 0.0029411764705882353,
+    "bound": 1,
+    "note": "valid however often it is looked at"
+   }
+  },
+  "ensemble": {
+   "status": "NO_EDGE",
+   "rec": "needs: whole peeking-safe range below 0 (upper end now +0.0021); 56 more picks; picks' P&L range above 0 (lower end now -0.864)",
+   "n": 4471,
+   "brierVsMarket": 0.0001,
+   "picks": 44,
+   "trend": "+144 resolved, interval not narrowing",
+   "snap": {
+    "n": 4471,
+    "mean": 0.0001,
+    "width": 0.0007
+   },
+   "backtest": {
+    "n": 15417,
+    "brierVsMarket": -0.0006,
+    "verdict": "beats market (Brier)",
+    "picks": 592,
+    "pnlPerContract": 0.0649
+   },
+   "sequence": {
+    "lo": -0.001904,
+    "hi": 0.002128,
+    "mean": 0.000133,
+    "alpha": 0.0029411764705882353,
+    "bound": 0.2,
+    "note": "valid however often it is looked at"
+   }
+  },
+  "calib": {
+   "status": "NO_EDGE",
+   "rec": "needs: whole peeking-safe range below 0 (upper end now +0.0024); 96 more picks; picks' P&L range above 0 (lower end now -1.07)",
+   "n": 4471,
+   "brierVsMarket": 0.0004,
+   "picks": 4,
+   "trend": "+144 resolved, interval not narrowing",
+   "snap": {
+    "n": 4471,
+    "mean": 0.0004,
+    "width": 0.0008
+   },
+   "backtest": {
+    "n": 15417,
+    "brierVsMarket": 0,
+    "verdict": "no measurable difference",
+    "picks": 32,
+    "pnlPerContract": 0.0663
+   },
+   "sequence": {
+    "lo": -0.001653,
+    "hi": 0.002433,
+    "mean": 0.000404,
+    "alpha": 0.0029411764705882353,
+    "bound": 0.2,
+    "note": "valid however often it is looked at"
+   }
+  },
+  "ladder": {
+   "status": "NO_EDGE",
+   "rec": "needs: whole peeking-safe range below 0 (upper end now +0.026); 60 more picks; picks' P&L range above 0 (lower end now -1.07)",
+   "n": 1977,
+   "brierVsMarket": 0.002,
+   "picks": 40,
+   "trend": "+63 resolved, interval not narrowing",
+   "snap": {
+    "n": 1977,
+    "mean": 0.002,
+    "width": 0.0029
+   },
+   "backtest": null,
+   "sequence": {
+    "lo": -0.022121,
+    "hi": 0.026021,
+    "mean": 0.00195,
+    "alpha": 0.0029411764705882353,
+    "bound": 1,
+    "note": "valid however often it is looked at"
+   }
+  },
+  "weather_idx": {
+   "status": "FAILURE_WORSE",
+   "rec": "needs: whole peeking-safe range below 0 (upper end now +0.263); picks' P&L range above 0 (lower end now -0.1904)",
+   "n": 329,
+   "brierVsMarket": 0.1424,
+   "picks": 298,
+   "trend": "+12 resolved, interval narrowing",
+   "snap": {
+    "n": 329,
+    "mean": 0.1424,
+    "width": 0.0598
+   },
+   "backtest": null,
+   "sequence": {
+    "lo": 0.017589,
+    "hi": 0.262995,
+    "mean": 0.142427,
+    "alpha": 0.0029411764705882353,
+    "bound": 1,
+    "note": "valid however often it is looked at"
+   }
+  },
+  "llm": {
+   "n": 0,
+   "picks": 0,
+   "trend": "first snapshot",
+   "snap": {
+    "n": 0,
+    "mean": null,
+    "width": null
+   },
+   "backtest": null,
+   "status": "INSUFFICIENT",
+   "rec": "needs: 100 more resolved markets; whole peeking-safe range below 0; 100 more picks; picks' P&L range above 0",
+   "sequence": {
+    "lo": null,
+    "hi": null,
+    "mean": null,
+    "alpha": 0.0029411764705882353,
+    "bound": 0.3,
+    "note": "valid however often it is looked at"
+   }
+  }
+ },
+ "definitions": "SUCCESS = peeking-safe sequence on Brier vs market entirely below 0 (≥ minResolved live markets) AND picks' P&L sequence above 0 (≥ minPicks). FAILURE_WORSE = sequence entirely above 0. NO_EDGE = nothing measurable after retireAfter resolved. The agent acts on these itself (docs/lessons.md); only real money needs the owner."
+}
