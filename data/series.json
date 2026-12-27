@@ -3803,6 +3803,8 @@
   "KXUSACOMPANYSTAKE": "Financials",
   "KXGOVFORMSERBIA": "Politics",
   "KXVOTEOVERTON": "Politics",
-  "KXSIXKINGSMATCH": "Sports"
+  "KXSIXKINGSMATCH": "Sports",
+  "KXTGLMATCH": "Sports",
+  "KXHKHOMEPRICE": "Economics"
  }
 }
