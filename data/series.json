@@ -3805,6 +3805,11 @@
   "KXVOTEOVERTON": "Politics",
   "KXSIXKINGSMATCH": "Sports",
   "KXTGLMATCH": "Sports",
-  "KXHKHOMEPRICE": "Economics"
+  "KXHKHOMEPRICE": "Economics",
+  "KXSERBIAPRES": "Elections",
+  "KXSERBIAPRESPERSON": "Elections",
+  "KXMIYAZAKIGOV": "Elections",
+  "KXENGAGEMENTDUNSKE": "Entertainment",
+  "KXSIXKINGSSETWINNER": "Sports"
  }
 }
