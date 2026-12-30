@@ -3840,6 +3840,10 @@
   "KXHIGHTORL": "Climate and Weather",
   "KXBALANCESHEET": "Economics",
   "KXTRUNEMP": "Economics",
-  "KXMAPRIORAUTH": "Politics"
+  "KXMAPRIORAUTH": "Politics",
+  "KXCNBLGAME": "Sports",
+  "KXOILRIGS": "Economics",
+  "KXBRJOBS": "Economics",
+  "KXNFCI": "Economics"
  }
 }
