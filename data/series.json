@@ -3860,6 +3860,14 @@
   "KXITALYEXITTAX": "Politics",
   "KXETH1500VS1600": "Crypto",
   "KXFRANCEBUDGET": "Politics",
-  "KXCASTONEBAN": "Politics"
+  "KXCASTONEBAN": "Politics",
+  "KXNDQDIRY": "Financials",
+  "KXNASDAQ100Y": "Financials",
+  "KXINXY": "Financials",
+  "KXINXDIRY": "Financials",
+  "KXUST2AM": "Financials",
+  "KXNOTE10Y": "Financials",
+  "KXTOKENLAUNCH": "Crypto",
+  "KXFM30YMTG": "Economics"
  }
 }
