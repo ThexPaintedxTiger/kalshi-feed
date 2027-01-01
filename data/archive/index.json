@@ -1,5 +1,36 @@
 {
- "files": [],
+ "files": [
+  {
+   "file": "data/archive/predictions/2026-11.jsonl.gz",
+   "from": "data/predictions/2026-11.jsonl",
+   "rows": 4021,
+   "bytes": 3650636,
+   "gzBytes": 459921,
+   "sha256": "0ca2b8139162d8d962d01e8a966eb95b4263cdbfda204bd863c8fa77caa605cf",
+   "archivedAt": "2027-01-01T02:05:02.580Z",
+   "reason": "old month"
+  },
+  {
+   "file": "data/archive/backtest/2026-11.jsonl.gz",
+   "from": "data/backtest/2026-11.jsonl",
+   "rows": 9072,
+   "bytes": 5095041,
+   "gzBytes": 577459,
+   "sha256": "0cf827acbe7e819e7dc90a508d17991dace73e91068d0f2b15b73f4c9a1a4025",
+   "archivedAt": "2027-01-01T02:05:02.772Z",
+   "reason": "old month"
+  },
+  {
+   "file": "data/archive/maker/2026-11.jsonl.gz",
+   "from": "data/maker/2026-11.jsonl",
+   "rows": 1983,
+   "bytes": 539321,
+   "gzBytes": 65579,
+   "sha256": "0c0317a44b1e66028e3342cbc029bf802970c55812382b2ed42e7e97b0345b0b",
+   "archivedAt": "2027-01-01T02:05:02.796Z",
+   "reason": "old month"
+  }
+ ],
  "failures": [],
- "updated": "2026-11-10T23:45:50.271Z"
+ "updated": "2027-01-01T02:05:02.796Z"
 }
