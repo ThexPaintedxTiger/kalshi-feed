@@ -7,14 +7,14 @@ traded by then, and sports use the scheduled end (the real end can depend on who
 Row: [ticker, category, end, open, close, can_close_early, yes_won, [bid], [ask], [volume so far]]; lists are 24..1 hours before the
 end, prices in tenths of a cent, -1 = no price.
 """
-import calendar, collections, concurrent.futures as cf, gzip, http.client, json, lzma, os, threading, time
+import calendar, collections, concurrent.futures as cf, gzip, http.client, json, lzma, os, random, threading, time
 import urllib.error, urllib.parse, urllib.request, zlib
 import paper_lab as lab
 
-DAYS, MINUTES, MINVOL = int(os.getenv("DAYS", "100")), float(os.getenv("MINUTES", "120")), 500
-CATS = ["Sports", "Climate and Weather", "Crypto", "Commodities", "Financials", "Economics", "Entertainment", "Mentions"]
-MAX_MARKETS, GAP, HOURS = 600_000, 0.13, range(24, 0, -1)   # under 8 calls a second in total
-lock, slot, calls = threading.Lock(), [0.0], collections.Counter()
+DAYS, LIST_MIN, MINUTES, MINVOL = int(os.getenv("DAYS", "60")), 50, float(os.getenv("MINUTES", "125")), 500
+CATS = ["Sports", "Climate and Weather", "Commodities"]   # crypto is left out: 2.5 million rows a month, and data/backtest already covers it
+PER_SERIES, HOURS = 6, range(24, 0, -1)   # at most 6 markets per game and series, chosen by a fixed hash, never by result
+lock, slot, gap, calls = threading.Lock(), [0.0], [0.3], collections.Counter()   # gap = seconds between calls, adapts to Kalshi's limit
 
 
 def get(path, **q):
@@ -22,15 +22,18 @@ def get(path, **q):
                                  headers={"User-Agent": "kalshi-paper-lab", "Accept-Encoding": "gzip"})
     for wait in (2, 5, 10, 20, 40, None):
         with lock:
-            slot[0] = t = max(time.time(), slot[0] + GAP)
+            slot[0] = t = max(time.time(), slot[0] + gap[0])
             calls["all"] += 1
         time.sleep(max(0, t - time.time()))
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
                 b = r.read()
+                gap[0] = max(0.15, gap[0] * 0.997)
                 return json.loads(gzip.decompress(b) if r.headers.get("Content-Encoding") == "gzip" else b)
         except urllib.error.HTTPError as e:
             calls[e.code] += 1
+            if e.code == 429:
+                gap[0] = min(1.0, gap[0] * 1.15)
             if wait is None or (e.code != 429 and e.code < 500):
                 raise
         except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException):
@@ -100,16 +103,21 @@ def main():
         print("history cutoff:", get("/historical/cutoff"))
     except Exception as e:
         print("no cutoff info:", e)
+    with open("data/series.json") as f:   # the same list the paper bot uses
+        known = json.load(f)["map"]
     info = {}
     for c in CATS:
         for s in get("/series", category=c).get("series") or []:
-            if "15M" not in s["ticker"]:
+            if known.get(s["ticker"]) == c and "15M" not in s["ticker"]:
                 info[s["ticker"]] = [c, s.get("fee_type"), s.get("fee_multiplier")]
     print("series:", collections.Counter(v[0] for v in info.values()))
-    seen, odd = collections.Counter(), []
+    seen, odd, unlisted = collections.Counter(), [], []
 
     def listing(s):
         out, cur = [], None
+        if time.time() - t0 > LIST_MIN * 60:
+            unlisted.append(s)
+            return out
         while True:
             q = dict(limit=1000, status="settled", series_ticker=s, min_close_ts=start, max_close_ts=now, mve_filter="exclude")
             d = get("/markets", **q, **({"cursor": cur} if cur else {}))
@@ -123,8 +131,8 @@ def main():
     assert first, "no finished NBA games came back: check the listing call"
     seen.clear(), odd.clear()
     rows, failed = [], []
-    with cf.ThreadPoolExecutor(6) as ex:
-        jobs = {ex.submit(listing, s): s for s in info}
+    with cf.ThreadPoolExecutor(4) as ex:
+        jobs = {ex.submit(listing, s): s for s in random.Random(1).sample(sorted(info), len(info))}
         for f in cf.as_completed(jobs):
             try:
                 rows += f.result()
@@ -133,10 +141,12 @@ def main():
     print(f"listed {sum(seen.values())} finished markets, kept {len(rows)} | {time.time() - t0:.0f}s | calls {dict(calls)} | failed {failed[:5]} ({len(failed)})")
     print("status|result:", dict(seen.most_common(40)))
     print("odd results:", json.dumps(odd))
-    if len(rows) > MAX_MARKETS:   # drop whole games by a fixed hash, never by result
-        keep = MAX_MARKETS / len(rows)
-        rows = [r for r in rows if zlib.crc32(lab.game(r[0]).encode()) % 1000 < keep * 1000]
-        print(f"sampled {keep:.0%} of games -> {len(rows)}")
+    print("series not reached in time:", len(unlisted), unlisted[:20])
+    groups = collections.defaultdict(list)
+    for r in rows:
+        groups[lab.series(r[0]), lab.game(r[0])].append(r)
+    full, rows = len(rows), [r for g in groups.values() for r in sorted(g, key=lambda r: zlib.crc32(r[0].encode()))[:PER_SERIES]]
+    print(f"at most {PER_SERIES} per game and series: {full} -> {len(rows)} markets")
     rows.sort(key=lambda r: -r[2])
     batches, cur = [], []
     for r in rows:
@@ -153,12 +163,13 @@ def main():
                 start_ts=min(r[2] for r in b) - 27 * 3600, end_ts=max(max(r[2], r[4]) for r in b) + 3600)
         return add_prices(b, {m["market_ticker"]: m.get("candlesticks") or [] for m in d.get("markets") or []})
 
-    probe = priced(batches[0]) + priced(batches[len(batches) // 2])
+    random.Random(1).shuffle(batches)   # if time runs out, what is missing is spread evenly
+    probe = priced(batches[0]) + priced(batches[1])
     print("probe prices:", len(probe), json.dumps(probe[:2]))
     assert probe, "no usable prices came back: check the candle call"
     done, late, bad, days = 0, 0, [], collections.Counter()
-    with lzma.open("history.jsonl.xz", "wt", preset=6) as out, cf.ThreadPoolExecutor(6) as ex:
-        for i in range(0, len(batches), 60):   # newest first; small groups keep memory flat
+    with lzma.open("history.jsonl.xz", "wt", preset=6) as out, cf.ThreadPoolExecutor(4) as ex:
+        for i in range(0, len(batches), 60):   # small groups keep memory flat
             for f in [ex.submit(priced, b) for b in batches[i:i + 60]]:
                 try:
                     got = f.result()
@@ -173,7 +184,7 @@ def main():
     used = {lab.series(r[0]) for r in rows}
     with open("history_meta.json", "w") as f:
         json.dump(dict(made=now, days=DAYS, rows=done, batches=len(batches), skipped_for_time=late, errors=bad[:10], seen=seen, odd=odd,
-                       per_day=days, series={k: v for k, v in info.items() if k in used}), f, indent=0)
+                       per_day=days, unlisted=unlisted, series={k: v for k, v in info.items() if k in used}), f, indent=0)
     print(f"wrote {done} markets, {os.path.getsize('history.jsonl.xz') / 1e6:.1f} MB | batches {len(batches)}, out of time {late}, errors {len(bad)} {bad[:3]}"
           f" | {time.time() - t0:.0f}s | calls {dict(calls)}")
 
