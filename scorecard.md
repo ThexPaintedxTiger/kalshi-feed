@@ -1,12 +1,12 @@
 # Paper sports bot scorecard
-Updated 2027-01-02 08:21 UTC · pretend money only · see [supervisor.md](supervisor.md) for what it means
+Updated 2027-01-02 10:14 UTC · pretend money only · see [supervisor.md](supervisor.md) for what it means
 
 Equity **$10.00** (started $10.00, never topped up) · cash $0.07 · 11 open bets
 
 | | Settled | Won | Wins needed to break even | Profit | Return | Likely range |
 |---|---|---|---|---|---|---|
 | Paper bets | 0 | 0 | 0.0 | $+0.00 | - | - to - |
-| Practice (outside the $10) | 0 | 0 | 0.0 | $+0.00 | - | - to - |
+| Practice (outside the $10) | 1 | 1 | 1.0 | $+0.04 | +4.2% | -78.5% to +4.2% |
 
 ## Open bets
 | Bet | Side | Cost |
