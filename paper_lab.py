@@ -10,7 +10,7 @@ SCOREKEEPER: settles bets from real results, tracks profit/loss per algorithm an
 
 Run every 30 min (GitHub Actions). State lives in paper_state.json, report in scorecard.md.
 """
-import json, math, os, random, time, urllib.parse, urllib.request
+import calendar, json, math, os, random, time, urllib.parse, urllib.request
 
 API = "https://api.elections.kalshi.com/trade-api/v2"
 STATE, SCORE = "paper_state.json", "scorecard.md"
@@ -25,6 +25,12 @@ STRATEGIES = os.getenv("STRATEGIES", "favorite").split(",")
 
 def volume(m):
     return float(m.get("volume_fp") or m.get("volume") or 0)
+
+
+def ends(m):
+    """Sports close_time is ~14 days after the game, so use the expected end when it is earlier."""
+    t = [m[k] for k in ("close_time", "expected_expiration_time") if m.get(k)]
+    return min(calendar.timegm(time.strptime(x[:19], "%Y-%m-%dT%H:%M:%S")) for x in t)
 
 
 def allowed_series():
@@ -105,8 +111,11 @@ def settle(st, now):
     watch = st["watch"]
     if not open_bets and not watch:
         return
-    oldest = min([b["close_ts"] for b in open_bets] + [w["close_ts"] for w in watch.values()])
-    done = {m["ticker"]: m for m in markets(status="settled", min_close_ts=int(oldest) - 3600)}
+    want = list(dict.fromkeys([b["ticker"] for b in open_bets] + [t for t, w in watch.items() if w["close_ts"] < now]))
+    done = {}
+    for i in range(0, len(want), 100):
+        for m in get("/markets", limit=1000, tickers=",".join(want[i:i + 100])).get("markets", []):
+            done[m["ticker"]] = m
     for b in open_bets:  # fallback lookup for bets long past close
         if b["ticker"] not in done and now > b["close_ts"] + 12 * 3600:
             try:
@@ -141,7 +150,8 @@ def settle(st, now):
 
 def trade(st, now):
     ok = allowed_series()
-    live = markets(pages=20, status="open", min_close_ts=int(now), max_close_ts=int(now + HOURS_AHEAD * 3600))
+    live = markets(pages=100, status="open", min_close_ts=int(now), max_close_ts=int(now + HOURS_AHEAD * 3600 + 16 * 86400))
+    live = [m for m in live if series(m) in ok and now < ends(m) <= now + HOURS_AHEAD * 3600]
     held = {b["ticker"] for b in st["bets"] if b["result"] is None}
     events = {b["ticker"].rsplit("-", 1)[0] for b in st["bets"] if b["result"] is None}  # one bet per event
     cands = []
@@ -149,7 +159,7 @@ def trade(st, now):
         if volume(m) < MIN_VOL or series(m) not in ok:
             continue
         ser = series(m)
-        close_ts = time.mktime(time.strptime(m["close_time"][:19], "%Y-%m-%dT%H:%M:%S")) - time.timezone
+        close_ts = ends(m)
         yb, ya = px(m, "yes_bid"), px(m, "yes_ask")
         if yb and ya and len(st["watch"]) < 3000:
             st["watch"].setdefault(m["ticker"], {"series": ser, "p": round((yb + ya) / 2, 4), "close_ts": close_ts})
