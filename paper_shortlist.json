@@ -1,0 +1,7 @@
+[
+ {"id":"score","mode":"step","hold":24,"side":["no"],"type":"score","league":null,"p":[800,980],"k":[4,24],"why":"people overpay for exact-score lottery tickets"},
+ {"id":"fight","mode":"step","hold":24,"side":["yes","no"],"type":null,"league":"fight","p":[800,950],"k":[4,24],"why":"fans back underdogs in UFC and boxing"},
+ {"id":"cricket","mode":"step","hold":24,"side":["yes","no"],"type":null,"league":"cricket","p":[800,950],"k":[4,24],"why":"thin, less watched markets"},
+ {"id":"wait-no-90","mode":"step","hold":24,"side":["no"],"type":null,"league":null,"p":[900,980],"k":[9,24],"why":"people prefer betting that things happen, so sellers of YES get paid"},
+ {"id":"wait-no-6h","mode":"join","hold":6,"side":["no"],"type":null,"league":null,"p":[800,950],"k":[9,24],"why":"same, waiting at the best bid for at most 6 hours"}
+]

@@ -4,3 +4,4 @@ local/
 # Derived files: rebuilt from the logs, published to the `site` branch, never committed to main.
 site/
 state/
+__pycache__/
