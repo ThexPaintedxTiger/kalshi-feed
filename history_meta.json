@@ -1,0 +1,8049 @@
+{
+"made": 1798887684,
+"days": 60,
+"rows": 191760,
+"batches": 3522,
+"skipped_for_time": 0,
+"errors": [],
+"seen": {
+"Sports|finalized|no": 803961,
+"Sports|finalized|yes": 423276,
+"Sports|ended over a day off schedule": 5041,
+"Sports|finalized|scalar": 22729,
+"Climate and Weather|finalized|no": 32920,
+"Climate and Weather|finalized|yes": 27474,
+"Commodities|finalized|yes": 136218,
+"Commodities|finalized|no": 148346,
+"Climate and Weather|finalized|scalar": 35
+},
+"odd": [
+{
+"ticker": "KXSLBGAME-26DEC181430LEILIV-LIV",
+"status": "finalized",
+"result": "scalar",
+"settlement_value_dollars": "0.6500",
+"expiration_value": "",
+"volume_fp": "24796.92"
+},
+{
+"ticker": "KXSLBGAME-26DEC181430LEILIV-LEI",
+"status": "finalized",
+"result": "scalar",
+"settlement_value_dollars": "0.3500",
+"expiration_value": "",
+"volume_fp": "15540.54"
+},
+{
+"ticker": "KXMYSLSPREAD-26DEC04KELNEG-NEG4",
+"status": "finalized",
+"result": "scalar",
+"settlement_value_dollars": "0.0400",
+"expiration_value": "",
+"volume_fp": "0.00"
+},
+{
+"ticker": "KXMYSLSPREAD-26DEC04KELNEG-NEG3",
+"status": "finalized",
+"result": "scalar",
+"settlement_value_dollars": "0.1200",
+"expiration_value": "",
+"volume_fp": "828.65"
+},
+{
+"ticker": "KXMYSLSPREAD-26DEC04KELNEG-NEG2",
+"status": "finalized",
+"result": "scalar",
+"settlement_value_dollars": "0.2700",
+"expiration_value": "",
+"volume_fp": "1078.66"
+},
+{
+"ticker": "KXMYSLSPREAD-26DEC04KELNEG-KEL3",
+"status": "finalized",
+"result": "scalar",
+"settlement_value_dollars": "0.0300",
+"expiration_value": "",
+"volume_fp": "379.30"
+},
+{
+"ticker": "KXMYSLSPREAD-26DEC04KELNEG-KEL2",
+"status": "finalized",
+"result": "scalar",
+"settlement_value_dollars": "0.0800",
+"expiration_value": "",
+"volume_fp": "272.47"
+},
+{
+"ticker": "KXSAPSLBTTS-26DEC20STLMAM-BTTS",
+"status": "finalized",
+"result": "scalar",
+"settlement_value_dollars": "0.4100",
+"expiration_value": "",
+"volume_fp": "666.17"
+},
+{
+"ticker": "KXSAPSLBTTS-26NOV28AMAMIL-BTTS",
+"status": "finalized",
+"result": "scalar",
+"settlement_value_dollars": "0.6500",
+"expiration_value": "",
+"volume_fp": "1179.26"
+},
+{
+"ticker": "KXEFOOTBALLGAME-26DEC281514JOEYLAMA-LAMA",
+"status": "finalized",
+"result": "scalar",
+"settlement_value_dollars": "0.5000",
+"expiration_value": "Match cancelled",
+"volume_fp": "3221.71"
+},
+{
+"ticker": "KXEFOOTBALLGAME-26DEC281514JOEYLAMA-JOEY",
+"status": "finalized",
+"result": "scalar",
+"settlement_value_dollars": "0.5000",
+"expiration_value": "Match cancelled",
+"volume_fp": "3261.14"
+},
+{
+"ticker": "KXEFOOTBALLGAME-26DEC270938KNOXJOSH-KNOX",
+"status": "finalized",
+"result": "scalar",
+"settlement_value_dollars": "0.5000",
+"expiration_value": "Match cancelled",
+"volume_fp": "494.00"
+}
+],
+"per_day": {
+"11-30 Sports": 3420,
+"12-13 Sports": 7308,
+"12-18 Sports": 3686,
+"12-07 Sports": 3729,
+"12-19 Climate and Weather": 147,
+"12-19 Sports": 6372,
+"11-22 Sports": 6066,
+"12-31 Sports": 4069,
+"12-13 Climate and Weather": 142,
+"12-10 Sports": 2707,
+"12-10 Climate and Weather": 124,
+"12-27 Sports": 4462,
+"12-26 Sports": 3145,
+"11-20 Sports": 3582,
+"12-16 Sports": 3274,
+"12-04 Sports": 3560,
+"12-15 Sports": 3180,
+"12-14 Sports": 3068,
+"12-14 Commodities": 35,
+"12-25 Sports": 1429,
+"12-25 Climate and Weather": 181,
+"12-25 Commodities": 22,
+"12-27 Climate and Weather": 156,
+"11-24 Sports": 3896,
+"12-20 Sports": 6582,
+"12-21 Sports": 3717,
+"12-08 Sports": 2987,
+"11-19 Climate and Weather": 162,
+"11-19 Sports": 3065,
+"11-29 Sports": 6382,
+"12-17 Sports": 3806,
+"12-11 Sports": 4337,
+"11-27 Sports": 3684,
+"12-02 Sports": 4139,
+"12-23 Sports": 3231,
+"12-23 Commodities": 39,
+"12-01 Sports": 3076,
+"11-25 Sports": 3643,
+"11-25 Climate and Weather": 161,
+"12-05 Sports": 6031,
+"12-30 Sports": 4391,
+"12-03 Sports": 4056,
+"12-30 Climate and Weather": 163,
+"12-08 Commodities": 30,
+"11-21 Sports": 7039,
+"11-28 Sports": 6738,
+"11-28 Climate and Weather": 150,
+"11-26 Sports": 4159,
+"12-06 Sports": 6356,
+"12-06 Climate and Weather": 151,
+"12-09 Sports": 3222,
+"12-09 Climate and Weather": 131,
+"11-27 Climate and Weather": 175,
+"11-27 Commodities": 49,
+"12-07 Climate and Weather": 136,
+"12-17 Climate and Weather": 162,
+"12-12 Sports": 5045,
+"01-01 Sports": 3374,
+"12-22 Sports": 3683,
+"12-07 Commodities": 31,
+"11-23 Sports": 3597,
+"12-09 Commodities": 22,
+"12-29 Sports": 2986,
+"11-24 Climate and Weather": 174,
+"12-24 Sports": 2531,
+"12-17 Commodities": 35,
+"11-26 Climate and Weather": 151,
+"12-02 Climate and Weather": 132,
+"11-30 Climate and Weather": 151,
+"12-28 Sports": 3115,
+"01-01 Commodities": 23,
+"12-10 Commodities": 33,
+"12-11 Climate and Weather": 132,
+"01-02 Sports": 1748,
+"12-03 Climate and Weather": 149,
+"11-20 Climate and Weather": 173,
+"11-29 Climate and Weather": 131,
+"12-29 Commodities": 39,
+"12-28 Climate and Weather": 167,
+"11-22 Climate and Weather": 149,
+"12-20 Climate and Weather": 142,
+"11-23 Commodities": 35,
+"12-24 Climate and Weather": 170,
+"12-18 Commodities": 40,
+"12-05 Climate and Weather": 135,
+"11-23 Climate and Weather": 152,
+"12-01 Climate and Weather": 195,
+"12-24 Commodities": 68,
+"11-20 Commodities": 38,
+"12-28 Commodities": 40,
+"12-22 Climate and Weather": 160,
+"12-04 Commodities": 40,
+"12-26 Climate and Weather": 177,
+"11-21 Climate and Weather": 159,
+"12-04 Climate and Weather": 145,
+"01-01 Climate and Weather": 189,
+"12-23 Climate and Weather": 158,
+"12-14 Climate and Weather": 156,
+"12-21 Climate and Weather": 151,
+"12-01 Commodities": 41,
+"12-18 Climate and Weather": 150,
+"11-13 Commodities": 2,
+"12-31 Climate and Weather": 142,
+"12-08 Climate and Weather": 169,
+"12-16 Climate and Weather": 157,
+"12-31 Commodities": 82,
+"11-25 Commodities": 39,
+"12-12 Climate and Weather": 143,
+"12-19 Commodities": 1,
+"12-30 Commodities": 35,
+"11-26 Commodities": 12,
+"11-19 Commodities": 34,
+"11-30 Commodities": 50,
+"12-11 Commodities": 40,
+"12-15 Climate and Weather": 177,
+"12-16 Commodities": 36,
+"11-18 Climate and Weather": 3,
+"11-18 Sports": 43,
+"12-22 Commodities": 36,
+"12-21 Commodities": 35,
+"12-29 Climate and Weather": 167,
+"11-24 Commodities": 30,
+"12-15 Commodities": 35,
+"12-02 Commodities": 28,
+"12-03 Commodities": 33,
+"11-14 Climate and Weather": 4,
+"11-18 Commodities": 5
+},
+"unlisted": [],
+"series": {
+"KXWTTTEAMMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXWTGLMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXWTGLCHAMPION": [
+"Sports",
+"quadratic",
+1
+],
+"KXWTASETWINNER": [
+"Sports",
+"quadratic",
+1
+],
+"KXWTAMATCH": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXWTAGTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXWTACHALLENGERSETWINNER": [
+"Sports",
+"quadratic",
+1
+],
+"KXWTACHALLENGERMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXWTA1RANK": [
+"Sports",
+"quadratic",
+1
+],
+"KXWT20MATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXWORLDCHESSMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXWODIMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXWNBLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXWKBLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXWINSTREAKMANU": [
+"Sports",
+"quadratic",
+1
+],
+"KXWGLGGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXWEUROLEAGUEGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXWDBBLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXWCBAGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXVTBTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXVTBSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXVTBGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXVLEAGUE1TOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXVLEAGUE1SPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXVLEAGUE1GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXVLEAGUE1BTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXVENFUTVETOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXVENFUTVESPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXVENFUTVEGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXVENFUTVEBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXVENFUTVEADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXVALORANTTOTALMAPS": [
+"Sports",
+"quadratic",
+1
+],
+"KXVALORANTSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXVALORANTMAP": [
+"Sports",
+"quadratic",
+1
+],
+"KXVALORANTGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXUSLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXUSLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXUSLSLWTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXUSLSLWSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXUSLSLWGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXUSLSLWBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXUSLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXUSLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXUSLADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXUSL1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXUSL1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXURYPDTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXURYPDSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXURYPDGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXURYPDBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXURCMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXUNITEDCUPMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXUNIONNATIONSMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXUKRPLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXUKRPLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXUKRPLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXUKRPLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXUFCWELTERWEIGHTTITLE": [
+"Sports",
+"quadratic",
+1
+],
+"KXUFCVICROUND": [
+"Sports",
+"quadratic",
+1
+],
+"KXUFCTITLE": [
+"Sports",
+"quadratic",
+1
+],
+"KXUFCROUNDS": [
+"Sports",
+"quadratic",
+1
+],
+"KXUFCMOV": [
+"Sports",
+"quadratic",
+1
+],
+"KXUFCMOF": [
+"Sports",
+"quadratic",
+1
+],
+"KXUFCMIDDLEWEIGHTTITLE": [
+"Sports",
+"quadratic",
+1
+],
+"KXUFCLIGHTWEIGHTTITLE": [
+"Sports",
+"quadratic",
+1
+],
+"KXUFCLHEAVYWEIGHTTITLE": [
+"Sports",
+"quadratic",
+1
+],
+"KXUFCHEAVYWEIGHTTITLE": [
+"Sports",
+"quadratic",
+1
+],
+"KXUFCFLYWEIGHTTITLE": [
+"Sports",
+"quadratic",
+1
+],
+"KXUFCFIGHT": [
+"Sports",
+"quadratic",
+1
+],
+"KXUFCFEATHERWEIGHTTITLE": [
+"Sports",
+"quadratic",
+1
+],
+"KXUFCDISTANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXUFCBANTAMWEIGHTTITLE": [
+"Sports",
+"quadratic",
+1
+],
+"KXUELTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXUELTEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXUELSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXUELSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXUELGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXUELFTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXUELBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXUEL1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXUEL1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXUEL1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXUEL1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXUECLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXUECLTEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXUECLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXUECLSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXUECLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXUECLFTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXUECLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXUECL1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXUECL1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXUECL1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXUECL1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCLWTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCLWSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCLWGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCLWBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCLTEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCLTCORNERS": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCLSOA": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCLSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCLGOAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCLGAME": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXUCLFTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCLFIRSTGOAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCLCORNERS": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCLAST": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCL2HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCL2HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCL2HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCL2H": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCL1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCL1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCL1HSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCL1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXUCL1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXUAEPLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXUAEPLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXUAEPLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXUAEPLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXTWEEDEDIVTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXTWEEDEDIVSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXTWEEDEDIVGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXTWEEDEDIVBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXTITLEDTUESTOP": [
+"Sports",
+"quadratic",
+1
+],
+"KXTITLEDTUESDAY": [
+"Sports",
+"quadratic",
+1
+],
+"KXTHAIL1TOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXTHAIL1SPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXTHAIL1GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXTHAIL1BTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXTGLMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXTFWORLDRECORD": [
+"Sports",
+"quadratic",
+1
+],
+"KXTFF1LIGTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXTFF1LIGSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXTFF1LIGGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXTFF1LIGBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXTESTMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXTENNISEXHIBITION": [
+"Sports",
+"quadratic",
+1
+],
+"KXTBLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXTACAPORTTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXTACAPORTSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXTACAPORTGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXTACAPORTBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXTACAPORTADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXT20MATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXT10MATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXSWPLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSWPLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSWPLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSWPLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSWISSLEAGUETOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSWISSLEAGUESPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSWISSLEAGUEGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSWISSLEAGUEBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSVNPLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSVNPLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSVNPLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSVNPLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSVNCUPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSVNCUPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSVNCUPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSVNCUPBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSVNCUPADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXSVKCUPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSVKCUPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSVKCUPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSVKCUPBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSVKCUPADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXSVK1LTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSVK1LSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSVK1LGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSVK1LBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSURFCOMPETITION": [
+"Sports",
+"quadratic",
+1
+],
+"KXSUPERLIGTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSUPERLIGSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSUPERLIGGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSUPERLIGBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSUPERETTANTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSUPERETTANSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSUPERETTANGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSUPERETTANBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSUPERBOWLWHITEHOUSE": [
+"Sports",
+"quadratic",
+1
+],
+"KXSRBSLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSRBSLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSRBSLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSRBSLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSRBCUPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSRBCUPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSRBCUPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSRBCUPBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSRBCUPADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXSLGREECETOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSLGREECESPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSLGREECEGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSLGREECEBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSLBTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSLBSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSLBGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSKLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSIXKINGSSETWINNER": [
+"Sports",
+"quadratic",
+1
+],
+"KXSIXKINGSMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXSIXKINGS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSHLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSGPPLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSGPPLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSGPPLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSGPPLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSESBLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIECTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIECSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIECGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIECCUPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIECCUPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIECCUPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIECCUPBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIECCUPADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIECBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEBTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEBSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEBGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEBBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEAWGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEATOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEATEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEASPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEASCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEAGOAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEAGAME": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXSERIEAFTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEAFIRSTGOAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEABTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEA2HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEA2HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEA2HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEA2H": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEA1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEA1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEA1HSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEA1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSERIEA1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXSCOTTISHPREMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSCOTTISHPREMSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSCOTTISHPREMGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSCOTTISHPREMBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSCOTTISHPREM1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSCOTTISHPREM1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSCOTTISHPREM1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSCOTTISHPREM1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXSCOCUPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSCOCUPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSCOCUPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSCOCUPBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSCOCHAMPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSCOCHAMPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSCOCHAMPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSCOCHAMPBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSBLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSBLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSBLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSAUDIPLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSAUDIPLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSAUDIPLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSAUDIPLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSAUDIPL1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSAUDIPL1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSAUDIPL1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXSAUDIPL1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXSAPSLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXSAPSLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXSAPSLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXSAPSLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXROMLNBMGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXROML1TOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXROML1SPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXROML1GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXROML1BTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXRMALEAVE": [
+"Sports",
+"quadratic",
+1
+],
+"KXRLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXRAFMOV": [
+"Sports",
+"quadratic",
+1
+],
+"KXRAFMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXR6GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXQSTARSTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXQSTARSSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXQSTARSGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXQSTARSBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXPREMMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXPOWERSLAPMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXPLKGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXPHLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXPHKLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXPGATOUR": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXPGATOP5": [
+"Sports",
+"quadratic",
+1
+],
+"KXPGAROUNDSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXPGAR3TOP10": [
+"Sports",
+"quadratic",
+1
+],
+"KXPGAR3LEAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXPGAR2TOP10": [
+"Sports",
+"quadratic",
+1
+],
+"KXPGAR2LEAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXPGAR1TOP5": [
+"Sports",
+"quadratic",
+1
+],
+"KXPGAR1TOP10": [
+"Sports",
+"quadratic",
+1
+],
+"KXPGAMAKECUT": [
+"Sports",
+"quadratic",
+1
+],
+"KXPGAH2H": [
+"Sports",
+"quadratic",
+1
+],
+"KXPGA3BALL": [
+"Sports",
+"quadratic",
+1
+],
+"KXPERSONUNRETIRE": [
+"Sports",
+"quadratic",
+1
+],
+"KXPERLIGA1TOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXPERLIGA1SPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXPERLIGA1GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXPERLIGA1BTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXPERLIGA1ADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXPBATOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXPBASPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXPBAGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXOWGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXODIMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXNWSLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNWSLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNWSLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXNWSLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNWSLADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXNWSL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNM1GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXNLLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXNLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXNKLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHLTEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHLSAVE": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHLPTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHLOT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHLGOAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHLGAME": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXNHLFIRSTGOAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHLF10G": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHLEXPANSION": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHLAST": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHL3PTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHL3PSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHL3P": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHL2PTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHL2PSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHL2P": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHL1PTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHL1PSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNHL1P": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLWINMARGIN": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLWEEKMOSTRSHYDS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLWEEKMOSTRECYDS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLWEEKMOSTPASSYDS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLWEEKHIGHSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLWEEKGAMEHIGH": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLTOTALPRECISE": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLTOTAL": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXNFLTIE": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLTEAMYDS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLTEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLTEAMSACK": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLTEAMFIRSTTD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLTDPROT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLTD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLSPREAD": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXNFLSFTY": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLRSHYDSPROT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLRSHYDSPRECISE": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLRSHYDS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLRSHATT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLRRYDSPROT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLRRYDS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLRECYDSPROT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLRECYDSPRECISE": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLRECYDS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLRECPROT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLREC": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLRACE": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLPASSYDSPROT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLPASSYDSPRECISE": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLPASSYDS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLPASSTDSPROT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLPASSTDS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLPASSINTPROT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLPASSINT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLPASSCOMP": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLPASSATT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLOT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLNEXTTEAM": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLMOSTRSHYDS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLMOSTRECYDS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLLONGRSH": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLLONGREC": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLLONGESTTD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLGAME": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXNFLFIRSTTDTEAM": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLFIRSTTD": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXNFLFG": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLFFWEEKTOP": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLFFWEEKLEAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLFFPTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLEQBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLDSTTD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLDELAY": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFLBOTH": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL4QTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL4QSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL4QBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL4Q": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL3QTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL3QSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL3QBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL3Q": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL2QTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL2QSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL2QBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL2Q": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL2HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL2HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL2H": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL1QTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL1QSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL1QBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL1Q": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL1HTEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL1HTD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL1HFT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNFL1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXNEXTTEAMNFL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAWVMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAWV": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAWSOCCER": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAWBTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAWBTOPAPRANK": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAWBTEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAWBSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAWBOT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAWBGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAWB1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAWB1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAWB1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAMSOCCER": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAMBWINMARGIN": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAMBTOURNEY": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAMBTOTAL": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXNCAAMBTOPAPRANK": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAMBTEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAMBSPREAD": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXNCAAMBRACE": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAMBOT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAMBGAME": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXNCAAMBAPRANK": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAMB2HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAMB2HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAMB2H": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAMB1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAMB1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAMB1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAHGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAFWINMARGIN": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAFTOTAL": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXNCAAFTOPCFPPOLL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAFTEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAFTEAMRSHYDS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAFTEAMRECYDS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAFTEAMRECTD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAFSPREAD": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXNCAAFSEC": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXNCAAFOT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAFMAC": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAFGAME": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXNCAAFFIRSTTDTEAM": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAFDSTTD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAFDIIIGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAFDIIGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAFCOMPETE": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAFCFPUPSET": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAFCFPPOLL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAFBOWLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAFB12": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXNCAAFB10": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXNCAAFACC": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXNCAAFAAC": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF4QTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF4QSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF4Q": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF3QTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF3QSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF3Q": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF2QTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF2QSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF2Q": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF2HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF2HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF2H": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF1QTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF1QSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF1Q": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF1HTEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF1HFT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNCAAF1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBIGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBBTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBBSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBBGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBAWINMARGIN": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBATOTALPRECISE": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBATOTAL": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXNBATEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBATEAMSALE": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBASTOCKPROT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBASTOCK": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBASTLPROT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBASTL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBASPREAD": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXNBAREBPROT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBAREB": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBARACE": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBAPTSPROT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBAPTSLEADER": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBAPTSCOMBINED": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBAPTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBAPRAPROT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBAPRA": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBAOT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBAH2HPTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBAH2H3PT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBAGAME": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXNBACUPGROUP": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBABLKPROT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBABLK": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBAASTPROT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBAAST": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA4QTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA4QSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA4Q": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA3QTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA3QSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA3Q": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA3PTPROT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA3PT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA3DPROT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA3D": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA2QTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA2QSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA2Q": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA2HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA2HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA2H": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA2DPROT": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA2D": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA1QTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA1QSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA1Q": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA1HTEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXNBA1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXMYSLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXMYSLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXMYSLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXMYSLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXMOTOGPRACE": [
+"Sports",
+"quadratic",
+1
+],
+"KXMMAFIGHT": [
+"Sports",
+"quadratic",
+1
+],
+"KXMMACOMPETE": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLSTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLSTEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLSSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLSSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLSGOAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLSGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLSFTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLSFIRSTGOAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLSBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLSADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLS2HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLS2HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLS2HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLS2H": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLS1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLS1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLS1HSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLS1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLS1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLBTEAMSALE": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLBNEXTTEAM": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLBCBA": [
+"Sports",
+"quadratic",
+1
+],
+"KXMLBBGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXMANAGERSOUT": [
+"Sports",
+"quadratic",
+1
+],
+"KXLVBPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLVBPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLVBPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLUBGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLSBGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLPGATOUR": [
+"Sports",
+"quadratic",
+1
+],
+"KXLPBGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLPBCGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLOVBPROMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXLOLTOTALMAPS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLOLMAP": [
+"Sports",
+"quadratic",
+1
+],
+"KXLOLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLNBPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLNBPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLNBELITETOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLNBELITESPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLNBELITEGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLNBELITE2GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLMPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLMPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLMPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLKLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLKLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLKLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIIGAGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE2TOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE2SPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE2GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE2BTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE1TOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE1TEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE1SPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE1SCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE1GOAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE1GAME": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXLIGUE1FTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE1FIRSTGOAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE1BTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE12HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE12HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE12HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE12H": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE11HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE11HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE11HSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE11HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGUE11H": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGMAGGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAPROMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAPORTUGALTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAPORTUGALSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAPORTUGALGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAPORTUGALBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAPORTUGAL2TOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAPORTUGAL2SPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAPORTUGAL2GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAPORTUGAL2BTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAPORTUGAL1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAPORTUGAL1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAPORTUGAL1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAPORTUGAL1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMXWTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMXWSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMXWGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMXWBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMXTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMXTEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMXSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMXSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMXROUND": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMXGOAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMXGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMXFTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMXFIRSTGOAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMXBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMXADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMX2HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMX2HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMX2HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMX2H": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMX1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMX1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMX1HSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMX1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAMX1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAFTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAFSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAFGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAFBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAEXPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAEXPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAEXPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAEXPBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAEXPADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAEXP1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAEXP1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAEXP1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIGAEXP1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIDOMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIDOMSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLIDOMGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLBPRCGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLBPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLATESTGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLAMINEYAMAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGATOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGATEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGATCORNERS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGASPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGASCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGAGOAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGAGAME": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXLALIGAFTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGAFIRSTGOAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGACORNERS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGABTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGA2TOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGA2SPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGA2HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGA2HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGA2HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGA2H": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGA2GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGA2BTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGA1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGA1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGA1HSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGA1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXLALIGA1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXKORISLIIGAGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXKNVBCUPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXKNVBCUPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXKNVBCUPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXKNVBCUPBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXKNVBCUPADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXKLSGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXKLEAGUETOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXKLEAGUESPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXKLEAGUEGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXKLEAGUEBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXKLEAGUE1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXKLEAGUE1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXKLEAGUE1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXKLEAGUE1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXKHLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXKBLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXKBLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXKBLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXK2LEAGUETOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXK2LEAGUESPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXK2LEAGUEGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXK2LEAGUEBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXK2LEAGUEADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXJLEAGUETOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXJLEAGUESPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXJLEAGUEGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXJLEAGUEBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXJLEAGUE1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXJLEAGUE1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXJLEAGUE1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXJLEAGUE1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXJBLEAGUETOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXJBLEAGUESPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXJBLEAGUEGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXJ2LEAGUETOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXJ2LEAGUESPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXJ2LEAGUEGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXJ2LEAGUEBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXITFWSETWINNER": [
+"Sports",
+"quadratic",
+1
+],
+"KXITFWMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXITFWDOUBLES": [
+"Sports",
+"quadratic",
+1
+],
+"KXITFSETWINNER": [
+"Sports",
+"quadratic",
+1
+],
+"KXITFMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXITFDOUBLES": [
+"Sports",
+"quadratic",
+1
+],
+"KXITASUPERCUPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXITASUPERCUPTEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXITASUPERCUPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXITASUPERCUPSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXITASUPERCUPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXITASUPERCUPFTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXITASUPERCUPBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXITASUPERCUPADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXITASUPERCUP1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXITASUPERCUP1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXITASUPERCUP1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXITASUPERCUP1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXISRPLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXISRPLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXISRPLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXISRPLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXISRNLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXISRNLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXISRNLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXISRNLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXISLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXISLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXISLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXINTLFRIENDLYTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXINTLFRIENDLYSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXINTLFRIENDLYGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXINTLFRIENDLYBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXINTLFRIENDLY1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXINTLFRIENDLY1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXINTLFRIENDLY1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXINTLFRIENDLY1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXINTERCUPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXINTERCUPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXINTERCUPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXINTERCUPBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXINTERCUPADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXINTERCUP1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXINTERCUP1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXINTERCUP1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXINTERCUP1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXINLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXINDSLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXINDSLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXINDSLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXINDSLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXIDNSLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXIDNSLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXIDNSLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXIDNSLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXIBPLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXHUNNB1TOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXHUNNB1SPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXHUNNB1GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXHUNNB1BTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXHNLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXHNLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXHNLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXHNLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXHKPLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXHKPLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXHKPLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXHKPLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXHEISMANEXACTORDER": [
+"Sports",
+"quadratic",
+1
+],
+"KXHEISMANEXACTFINISH": [
+"Sports",
+"quadratic",
+1
+],
+"KXGRECUPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXGRECUPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXGRECUPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXGRECUPBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXGRECUPADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXGOLFTEAMEVENT": [
+"Sports",
+"quadratic",
+1
+],
+"KXGLGGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXGER3LTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXGER3LSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXGER3LGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXGER3LBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXGEOSLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXGBLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXFSFRIDAYTOP": [
+"Sports",
+"quadratic",
+1
+],
+"KXFSFRIDAY": [
+"Sports",
+"quadratic",
+1
+],
+"KXFRAPLWTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXFRAPLWSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXFRAPLWGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXFRAPLWBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXFRA14MATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXFIVBCWMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXFIFAWTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXFIFAWSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXFIFAWGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXFIFAWBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXFIFAWADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXFIFALEAVE": [
+"Sports",
+"quadratic",
+1
+],
+"KXFIBATOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXFIBASPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXFIBAGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXFIBAECUPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXFIBAECUPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXFIBAECUPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXFIBACHAMPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXFIBACHAMPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXFIBACHAMPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXFBUGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXFACUPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXFACUPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXFACUPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXFACUPBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXFACUPADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXF1WINMARGIN": [
+"Sports",
+"quadratic",
+1
+],
+"KXF1TOPCONSTRUCTOR": [
+"Sports",
+"quadratic",
+1
+],
+"KXF1TOP5": [
+"Sports",
+"quadratic",
+1
+],
+"KXF1TOP10": [
+"Sports",
+"quadratic",
+1
+],
+"KXF1RACEPODIUM": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXF1RACE": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXF1POLE": [
+"Sports",
+"quadratic",
+1
+],
+"KXF1H2HLOTP": [
+"Sports",
+"quadratic",
+1
+],
+"KXF1H2H": [
+"Sports",
+"quadratic",
+1
+],
+"KXF1FP3FASTLAP": [
+"Sports",
+"quadratic",
+1
+],
+"KXF1FP2FASTLAP": [
+"Sports",
+"quadratic",
+1
+],
+"KXF1FP1FASTLAP": [
+"Sports",
+"quadratic",
+1
+],
+"KXF1FASTPIT": [
+"Sports",
+"quadratic",
+1
+],
+"KXF1FASTLAP": [
+"Sports",
+"quadratic",
+1
+],
+"KXF1EXACTFINISH": [
+"Sports",
+"quadratic",
+1
+],
+"KXF1CHINA": [
+"Sports",
+"quadratic",
+1
+],
+"KXF1BIGGESTMOVER": [
+"Sports",
+"quadratic",
+1
+],
+"KXEWSLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXEUROLEAGUETOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEUROLEAGUESPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXEUROLEAGUEGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXEUROCUPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEUROCUPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXEUROCUPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXEUCHLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXESOCCERGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXEREDIVISIEWGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXEREDIVISIETOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEREDIVISIESPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXEREDIVISIEGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXEREDIVISIEBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEREDIVISIE1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEREDIVISIE1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXEREDIVISIE1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEREDIVISIE1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPLTEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPLTCORNERS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPLSTANDINGS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPLSOA": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPLSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPLGOAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPLGAME": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXEPLFTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPLFIRSTGOAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPLCORNERS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPLAST": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPL2HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPL2HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPL2HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPL2H": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPL1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPL1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPL1HSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPL1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPL1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXEPCRMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXENGWLEAGUECUPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXENGWLEAGUECUPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXENGWLEAGUECUPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXENGWLEAGUECUPBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXENGNLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXENGNLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXENGNLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXENGNLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXENBLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXELITESERIENTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXELITESERIENSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXELITESERIENGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXELITESERIENBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXELHGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXEKSTRAKLASATOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEKSTRAKLASASPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXEKSTRAKLASAGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXEKSTRAKLASABTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEGYPLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEGYPLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXEGYPLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXEGYPLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFOOTBALLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLTROPHYTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLTROPHYSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLTROPHYGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLTROPHYBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLTROPHYADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLL2TOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLL2SPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLL2GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLL2BTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLL1TOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLL1SPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLL1GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLL1BTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLL11HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLL11HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLL11HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLL11H": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLCUPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLCUPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLCUPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLCUPBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLCUPADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLCUP1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLCUP1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLCUP1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLCUP1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLCHAMPIONSHIPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLCHAMPIONSHIPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLCHAMPIONSHIPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLCHAMPIONSHIPBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLCHAMPIONSHIP1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLCHAMPIONSHIP1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLCHAMPIONSHIP1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEFLCHAMPIONSHIP1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXEERSTEDIVTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXEERSTEDIVSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXEERSTEDIVGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXEERSTEDIVBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXECULPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXECULPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXECULPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXECULPBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXEBASKETBALLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXEASLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXDPWTTOP5": [
+"Sports",
+"quadratic",
+1
+],
+"KXDPWTTOP20": [
+"Sports",
+"quadratic",
+1
+],
+"KXDPWTTOP10": [
+"Sports",
+"quadratic",
+1
+],
+"KXDPWT3BALL": [
+"Sports",
+"quadratic",
+1
+],
+"KXDPWORLDTOURMAKECUT": [
+"Sports",
+"quadratic",
+1
+],
+"KXDPWORLDTOUR": [
+"Sports",
+"quadratic",
+1
+],
+"KXDOTA2TOTALMAPS": [
+"Sports",
+"quadratic",
+1
+],
+"KXDOTA2MAP": [
+"Sports",
+"quadratic",
+1
+],
+"KXDOTA2GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXDIMAYORTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXDIMAYORSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXDIMAYORGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXDIMAYORBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXDIMAYORADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXDFBPOKALTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXDFBPOKALTEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXDFBPOKALSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXDFBPOKALSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXDFBPOKALGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXDFBPOKALFTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXDFBPOKALBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXDFBPOKALADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXDFBPOKAL1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXDFBPOKAL1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXDFBPOKAL1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXDFBPOKAL1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXDENSUPERLIGATOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXDENSUPERLIGASPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXDENSUPERLIGAGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXDENSUPERLIGABTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXDELGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXDBBFGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXDAVISCUPSETWINNER": [
+"Sports",
+"quadratic",
+1
+],
+"KXDAVISCUPMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXDAVISCUP": [
+"Sports",
+"quadratic",
+1
+],
+"KXDARTSMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXCZENBLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXCZEFNLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXCZEFNLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXCZEFNLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXCZEFNLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXCZEFLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXCZEFLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXCZEFLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXCZEFLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXCS2TOTALMAPS": [
+"Sports",
+"quadratic",
+1
+],
+"KXCS2SPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXCS2QUALIFIERS": [
+"Sports",
+"quadratic",
+1
+],
+"KXCS2MAP": [
+"Sports",
+"quadratic",
+1
+],
+"KXCS2GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXCS2": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOUPEDEFRANCETOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOUPEDEFRANCESPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOUPEDEFRANCEGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOUPEDEFRANCEBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOUPEDEFRANCEADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPPAITALIATOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPPAITALIATEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPPAITALIASPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPPAITALIASCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPPAITALIAGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPPAITALIAFTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPPAITALIABTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPPAITALIAADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPPAITALIA1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPPAITALIA1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPPAITALIA1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPPAITALIA1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPADOBRASILTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPADOBRASILSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPADOBRASILGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPADOBRASILBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPADOBRASILADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPADOBRASIL1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPADOBRASIL1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPADOBRASIL1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPADOBRASIL": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPADELREYTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPADELREYSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPADELREYGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPADELREYBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOPADELREYADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLSUDTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLSUDSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLSUDGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLSUDBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLSUDADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLSUD1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLSUD1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLSUD1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLSUD1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLSUD": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLLIBTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLLIBSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLLIBGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLLIBBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLLIBADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLLIB1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLLIB1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLLIB1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLLIB1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXCONMEBOLLIB": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOLLEGEGAMEDAYGUEST": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOLCUPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOLCUPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOLCUPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOLCUPBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXCODTOTALMAPS": [
+"Sports",
+"quadratic",
+1
+],
+"KXCODMAP": [
+"Sports",
+"quadratic",
+1
+],
+"KXCODGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOACHOUTMLBDATE": [
+"Sports",
+"quadratic",
+1
+],
+"KXCOACHOUTMLB": [
+"Sports",
+"quadratic",
+1
+],
+"KXCNBLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXCLUBFGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXCLUBCHANGEMBAPPE": [
+"Sports",
+"quadratic",
+1
+],
+"KXCHSBLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXCHLLDPTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXCHLLDPSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXCHLLDPGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXCHLLDPBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXCHAMPTOUR": [
+"Sports",
+"quadratic",
+1
+],
+"KXCFBUNRANKEDUPSET": [
+"Sports",
+"quadratic",
+1
+],
+"KXCBATOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXCBASPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXCBAGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXCANPLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXCANPLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXCANPLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXCANPLADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGAWTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGAWSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGAWGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGAWBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGATOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGATEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGASPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGASCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGAGOAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGAGAME": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXBUNDESLIGAFTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGAFIRSTGOAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGABTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGA2TOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGA2SPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGA2HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGA2HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGA2HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGA2H": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGA2GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGA2BTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGA1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGA1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGA1HSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGA1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXBUNDESLIGA1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXBULLETBRAWLTOP": [
+"Sports",
+"quadratic",
+1
+],
+"KXBULLETBRAWL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBULFLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBULFLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXBULFLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBULFLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXBSNFGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBSLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBSLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXBSLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRYSONCOURSERECORDS": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRASILEIROTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRASILEIROTEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRASILEIROSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRASILEIROSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRASILEIROGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRASILEIROFTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRASILEIROBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRASILEIROBTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRASILEIROBSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRASILEIROBGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRASILEIROBBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRASILEIROB1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRASILEIROB1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRASILEIROB1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRASILEIROB1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRASILEIRO1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRASILEIRO1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRASILEIRO1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXBRASILEIRO1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXBOXINGVICROUND": [
+"Sports",
+"quadratic",
+1
+],
+"KXBOXINGROUNDS": [
+"Sports",
+"quadratic",
+1
+],
+"KXBOXINGMOV": [
+"Sports",
+"quadratic",
+1
+],
+"KXBOXINGDISTANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXBOXING": [
+"Sports",
+"quadratic",
+1
+],
+"KXBOTOLATOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBOTOLASPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXBOTOLAGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBOTOLABTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXBOLPDIVGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBNXTGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBNBLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBLEAGUEONEGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBIHD1GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBELGIANPLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBELGIANPLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXBELGIANPLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBELGIANPLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXBELCHALLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBELCHALLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXBELCHALLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBELCHALLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXBCLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBCLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBBWSERIEAGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBBSERIEATOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBBSERIEASPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXBBSERIEAGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBBSERIEA2GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBBLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXBBLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXBBLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXBAREKNUCKLEMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXAUTBUNDESTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXAUTBUNDESSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXAUTBUNDESGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXAUTBUNDESBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXAUTBSLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXATPT5RANK": [
+"Sports",
+"quadratic",
+1
+],
+"KXATPSETWINNER": [
+"Sports",
+"quadratic",
+1
+],
+"KXATPRETIRE": [
+"Sports",
+"quadratic",
+1
+],
+"KXATPMATCH": [
+"Sports",
+"quadratic_with_maker_fees",
+1
+],
+"KXATPGTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXATPGSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXATPFINALSQUAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXATPEXACTMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXATPDOUBLES": [
+"Sports",
+"quadratic",
+1
+],
+"KXATPCHALLENGERSETWINNER": [
+"Sports",
+"quadratic",
+1
+],
+"KXATPCHALLENGERMATCH": [
+"Sports",
+"quadratic",
+1
+],
+"KXATPCHALLENGERDOUBLES": [
+"Sports",
+"quadratic",
+1
+],
+"KXATP1RANK": [
+"Sports",
+"quadratic",
+1
+],
+"KXATP": [
+"Sports",
+"quadratic",
+1
+],
+"KXARGPREMDIVTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXARGPREMDIVSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXARGPREMDIVGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXARGPREMDIVBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXARGPREMDIVADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXARGNACBTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXARGNACBSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXARGNACBGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXARGNACBBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXARGNACBADVANCE": [
+"Sports",
+"quadratic",
+1
+],
+"KXARGLNBGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXAPFDDHTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXAPFDDHSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXAPFDDHGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXAPFDDHBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXALLSVENSKANTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXALLSVENSKANSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXALLSVENSKANGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXALLSVENSKANBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXALEAGUEWTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXALEAGUEWSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXALEAGUEWGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXALEAGUEWBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXALEAGUETOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXALEAGUESPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXALEAGUEGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXALEAGUEBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXALEAGUE1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXALEAGUE1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXALEAGUE1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXALEAGUE1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXAHLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXAFCCLTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXAFCCLTEAMTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXAFCCLSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXAFCCLSCORE": [
+"Sports",
+"quadratic",
+1
+],
+"KXAFCCLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXAFCCLFTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXAFCCLBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXAFCCL2TOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXAFCCL2SPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXAFCCL2GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXAFCCL2BTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXAFCCL1HTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXAFCCL1HSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXAFCCL1HBTTS": [
+"Sports",
+"quadratic",
+1
+],
+"KXAFCCL1H": [
+"Sports",
+"quadratic",
+1
+],
+"KXACBTOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXACBSPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXACBGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXABLGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXABATOTAL": [
+"Sports",
+"quadratic",
+1
+],
+"KXABASPREAD": [
+"Sports",
+"quadratic",
+1
+],
+"KXABAGAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXABA2GAME": [
+"Sports",
+"quadratic",
+1
+],
+"KXWINDSPEEDSFO": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXWINDSPEEDNYC": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXWINDSPEEDCHI": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXWINDSPEEDBOS": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXWAVEWAIMEA": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXWAVESTPETE": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXWAVESTAUGUSTINE": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXWAVERINCON": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXWAVENYHARBOR": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXWAVEDIAMONDSHOALS": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXWAVECOLUMBIABAR": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXTTNSNOWM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXTSNOWFALLBIGSKYM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXTROPSTORM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXTORNADO": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXSUGARBUSHOPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXSTRATTONOPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXSTOWESNOW": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXSTOWEOPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXSTEVENSSNOW": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXSTEAMBOATOPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXSNOWXMASEVE": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXSNOWTHANKSGIVING": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXSNOWNYE": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXSNOWCHRISTMAS": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXSNOWBIRDOPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXSNOWBASINOPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXSNOW": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXSJCLOWT": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXSIERRAOPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXSEASNOWM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINXMASEVE": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINWPBM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINWKND": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINTTNM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINTPAM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINTHANKSGIVING": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINSTLM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINSNYC": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINSLAX": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINSGFM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINSFOM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINSEAM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINSATXM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINPVDM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINPITM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINPHXM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINPHILM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINORLM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINOKCM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINNYE": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINNYCM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINNOLAM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINNAPAM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINMKEM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINMINM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINMIAM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINLVM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINLEXM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINLAXM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAININDM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINHOUM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINEWRM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINDTWM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINDSEA": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINDSAN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINDPHIL": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINDENM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINDDET": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINDDAL": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINDCM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINDCHI": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINDALM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINCMHM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINCLLM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINCHRISTMAS": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINCHIM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINBOSM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINAUSM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINATLM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAINABQM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXRAIN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXPITSNOWM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXPHILSNOWM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXPARKCSNOW": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXPARKCOPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXNYEPRECIPNYC": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXNYCSNOWM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXNORTHSTARSNOW": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXNORTHSTAROPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXNEXTCAT5HURDATE": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXNAMEDSTORM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXMSPSNOWM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXMSPDAILYSNOW": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXMKESNOWM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXMAMMOTHSNOW": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXMACYSPARADEWX": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTTTN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTSFO": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTSEA": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTSDF": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTSATX": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTSAN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTPHX": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTPHIL": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTORL": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTOKC": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTNYC": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTNOLA": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTMIN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTMIA": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTLV": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTLAX": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTHOU": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTEWR": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTDEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTDC": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTDAL": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTCHI": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTBOS": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTAUS": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWTATL": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWCVHHH": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWCSBGR": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWCRJTT": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXLOWCEHAM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXKEYSTONESNOW": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXJACKSONOPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHURRLANDNE3": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHURRLANDFL4": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHURRICANENAMES": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHURRICANE": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHURPATHNC": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHURPATHHAWAII": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHURCTOTMAJ": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHURCTOT": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHURCITYTPA": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHURCAT": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHMONTHRANGE": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHMONTH": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHTTTN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHTSFO": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHTSEA": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHTSDF": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHTSATX": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHTSAN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHTPHX": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHTORL": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHTOKC": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHTNOLA": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHTMIN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHTLV": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHTHOU": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHTEWR": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHTDC": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHTDAL": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHTBOS": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHTATL": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHPHIL": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHNY": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHMIA": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHLAX": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHDEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHCRKSI": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHCRJTT": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHCLTFM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHCHI": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHIGHAUS": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHEAVENLYOPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXHDDCVG": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXFIRSTSNOWNYC": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXFIRSTSNOWMSP": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXFIRSTSNOWMKE": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXFIRSTSNOWMCI": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXFIRSTSNOWCVG": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXFIRSTSNOWCLE": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXFIRSTSNOWCHI": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXEARTHQUAKECALIFORNIA": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXDETSNOWM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXDENSNOWM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXDEERVALLEYOPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXDCSNOWM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXCLTSNOWM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXCHISNOWM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXBOSSNOWM": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXBIGSKYOPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXBIGGESTQUAKEMONTH": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXBIGGESTQUAKE": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXBIGBEAROPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXBEAVERSNOW": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXBEAVEROPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXBALDYOPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXBACHELOROPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXASPENMTNOPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXALYOPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXALTASNOW": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXALTAOPEN": [
+"Climate and Weather",
+"quadratic",
+1
+],
+"KXWTIW": [
+"Commodities",
+"quadratic",
+1
+],
+"KXWTITHRESHOLD": [
+"Commodities",
+"quadratic",
+1
+],
+"KXWTIMIN": [
+"Commodities",
+"quadratic",
+1
+],
+"KXWTIMAX": [
+"Commodities",
+"quadratic",
+1
+],
+"KXWTILOWM": [
+"Commodities",
+"quadratic",
+1
+],
+"KXWTIHIT": [
+"Commodities",
+"quadratic",
+1
+],
+"KXWTIHIGHM": [
+"Commodities",
+"quadratic",
+1
+],
+"KXWTIH": [
+"Commodities",
+"quadratic",
+1
+],
+"KXWTI": [
+"Commodities",
+"quadratic",
+1
+],
+"KXWHENWTIHIT": [
+"Commodities",
+"quadratic",
+1
+],
+"KXTTFW": [
+"Commodities",
+"quadratic",
+1
+],
+"KXTTFMON": [
+"Commodities",
+"quadratic",
+1
+],
+"KXTTFD": [
+"Commodities",
+"quadratic",
+1
+],
+"KXSILVERW": [
+"Commodities",
+"quadratic",
+1
+],
+"KXSILVERTHRESHOLD": [
+"Commodities",
+"quadratic",
+1
+],
+"KXSILVERMON": [
+"Commodities",
+"quadratic",
+1
+],
+"KXSILVERHIGHM": [
+"Commodities",
+"quadratic",
+1
+],
+"KXSILVERH": [
+"Commodities",
+"quadratic",
+1
+],
+"KXSILVEREVENT": [
+"Commodities",
+"quadratic",
+1
+],
+"KXSILVERD": [
+"Commodities",
+"quadratic",
+1
+],
+"KXSELECTEDHAM": [
+"Commodities",
+"quadratic",
+1
+],
+"KXPLATINUMH": [
+"Commodities",
+"quadratic",
+1
+],
+"KXPJMWESTW": [
+"Commodities",
+"quadratic",
+1
+],
+"KXPJMDOMW": [
+"Commodities",
+"quadratic",
+1
+],
+"KXPJMAEPDAYW": [
+"Commodities",
+"quadratic",
+1
+],
+"KXPJMAEPDAYM": [
+"Commodities",
+"quadratic",
+1
+],
+"KXPALLADIUMHIGHM": [
+"Commodities",
+"quadratic",
+1
+],
+"KXPALLADIUMH": [
+"Commodities",
+"quadratic",
+1
+],
+"KXOPUS48Y": [
+"Commodities",
+"quadratic",
+1
+],
+"KXOPUS48OY": [
+"Commodities",
+"quadratic",
+1
+],
+"KXNATGASW": [
+"Commodities",
+"quadratic",
+1
+],
+"KXNATGASMON": [
+"Commodities",
+"quadratic",
+1
+],
+"KXNATGASLOWM": [
+"Commodities",
+"quadratic",
+1
+],
+"KXNATGASHIGHM": [
+"Commodities",
+"quadratic",
+1
+],
+"KXNATGASD": [
+"Commodities",
+"quadratic",
+1
+],
+"KXMISOINDW": [
+"Commodities",
+"quadratic",
+1
+],
+"KXMISOINDM": [
+"Commodities",
+"quadratic",
+1
+],
+"KXGPT55Y": [
+"Commodities",
+"quadratic",
+1
+],
+"KXGOLDW": [
+"Commodities",
+"quadratic",
+1
+],
+"KXGOLDTHRESHOLD": [
+"Commodities",
+"quadratic",
+1
+],
+"KXGOLDMON": [
+"Commodities",
+"quadratic",
+1
+],
+"KXGOLDLOWM": [
+"Commodities",
+"quadratic",
+1
+],
+"KXGOLDHIT": [
+"Commodities",
+"quadratic",
+1
+],
+"KXGOLDHIGHM": [
+"Commodities",
+"quadratic",
+1
+],
+"KXGOLDH": [
+"Commodities",
+"quadratic",
+1
+],
+"KXGOLDEVENT": [
+"Commodities",
+"quadratic",
+1
+],
+"KXGOLDDIRY": [
+"Commodities",
+"quadratic",
+1
+],
+"KXGOLDD": [
+"Commodities",
+"quadratic",
+1
+],
+"KXGEMINI35OY": [
+"Commodities",
+"quadratic",
+1
+],
+"KXGBT55OY": [
+"Commodities",
+"quadratic",
+1
+],
+"KXEUBEEFQ": [
+"Commodities",
+"quadratic",
+1
+],
+"KXERCOTWESTW": [
+"Commodities",
+"quadratic",
+1
+],
+"KXERCOTWESTM": [
+"Commodities",
+"quadratic",
+1
+],
+"KXERCOTNORTHW": [
+"Commodities",
+"quadratic",
+1
+],
+"KXERCOTNORTHM": [
+"Commodities",
+"quadratic",
+1
+],
+"KXERCOTHOUW": [
+"Commodities",
+"quadratic",
+1
+],
+"KXERCOTHOUM": [
+"Commodities",
+"quadratic",
+1
+],
+"KXCOPPERW": [
+"Commodities",
+"quadratic",
+1
+],
+"KXCOPPERMON": [
+"Commodities",
+"quadratic",
+1
+],
+"KXCOPPERHIGHM": [
+"Commodities",
+"quadratic",
+1
+],
+"KXCOPPEREVENT": [
+"Commodities",
+"quadratic",
+1
+],
+"KXCOPPERD": [
+"Commodities",
+"quadratic",
+1
+],
+"KXBRENTW": [
+"Commodities",
+"quadratic",
+1
+],
+"KXBRENTTHRESHOLD": [
+"Commodities",
+"quadratic",
+1
+],
+"KXBRENTMON": [
+"Commodities",
+"quadratic",
+1
+],
+"KXBRENTLOWM": [
+"Commodities",
+"quadratic",
+1
+],
+"KXBRENTHIT": [
+"Commodities",
+"quadratic",
+1
+],
+"KXBRENTHIGHM": [
+"Commodities",
+"quadratic",
+1
+],
+"KXBRENTD": [
+"Commodities",
+"quadratic",
+1
+],
+"KXAPTROT": [
+"Commodities",
+"quadratic",
+1
+]
+}
+}
