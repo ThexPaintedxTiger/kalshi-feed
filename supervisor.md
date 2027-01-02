@@ -1,5 +1,5 @@
 # Supervisor report
-Checked 2027-01-02 08:22 UTC · pretend money only
+Checked 2027-01-02 08:23 UTC · pretend money only
 
 ## STARTING
 It is running. Results this small are mostly luck, good or bad.
@@ -24,10 +24,10 @@ Too early to estimate a finish date.
 ## The team
 | Bot | Job | On the same goal? | Last seen |
 |---|---|---|---|
-| Trader | places paper bets from the $10 | yes | 1 min ago |
-| Practice tester | same rule, outside the $10: 0 settled, - | yes | 1 min ago |
+| Trader | places paper bets from the $10 | yes | 2 min ago |
+| Practice tester | same rule, outside the $10: 0 settled, - | yes | 2 min ago |
 | Supervisor | checks, flags, pauses, restarts | yes | now |
-| Kalshi data feed | separate research, supplies the sports list | separate goal | 10 min ago |
+| Kalshi data feed | separate research, supplies the sports list | separate goal | 0 min ago |
 | Old Paper Desk (crypto) | retired: it lost $24.43 in pretend money | no | off |
 
 ## Flags
