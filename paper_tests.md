@@ -1,9 +1,9 @@
 # Practice tests
-Updated 2027-01-02 12:08 UTC · pretend money only · separate from the $10 and the main 300-bet test
+Updated 2027-01-02 12:27 UTC · pretend money only · separate from the $10 and the main 300-bet test
 
 | Practice test | Orders waiting | Bets open | Settled | Won | Needed to break even | Return after fees | Likely range | Status |
 |---|---|---|---|---|---|---|---|---|
-| Wait for a better price | 54 | 0 | 0 | 0 | 0.0 | - | - to - | just started (mostly luck) |
+| Wait for a better price | 55 | 0 | 0 | 0 | 0.0 | - | - to - | just started (mostly luck) |
 | Fight favorites, one cent better | 0 | 0 | 0 | 0 | 0.0 | - | - to - | just started (mostly luck) |
 
 ## What each test is and why it was picked

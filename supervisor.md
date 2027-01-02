@@ -1,5 +1,5 @@
 # Supervisor report
-Checked 2027-01-02 12:08 UTC · pretend money only
+Checked 2027-01-02 12:27 UTC · pretend money only
 
 ## STARTING
 It is running. Results this small are mostly luck, good or bad.
@@ -27,9 +27,9 @@ What old games say: This same rule on 12,677 old games (late November to January
 | Bot | Job | On the same goal? | Last seen |
 |---|---|---|---|
 | Trader | places paper bets from the $10 | yes | 1 min ago |
-| Practice tester | same rule, outside the $10: 11 settled, +10.9% | yes | 1 min ago |
+| Practice tester | same rule, outside the $10: 13 settled, +11.2% | yes | 1 min ago |
 | Supervisor | checks, flags, pauses, restarts | yes | now |
-| Kalshi data feed | separate research, supplies the sports list | separate goal | 3 min ago |
+| Kalshi data feed | separate research, supplies the sports list | separate goal | 22 min ago |
 | Old Paper Desk (crypto) | retired: it lost $24.43 in pretend money | no | off |
 
 ## Flags
@@ -38,7 +38,7 @@ What old games say: This same rule on 12,677 old games (late November to January
 ## Practice tests (separate, never touch the $10)
 | Practice test | Orders waiting | Bets open | Settled | Won | Needed to break even | Return after fees | Likely range | Status |
 |---|---|---|---|---|---|---|---|---|
-| Wait for a better price | 54 | 0 | 0 | 0 | 0.0 | - | - to - | just started (mostly luck) |
+| Wait for a better price | 55 | 0 | 0 | 0 | 0.0 | - | - to - | just started (mostly luck) |
 | Fight favorites, one cent better | 0 | 0 | 0 | 0 | 0.0 | - | - to - | just started (mostly luck) |
 
 Details: [paper_tests.md](paper_tests.md)
@@ -50,4 +50,4 @@ No settled bet is 12 hours old yet, so none has had its second look.
 - Nothing needed fixing.
 
 ## Why the last run skipped bets
-too thin: 9557, same game: 145, wide price gap: 34.
+too thin: 9620, same game: 146, wide price gap: 30.
