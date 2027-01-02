@@ -51,3 +51,4 @@
 {"date":"2026-12-30","repoMB":18.2959,"hotMB":{"predictions":7.3896,"backtest":10.1336,"snapshots":0,"updates":0,"maker":1.3036,"facts":0},"archiveMB":{"predictions":0,"backtest":0,"snapshots":0,"updates":0,"maker":0,"facts":0}}
 {"date":"2026-12-31","repoMB":10.2051,"hotMB":{"predictions":7.5747,"backtest":10.3393,"snapshots":0,"updates":0,"maker":1.3441,"facts":0},"archiveMB":{"predictions":0,"backtest":0,"snapshots":0,"updates":0,"maker":0,"facts":0}}
 {"date":"2027-01-01","repoMB":12.5371,"hotMB":{"predictions":4.3767,"backtest":5.6816,"snapshots":0,"updates":0,"maker":0.8695,"facts":0},"archiveMB":{"predictions":0.4386,"backtest":0.5507,"snapshots":0,"updates":0,"maker":0.0625,"facts":0}}
+{"date":"2027-01-02","repoMB":13.7158,"hotMB":{"predictions":4.502,"backtest":5.7002,"snapshots":0,"updates":0,"maker":0.9094,"facts":0},"archiveMB":{"predictions":0.4386,"backtest":0.5507,"snapshots":0,"updates":0,"maker":0.0625,"facts":0}}
