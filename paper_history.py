@@ -189,5 +189,57 @@ def main():
           f" | {time.time() - t0:.0f}s | calls {dict(calls)}")
 
 
+def fills():
+    """Second pass: lowest and highest trade price in each hour of the same markets, to test resting (waiting) orders.
+    Row: [ticker, [low], [high]]; item i covers the time from the quote at HOURS[i] to the next one (the last: until the close)."""
+    t0, todo = time.time(), []
+    with lzma.open("history.jsonl.xz", "rt") as f:
+        for line in f:
+            r = json.loads(line)
+            if any(b > 0 and 10 <= a - b <= 60 and v >= 300 and 500 <= max(b, 1000 - a) <= 980 for b, a, v in zip(r[7], r[8], r[9])):
+                todo.append(r)
+    todo.sort(key=lambda r: -r[2])
+    batches, cur = [], []
+    for r in todo:
+        if cur and (len(cur) == 100 or cur[0][2] - r[2] > 6 * 3600):
+            batches.append(cur)
+            cur = []
+        cur.append(r)
+    batches += [cur] if cur else []
+    print("markets", len(todo), "batches", len(batches))
+
+    def one(b):
+        d = get("/markets/candlesticks", market_tickers=",".join(r[0] for r in b), period_interval=60,
+                start_ts=min(r[2] for r in b) - 27 * 3600, end_ts=max(max(r[2], r[4]) for r in b) + 3600)
+        by, out = {m["market_ticker"]: m.get("candlesticks") or [] for m in d.get("markets") or []}, []
+        for r in b:
+            cs = sorted(by.get(r[0], []), key=lambda x: x["end_period_ts"])
+            at = [sum(c["end_period_ts"] <= r[2] - k * 3600 for c in cs) for k in HOURS] + [len(cs)]
+            lo, hi = [], []
+            for i in range(len(at) - 1):
+                p = [c.get("price") or {} for c in cs[at[i]:at[i + 1]]]
+                l, h = ([float(x[k]) for x in p if x.get(k) not in (None, "")] for k in ("low_dollars", "high_dollars"))
+                lo.append(round(min(l) * 1000) if l else -1), hi.append(round(max(h) * 1000) if h else -1)
+            out.append([r[0], lo, hi])
+        return out
+
+    probe = one(batches[0])
+    print("probe:", json.dumps(probe[:2]))
+    assert any(max(x[1]) > 0 for x in probe), "no trade prices came back: check the candle fields"
+    n = bad = 0
+    with lzma.open("fills.jsonl.xz", "wt", preset=6) as out, cf.ThreadPoolExecutor(4) as ex:
+        for i in range(0, len(batches), 60):
+            for f in [ex.submit(one, b) for b in batches[i:i + 60]]:
+                try:
+                    got = f.result()
+                except Exception as e:
+                    bad += 1
+                    print("batch failed:", str(e)[:80])
+                    continue
+                n += len(got)
+                out.writelines(json.dumps(x, separators=(",", ":")) + "\n" for x in got)
+    print(f"wrote {n} markets, {os.path.getsize('fills.jsonl.xz') / 1e6:.1f} MB, failed batches {bad} | {time.time() - t0:.0f}s | calls {dict(calls)}")
+
+
 if __name__ == "__main__":
-    main()
+    fills() if os.getenv("MODE") == "fills" else main()
