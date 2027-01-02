@@ -10,7 +10,7 @@ SCOREKEEPER: settles bets from real results, tracks profit/loss per algorithm an
 
 Run every 30 min (GitHub Actions). State lives in paper_state.json, report in scorecard.md.
 """
-import calendar, json, math, os, random, time, urllib.parse, urllib.request
+import calendar, json, math, os, random, time, urllib.error, urllib.parse, urllib.request
 
 API = "https://api.elections.kalshi.com/trade-api/v2"
 STATE, SCORE = "paper_state.json", "scorecard.md"
@@ -41,8 +41,15 @@ def allowed_series():
 def get(path, **q):
     url = API + path + ("?" + urllib.parse.urlencode(q) if q else "")
     req = urllib.request.Request(url, headers={"User-Agent": "kalshi-paper-lab"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+    for wait in (2, 5, 10, 20, None):  # be polite: pause between calls, back off on 429/5xx
+        time.sleep(0.3)
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if wait is None or (e.code != 429 and e.code < 500):
+                raise
+            time.sleep(wait)
 
 
 def markets(pages=5, **q):
