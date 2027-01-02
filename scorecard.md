@@ -1,18 +1,28 @@
-# Kalshi Paper Lab scorecard
-Updated 2027-01-02 08:09 UTC
+# Paper sports bot scorecard
+Updated 2027-01-02 08:21 UTC · pretend money only · see [supervisor.md](supervisor.md) for what it means
 
-Cash **$2.80** · open bets 8 ($7.20 at risk) · equity $10.00 · start $10.00 · settled 0 · realized P/L **$+0.00**
+Equity **$10.00** (started $10.00, never topped up) · cash $0.07 · 11 open bets
 
-## Algorithms (all series)
-| algo | bets | win % | ROI | edge/contract |
-|---|---|---|---|---|
+| | Settled | Won | Wins needed to break even | Profit | Return | Likely range |
+|---|---|---|---|---|---|---|
+| Paper bets | 0 | 0 | 0.0 | $+0.00 | - | - to - |
+| Practice (outside the $10) | 0 | 0 | 0.0 | $+0.00 | - | - to - |
 
-## Best trades found (algo + series, 10+ bets, by ROI)
-| algo | series | bets | ROI |
-|---|---|---|---|
-
-## Easiest series to predict (market Brier, lower = easier, 20+ settled)
-| series | markets | Brier |
+## Open bets
+| Bet | Side | Cost |
 |---|---|---|
+| Queens University wins | NO | $0.94 |
+| Full Game: Over 125.5 points scored | YES | $0.96 |
+| North Dakota St. wins by over 23.5 points | NO | $0.83 |
+| Full Game: Over 208.5 points scored | YES | $0.91 |
+| Final score Brentford FC wins 3-1? | NO | $0.95 |
+| Full Game: Over 23.5 points scored | YES | $0.90 |
+| Cagliari wins by more than 1.5 goals? | NO | $0.88 |
+| Will Alexander Shevchenko win set 1 in the Ben Shelton vs Alexander Shevchenko m | NO | $0.83 |
+| Jacksonville wins by over 27.5 points? | NO | $0.96 |
+| Will Ryan Joyce win the Ross Smith vs Ryan Joyce darts match? | NO | $0.84 |
+| Final score Liverpool FC wins 3-1? | NO | $0.93 |
 
-Paper trading only. A result counts only after enough settled bets; early numbers are noise.
+## Last 15 settled
+| Bet | Side | Cost | Result | Profit |
+|---|---|---|---|---|
