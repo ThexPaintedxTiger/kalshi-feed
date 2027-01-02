@@ -1,0 +1,833 @@
+{
+ "at": "2027-01-02T12:07:26.330Z",
+ "health": null,
+ "source": "cloud fallback (prices as logged, not live)",
+ "markets": [
+  {
+   "k": "KXT20MATCH-27JAN020315PSCST-ST",
+   "title": "Sydney Thunder wins",
+   "cat": "Sports",
+   "event": "KXT20MATCH-27JAN020315PSCST",
+   "res": "2027-01-02T12:15:00.000Z",
+   "logged": true,
+   "b": 0.43,
+   "a": 0.44,
+   "mid": 0.435,
+   "est": {
+    "market": 0.435,
+    "ensemble": 0.4382,
+    "calib": 0.4433,
+    "nn": 0.435
+   },
+   "synced": false
+  },
+  {
+   "k": "KXT20MATCH-27JAN020315PSCST-PSC",
+   "title": "Perth Scorchers wins",
+   "cat": "Sports",
+   "event": "KXT20MATCH-27JAN020315PSCST",
+   "res": "2027-01-02T12:15:00.000Z",
+   "logged": true,
+   "b": 0.66,
+   "a": 0.67,
+   "mid": 0.665,
+   "est": {
+    "market": 0.665,
+    "ensemble": 0.6763,
+    "calib": 0.6765,
+    "nn": 0.665
+   },
+   "synced": false
+  },
+  {
+   "k": "KXALEAGUETOTAL-27JAN02SYDBRR-3",
+   "title": "Will over 2.5 goals be scored? — Over 2.5 goals scored",
+   "cat": "Sports",
+   "event": "KXALEAGUETOTAL-27JAN02SYDBRR",
+   "res": "2027-01-02T12:40:00.000Z",
+   "logged": true,
+   "b": 0.55,
+   "a": 0.56,
+   "mid": 0.555,
+   "est": {
+    "market": 0.555,
+    "ladder": 0.555,
+    "ensemble": 0.563,
+    "calib": 0.5821,
+    "nn": 0.555
+   },
+   "synced": false
+  },
+  {
+   "k": "KXYTVIEWSHIGH-YE27JAN-5.5M",
+   "title": "Will Kanye West have above 5.5M daily views at any point during December 2026? — Above 5.5M",
+   "cat": "Entertainment",
+   "event": "KXYTVIEWSHIGH-YE27JAN",
+   "res": "2027-01-02T15:00:00.000Z",
+   "logged": true,
+   "b": 0.01,
+   "a": 0.08,
+   "mid": 0.045,
+   "est": {
+    "market": 0.045,
+    "ensemble": 0.0409,
+    "calib": 0.0463,
+    "nn": 0.045
+   },
+   "synced": false
+  },
+  {
+   "k": "KXYTVIEWSHIGH-KEN27JAN-7.0M",
+   "title": "Will Kendrick Lamar have above 7M daily views at any point during December 2026? — Above 7M",
+   "cat": "Entertainment",
+   "event": "KXYTVIEWSHIGH-KEN27JAN",
+   "res": "2027-01-02T15:00:00.000Z",
+   "logged": true,
+   "b": 0.03,
+   "a": 0.04,
+   "mid": 0.035,
+   "est": {
+    "market": 0.035,
+    "ensemble": 0.0314,
+    "calib": 0.0347,
+    "nn": 0.035
+   },
+   "synced": false
+  },
+  {
+   "k": "KXYTVIEWSHIGH-ARI27JAN-26.0M",
+   "title": "Will Ariana Grande have above 26M daily views at any point during December 2026? — Above 26M",
+   "cat": "Entertainment",
+   "event": "KXYTVIEWSHIGH-ARI27JAN",
+   "res": "2027-01-02T15:00:00.000Z",
+   "logged": true,
+   "b": 0.01,
+   "a": 0.05,
+   "mid": 0.03,
+   "est": {
+    "market": 0.03,
+    "ladder": 0.0267,
+    "ensemble": 0.0268,
+    "calib": 0.0274,
+    "nn": 0.03
+   },
+   "synced": false
+  },
+  {
+   "k": "KXYTVIEWSHIGH-ARI27JAN-25.5M",
+   "title": "Will Ariana Grande have above 25.5M daily views at any point during December 2026? — Above 25.5M",
+   "cat": "Entertainment",
+   "event": "KXYTVIEWSHIGH-ARI27JAN",
+   "res": "2027-01-02T15:00:00.000Z",
+   "logged": true,
+   "b": 0.01,
+   "a": 0.05,
+   "mid": 0.03,
+   "est": {
+    "market": 0.03,
+    "ladder": 0.0267,
+    "ensemble": 0.0268,
+    "calib": 0.0273,
+    "nn": 0.03
+   },
+   "synced": false
+  },
+  {
+   "k": "KXARTISTSTREAMSY-GAGA26DEC31-11.0B",
+   "title": "Will Lady Gaga have 11000000000 Streams on Luminate during January 01 - December 31, 2026? — Above 11B",
+   "cat": "Entertainment",
+   "event": "KXARTISTSTREAMSY-GAGA26DEC31",
+   "res": "2027-01-02T15:00:00.000Z",
+   "logged": true,
+   "b": 0.93,
+   "a": 0.99,
+   "mid": 0.96,
+   "est": {
+    "market": 0.96,
+    "ensemble": 0.9656,
+    "calib": 0.9693,
+    "nn": 0.96
+   },
+   "synced": false
+  },
+  {
+   "k": "KXARTISTSTREAMSY-MICHAE26DEC31-40.0M",
+   "title": "Will Michael Bibi have 40000000 Streams on Luminate during January 01 - December 31, 2026? — Above 40M",
+   "cat": "Entertainment",
+   "event": "KXARTISTSTREAMSY-MICHAE26DEC31",
+   "res": "2027-01-02T15:00:00.000Z",
+   "logged": true,
+   "b": 0.01,
+   "a": 0.05,
+   "mid": 0.03,
+   "est": {
+    "market": 0.03,
+    "ensemble": 0.0268,
+    "calib": 0.0289,
+    "nn": 0.03
+   },
+   "synced": false
+  },
+  {
+   "k": "KXEPLGAME-27JAN02BRIMUN-MUN",
+   "title": "Manchester United wins",
+   "cat": "Sports",
+   "event": "KXEPLGAME-27JAN02BRIMUN",
+   "res": "2027-01-02T15:30:00.000Z",
+   "logged": true,
+   "b": 0.23,
+   "a": 0.24,
+   "mid": 0.235,
+   "est": {
+    "market": 0.235,
+    "ensemble": 0.2309,
+    "calib": 0.243,
+    "nn": 0.235
+   },
+   "synced": false
+  },
+  {
+   "k": "KXLALIGAGAME-27JAN02RVCATM-ATM",
+   "title": "Atletico wins",
+   "cat": "Sports",
+   "event": "KXLALIGAGAME-27JAN02RVCATM",
+   "res": "2027-01-02T16:00:00.000Z",
+   "logged": true,
+   "b": 0.58,
+   "a": 0.59,
+   "mid": 0.585,
+   "est": {
+    "market": 0.585,
+    "ensemble": 0.5945,
+    "calib": 0.6066,
+    "nn": 0.585
+   },
+   "synced": false
+  },
+  {
+   "k": "KXALEAGUETOTAL-27JAN02SYDBRR-4",
+   "title": "Will over 3.5 goals be scored? — Over 3.5 goals scored",
+   "cat": "Sports",
+   "event": "KXALEAGUETOTAL-27JAN02SYDBRR",
+   "res": "2027-01-02T12:40:00.000Z",
+   "logged": true,
+   "b": 0.22,
+   "a": 0.23,
+   "mid": 0.225,
+   "est": {
+    "market": 0.225,
+    "ladder": 0.225,
+    "ensemble": 0.2206,
+    "calib": 0.2277,
+    "nn": 0.225
+   },
+   "synced": false
+  },
+  {
+   "k": "KXATPMATCH-27JAN02SHESHE2-SHE",
+   "title": "Ben Shelton wins",
+   "cat": "Sports",
+   "event": "KXATPMATCH-27JAN02SHESHE2",
+   "res": "2027-01-02T13:10:00.000Z",
+   "logged": true,
+   "b": 0.87,
+   "a": 0.88,
+   "mid": 0.875,
+   "est": {
+    "market": 0.875,
+    "ensemble": 0.8861,
+    "calib": 0.8905,
+    "nn": 0.875
+   },
+   "synced": false
+  },
+  {
+   "k": "KXODIMATCH-27JAN020100MAJTITMFHSTR-MFHSTR",
+   "title": "Mustafa Fragrance House Strikers wins",
+   "cat": "Sports",
+   "event": "KXODIMATCH-27JAN020100MAJTITMFHSTR",
+   "res": "2027-01-02T14:00:00.000Z",
+   "logged": true,
+   "b": 0.4,
+   "a": 0.42,
+   "mid": 0.41,
+   "est": {
+    "market": 0.41,
+    "ensemble": 0.4125,
+    "calib": 0.4237,
+    "nn": 0.41
+   },
+   "synced": false
+  },
+  {
+   "k": "KXTRUMPAPPROVE-27JAN02-E37.9",
+   "title": "Will Trump's RCP approval average be exactly 37.9 on Jan 2, 2027? — 37.9%",
+   "cat": "Politics",
+   "event": "KXTRUMPAPPROVE-27JAN02",
+   "res": "2027-01-02T17:59:00.000Z",
+   "logged": true,
+   "b": 0.89,
+   "a": 0.96,
+   "mid": 0.925,
+   "est": {
+    "market": 0.925,
+    "ensemble": 0.9333,
+    "calib": 0.9342,
+    "nn": 0.925
+   },
+   "synced": false
+  },
+  {
+   "k": "KXBTCD-27JAN0208-T46999.99",
+   "title": "Bitcoin price on Jan 2, 2027? — $47,000 or above",
+   "cat": "Crypto",
+   "event": "KXBTCD-27JAN0208",
+   "res": "2027-01-02T13:00:00.000Z",
+   "logged": true,
+   "b": 0.75,
+   "a": 0.76,
+   "mid": 0.755,
+   "est": {
+    "market": 0.755,
+    "crypto_fair": 0.6773,
+    "ladder": 0.755,
+    "ensemble": 0.7471,
+    "calib": 0.7735,
+    "nn": 0.755
+   },
+   "synced": false
+  },
+  {
+   "k": "KXTEMPNYCHS-27JAN0208-T34.99",
+   "title": "Will the temp in New York City be above 34.99° on Jan 2, 2027 at 8am EST? — 35° or above",
+   "cat": "Climate and Weather",
+   "event": "KXTEMPNYCHS-27JAN0208",
+   "res": "2027-01-02T13:00:00.000Z",
+   "logged": true,
+   "b": 0.07,
+   "a": 0.08,
+   "mid": 0.075,
+   "est": {
+    "market": 0.075,
+    "weather_idx": 0.5049,
+    "ensemble": 0.0698,
+    "calib": 0.0827,
+    "nn": 0.075
+   },
+   "synced": false
+  },
+  {
+   "k": "KXTRUMPAPPROVE-27JAN02-E37.8",
+   "title": "Will Trump's RCP approval average be exactly 37.8 on Jan 2, 2027? — 37.8%",
+   "cat": "Politics",
+   "event": "KXTRUMPAPPROVE-27JAN02",
+   "res": "2027-01-02T17:59:00.000Z",
+   "logged": true,
+   "b": 0.04,
+   "a": 0.1,
+   "mid": 0.07,
+   "est": {
+    "market": 0.07,
+    "ensemble": 0.065,
+    "calib": 0.0719,
+    "nn": 0.07
+   },
+   "synced": false
+  },
+  {
+   "k": "KXETHD-27JAN0208-T1534.99",
+   "title": "Ethereum price at Jan 2, 2027 at 8am EST? — $1,535 or above",
+   "cat": "Crypto",
+   "event": "KXETHD-27JAN0208",
+   "res": "2027-01-02T13:00:00.000Z",
+   "logged": true,
+   "b": 0.16,
+   "a": 0.18,
+   "mid": 0.17,
+   "est": {
+    "market": 0.17,
+    "crypto_fair": 0.2515,
+    "ladder": 0.17,
+    "ensemble": 0.1854,
+    "calib": 0.1747,
+    "nn": 0.17
+   },
+   "synced": false
+  },
+  {
+   "k": "KXTEMPMIAH-27JAN0208-T58.99",
+   "title": "Will the temp in Miami be above 58.99° on Jan 2, 2027 at 8am EST? — 59° or above",
+   "cat": "Climate and Weather",
+   "event": "KXTEMPMIAH-27JAN0208",
+   "res": "2027-01-02T13:00:00.000Z",
+   "logged": true,
+   "b": 0.7,
+   "a": 0.75,
+   "mid": 0.725,
+   "est": {
+    "market": 0.725,
+    "weather_idx": 0.2837,
+    "ladder": 0.725,
+    "ensemble": 0.7376,
+    "calib": 0.7164,
+    "nn": 0.725
+   },
+   "synced": false
+  },
+  {
+   "k": "KXBTCD-27JAN0208-T47099.99",
+   "title": "Bitcoin price on Jan 2, 2027? — $47,100 or above",
+   "cat": "Crypto",
+   "event": "KXBTCD-27JAN0208",
+   "res": "2027-01-02T13:00:00.000Z",
+   "logged": true,
+   "b": 0.43,
+   "a": 0.44,
+   "mid": 0.435,
+   "est": {
+    "market": 0.435,
+    "crypto_fair": 0.458,
+    "ladder": 0.435,
+    "ensemble": 0.4452,
+    "calib": 0.4458,
+    "nn": 0.435
+   },
+   "synced": false
+  },
+  {
+   "k": "KXTEMPMIAH-27JAN0208-T59.99",
+   "title": "Will the temp in Miami be above 59.99° on Jan 2, 2027 at 8am EST? — 60° or above",
+   "cat": "Climate and Weather",
+   "event": "KXTEMPMIAH-27JAN0208",
+   "res": "2027-01-02T13:00:00.000Z",
+   "logged": true,
+   "b": 0.11,
+   "a": 0.13,
+   "mid": 0.12,
+   "est": {
+    "market": 0.12,
+    "weather_idx": 0.1655,
+    "ladder": 0.12,
+    "ensemble": 0.1142,
+    "calib": 0.1281,
+    "nn": 0.12
+   },
+   "synced": false
+  },
+  {
+   "k": "KXBTCMAXH-BTC-27JAN0208-4720000",
+   "title": "Will BTC’s trimmed mean be above $47,200.00 before 8 AM EST? — Above $47,200.00",
+   "cat": "Crypto",
+   "event": "KXBTCMAXH-BTC-27JAN0208",
+   "res": "2027-01-02T13:00:00.000Z",
+   "logged": true,
+   "b": 0.25,
+   "a": 0.29,
+   "mid": 0.27,
+   "est": {
+    "market": 0.27,
+    "crypto_fair": 0.2468,
+    "ladder": 0.27,
+    "ensemble": 0.26,
+    "calib": 0.2845,
+    "nn": 0.27
+   },
+   "synced": false
+  },
+  {
+   "k": "KXTEMPLAXHS-27JAN0208-T50.99",
+   "title": "Will the temp in Coastal Los Angeles be above 50.99° on Jan 2, 2027 at 8am EST? — 51° or above",
+   "cat": "Climate and Weather",
+   "event": "KXTEMPLAXHS-27JAN0208",
+   "res": "2027-01-02T13:00:00.000Z",
+   "logged": true,
+   "b": 0.17,
+   "a": 0.21,
+   "mid": 0.19,
+   "est": {
+    "market": 0.19,
+    "weather_idx": 0.6801,
+    "ensemble": 0.1848,
+    "calib": 0.2173,
+    "nn": 0.19
+   },
+   "synced": false
+  },
+  {
+   "k": "KXETHD-27JAN0208-T1529.99",
+   "title": "Ethereum price at Jan 2, 2027 at 8am EST? — $1,530 or above",
+   "cat": "Crypto",
+   "event": "KXETHD-27JAN0208",
+   "res": "2027-01-02T13:00:00.000Z",
+   "logged": true,
+   "b": 0.54,
+   "a": 0.57,
+   "mid": 0.555,
+   "est": {
+    "market": 0.555,
+    "crypto_fair": 0.557,
+    "ladder": 0.555,
+    "ensemble": 0.5639,
+    "calib": 0.5752,
+    "nn": 0.555
+   },
+   "synced": false
+  },
+  {
+   "k": "KXTEMPLAXHS-27JAN0208-T49.99",
+   "title": "Will the temp in Coastal Los Angeles be above 49.99° on Jan 2, 2027 at 8am EST? — 50° or above",
+   "cat": "Climate and Weather",
+   "event": "KXTEMPLAXHS-27JAN0208",
+   "res": "2027-01-02T13:00:00.000Z",
+   "logged": true,
+   "b": 0.92,
+   "a": 0.93,
+   "mid": 0.925,
+   "est": {
+    "market": 0.925,
+    "weather_idx": 0.8073,
+    "ensemble": 0.9333,
+    "calib": 0.933,
+    "nn": 0.925
+   },
+   "synced": false
+  },
+  {
+   "k": "KXXRPD-27JAN0208-T0.7199",
+   "title": "Ripple price at Jan 2, 2027 at 8am EST? — $0.71991 or above",
+   "cat": "Crypto",
+   "event": "KXXRPD-27JAN0208",
+   "res": "2027-01-02T13:00:00.000Z",
+   "logged": true,
+   "b": 0.52,
+   "a": 0.58,
+   "mid": 0.55,
+   "est": {
+    "market": 0.55,
+    "crypto_fair": 0.563,
+    "ensemble": 0.562,
+    "calib": 0.5657,
+    "nn": 0.55
+   },
+   "synced": false
+  },
+  {
+   "k": "KXTEMPCHIHS-27JAN0208-T36.99",
+   "title": "Will the temp in Chicago Metro Area be above 36.99° on Jan 2, 2027 at 8am EST? — 37° or above",
+   "cat": "Climate and Weather",
+   "event": "KXTEMPCHIHS-27JAN0208",
+   "res": "2027-01-02T13:00:00.000Z",
+   "logged": true,
+   "b": 0.07,
+   "a": 0.09,
+   "mid": 0.08,
+   "est": {
+    "market": 0.08,
+    "weather_idx": 0.2891,
+    "ensemble": 0.0747,
+    "calib": 0.0856,
+    "nn": 0.08
+   },
+   "synced": false
+  },
+  {
+   "k": "KXBTCMINH-BTC-27JAN0208-4700000",
+   "title": "Will BTC’s trimmed mean be below $47,000.00 before 8 AM EST? — Below $47,000.00",
+   "cat": "Crypto",
+   "event": "KXBTCMINH-BTC-27JAN0208",
+   "res": "2027-01-02T13:00:00.000Z",
+   "logged": true,
+   "b": 0.42,
+   "a": 0.43,
+   "mid": 0.425,
+   "est": {
+    "market": 0.425,
+    "crypto_fair": 0.314,
+    "ladder": 0.425,
+    "ensemble": 0.394,
+    "calib": 0.4204,
+    "nn": 0.425
+   },
+   "synced": false
+  },
+  {
+   "k": "KXTEMPCHIHS-27JAN0208-T35.99",
+   "title": "Will the temp in Chicago Metro Area be above 35.99° on Jan 2, 2027 at 8am EST? — 36° or above",
+   "cat": "Climate and Weather",
+   "event": "KXTEMPCHIHS-27JAN0208",
+   "res": "2027-01-02T13:00:00.000Z",
+   "logged": true,
+   "b": 0.94,
+   "a": 0.95,
+   "mid": 0.945,
+   "est": {
+    "market": 0.945,
+    "weather_idx": 0.438,
+    "ensemble": 0.9519,
+    "calib": 0.9483,
+    "nn": 0.945
+   },
+   "synced": false
+  },
+  {
+   "k": "KXBTCMINH-BTC-27JAN0208-4690000",
+   "title": "Will BTC’s trimmed mean be below $46,900.00 before 8 AM EST? — Below $46,900.00",
+   "cat": "Crypto",
+   "event": "KXBTCMINH-BTC-27JAN0208",
+   "res": "2027-01-02T13:00:00.000Z",
+   "logged": true,
+   "b": 0.14,
+   "a": 0.15,
+   "mid": 0.145,
+   "est": {
+    "market": 0.145,
+    "crypto_fair": 0.1431,
+    "ladder": 0.145,
+    "ensemble": 0.1387,
+    "calib": 0.142,
+    "nn": 0.145
+   },
+   "synced": false
+  },
+  {
+   "k": "KXBTCMAXH-BTC-27JAN0208-4750000",
+   "title": "Will BTC’s trimmed mean be above $47,500.00 before 8 AM EST? — Above $47,500.00",
+   "cat": "Crypto",
+   "event": "KXBTCMAXH-BTC-27JAN0208",
+   "res": "2027-01-02T13:00:00.000Z",
+   "logged": true,
+   "b": 0.03,
+   "a": 0.04,
+   "mid": 0.035,
+   "est": {
+    "market": 0.035,
+    "crypto_fair": 0.0081,
+    "ladder": 0.035,
+    "ensemble": 0.0218,
+    "calib": 0.0307,
+    "nn": 0.035
+   },
+   "synced": false
+  },
+  {
+   "k": "KXBTC-27JAN0208-B47050",
+   "title": "Bitcoin price range on Jan 2, 2027? — $47,000 to 47,099.99",
+   "cat": "Crypto",
+   "event": "KXBTC-27JAN0208",
+   "res": "2027-01-02T13:00:00.000Z",
+   "logged": true,
+   "b": 0.32,
+   "a": 0.33,
+   "mid": 0.325,
+   "est": {
+    "market": 0.325,
+    "crypto_fair": 0.2242,
+    "ensemble": 0.292,
+    "calib": 0.3222,
+    "nn": 0.325
+   },
+   "synced": false
+  },
+  {
+   "k": "KXBTC-27JAN0208-B47150",
+   "title": "Bitcoin price range on Jan 2, 2027? — $47,100 to 47,199.99",
+   "cat": "Crypto",
+   "event": "KXBTC-27JAN0208",
+   "res": "2027-01-02T13:00:00.000Z",
+   "logged": true,
+   "b": 0.26,
+   "a": 0.28,
+   "mid": 0.27,
+   "est": {
+    "market": 0.27,
+    "crypto_fair": 0.212,
+    "ensemble": 0.249,
+    "calib": 0.2731,
+    "nn": 0.27
+   },
+   "synced": false
+  },
+  {
+   "k": "KXEPLGAME-27JAN02BRIMUN-BRI",
+   "title": "Brighton wins",
+   "cat": "Sports",
+   "event": "KXEPLGAME-27JAN02BRIMUN",
+   "res": "2027-01-02T15:30:00.000Z",
+   "logged": true,
+   "b": 0.56,
+   "a": 0.57,
+   "mid": 0.565,
+   "est": {
+    "market": 0.565,
+    "ensemble": 0.5737,
+    "calib": 0.5932,
+    "nn": 0.565
+   },
+   "synced": false
+  },
+  {
+   "k": "KXSERIEAGAME-27JAN02FIOLAZ-LAZ",
+   "title": "Lazio wins",
+   "cat": "Sports",
+   "event": "KXSERIEAGAME-27JAN02FIOLAZ",
+   "res": "2027-01-02T17:00:00.000Z",
+   "logged": true,
+   "b": 0.48,
+   "a": 0.49,
+   "mid": 0.485,
+   "est": {
+    "market": 0.485,
+    "ensemble": 0.4906,
+    "calib": 0.5106,
+    "nn": 0.485
+   },
+   "synced": false
+  },
+  {
+   "k": "KXATPMATCH-27JAN02SHESHE2-SHE2",
+   "title": "Aleksandr Shevchenko wins",
+   "cat": "Sports",
+   "event": "KXATPMATCH-27JAN02SHESHE2",
+   "res": "2027-01-02T13:10:00.000Z",
+   "logged": true,
+   "b": 0.21,
+   "a": 0.22,
+   "mid": 0.215,
+   "est": {
+    "market": 0.215,
+    "ensemble": 0.2103,
+    "calib": 0.2191,
+    "nn": 0.215
+   },
+   "synced": false
+  },
+  {
+   "k": "KXSERIEAGAME-27JAN02CAGGEN-CAG",
+   "title": "Cagliari wins",
+   "cat": "Sports",
+   "event": "KXSERIEAGAME-27JAN02CAGGEN",
+   "res": "2027-01-02T14:30:00.000Z",
+   "logged": true,
+   "b": 0.31,
+   "a": 0.32,
+   "mid": 0.315,
+   "est": {
+    "market": 0.315,
+    "ensemble": 0.3135,
+    "calib": 0.3079,
+    "nn": 0.315
+   },
+   "synced": false
+  },
+  {
+   "k": "KXEPLGAME-27JAN02ARSIPS-ARS",
+   "title": "Arsenal wins",
+   "cat": "Sports",
+   "event": "KXEPLGAME-27JAN02ARSIPS",
+   "res": "2027-01-02T18:00:00.000Z",
+   "logged": true,
+   "b": 0.85,
+   "a": 0.86,
+   "mid": 0.855,
+   "est": {
+    "market": 0.855,
+    "ensemble": 0.8666,
+    "calib": 0.8727,
+    "nn": 0.855
+   },
+   "synced": false
+  },
+  {
+   "k": "KXITFMATCH-27JAN02PERKIV-KIV",
+   "title": "Kirill Kivattsev wins",
+   "cat": "Sports",
+   "event": "KXITFMATCH-27JAN02PERKIV",
+   "res": "2027-01-02T14:00:00.000Z",
+   "logged": true,
+   "b": 0.06,
+   "a": 0.07,
+   "mid": 0.065,
+   "est": {
+    "market": 0.065,
+    "ensemble": 0.0601,
+    "calib": 0.0619,
+    "nn": 0.065
+   },
+   "synced": false
+  },
+  {
+   "k": "KXLALIGAGAME-27JAN02RVCATM-TIE",
+   "title": "Tie is the result",
+   "cat": "Sports",
+   "event": "KXLALIGAGAME-27JAN02RVCATM",
+   "res": "2027-01-02T16:00:00.000Z",
+   "logged": true,
+   "b": 0.23,
+   "a": 0.24,
+   "mid": 0.235,
+   "est": {
+    "market": 0.235,
+    "ensemble": 0.2309,
+    "calib": 0.2442,
+    "nn": 0.235
+   },
+   "synced": false
+  },
+  {
+   "k": "KXEPLGAME-27JAN02LFCCOV-LFC",
+   "title": "Liverpool wins",
+   "cat": "Sports",
+   "event": "KXEPLGAME-27JAN02LFCCOV",
+   "res": "2027-01-02T18:00:00.000Z",
+   "logged": true,
+   "b": 0.78,
+   "a": 0.79,
+   "mid": 0.785,
+   "est": {
+    "market": 0.785,
+    "ensemble": 0.7978,
+    "calib": 0.8056,
+    "nn": 0.785
+   },
+   "synced": false
+  },
+  {
+   "k": "KXSERIEATOTAL-27JAN02CAGGEN-3",
+   "title": "Will over 2.5 goals be scored? — Over 2.5 goals scored",
+   "cat": "Sports",
+   "event": "KXSERIEATOTAL-27JAN02CAGGEN",
+   "res": "2027-01-02T15:30:00.000Z",
+   "logged": true,
+   "b": 0.76,
+   "a": 0.77,
+   "mid": 0.765,
+   "est": {
+    "market": 0.765,
+    "ladder": 0.765,
+    "ensemble": 0.7778,
+    "calib": 0.7953,
+    "nn": 0.765
+   },
+   "synced": false
+  },
+  {
+   "k": "KXEPLSPREAD-27JAN02BRIMUN-BRI2",
+   "title": "Brighton wins by more than 1.5 goals?",
+   "cat": "Sports",
+   "event": "KXEPLSPREAD-27JAN02BRIMUN",
+   "res": "2027-01-02T16:30:00.000Z",
+   "logged": true,
+   "b": 0.33,
+   "a": 0.34,
+   "mid": 0.335,
+   "est": {
+    "market": 0.335,
+    "ladder": 0.21,
+    "ensemble": 0.3343,
+    "calib": 0.3567,
+    "nn": 0.335
+   },
+   "synced": false
+  }
+ ]
+}

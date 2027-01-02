@@ -1,0 +1,199 @@
+{
+ "updated": "2027-01-02T12:07:26.334Z",
+ "trade": {
+  "answer": "No — don't trade real money yet",
+  "tone": "bad",
+  "why": "Nothing beats the market. 7038 live markets resolved; the market's own Brier is 0.142. Best so far: ensemble +0.0001 Brier vs market (not significant). Missing evidence: a model whose peeking-safe range stays below zero on 100+ live markets (7038 resolved so far, 3795 events) with picks profitable after fees over 100+ picks.",
+  "next": "Let it keep collecting. The answer changes automatically when a strategy reaches SUCCESS on the live record."
+ },
+ "learning": [
+  "Live record: 7038 of 7130 predictions resolved so far (3795 separate events).",
+  "longshot: retired — 2026-11-10: FAILURE_RETIRE (no measurable edge after 832 resolved; backtest 1334, no difference). Owner approved.",
+  "memory: retired — 2026-11-12: turned off (config v10). 1,164 resolved live markets: Brier vs market +0.0031 (worse), no pick edge. memory.mjs stays as a feature source for the models.",
+  "nn: no edge — needs: whole peeking-safe range below 0 (upper end now +0.0076); 75 more picks; picks' P&L range above 0 (lower end now -1.07)",
+  "crypto_fair: no edge — needs: whole peeking-safe range below 0 (upper end now +0.0298); picks' P&L range above 0 (lower end now -0.1138)",
+  "weather_nws: retired — 2026-11-12: turned OFF (config v10), not retired. +0.335 Brier vs market, 4/30 paper wins: it read one NWS airport station while Kalshi settles on a Synoptic Data metro index. Comes back only after a rebuild against the settlement methodology passes its regression test.",
+  "ensemble: no edge — needs: whole peeking-safe range below 0 (upper end now +0.0017); 49 more picks; picks' P&L range above 0 (lower end now -0.7227)",
+  "calib: no edge — needs: whole peeking-safe range below 0 (upper end now +0.002); 95 more picks; picks' P&L range above 0 (lower end now -1.07)",
+  "ladder: no edge — needs: whole peeking-safe range below 0 (upper end now +0.0216); 49 more picks; picks' P&L range above 0 (lower end now -0.9107)",
+  "weather_idx: failure worse — needs: whole peeking-safe range below 0 (upper end now +0.2368); picks' P&L range above 0 (lower end now -0.172)",
+  "llm: insufficient — needs: 100 more resolved markets; whole peeking-safe range below 0; 100 more picks; picks' P&L range above 0",
+  "Neural network: tested on 19605 past markets it never saw → worse than market (out-of-sample) (Brier 0.1804 vs market 0.18).",
+  "Training history: 189 runs; data grew 736 → 24507 markets; gap vs market 0.0014 → 0.0003 (below 0 = better than market).",
+  "Network learning check: gap vs market by amount of training data 4902→+0.0004, 9804→-0.0002, 14706→+0.0012, 19608→+0.0002 (shrinking = learning; ~0 = copying the market).",
+  "Backtest: 19250 past markets scored.",
+  "Network data: 6381 live + 18126 backtest markets — it reads the whole history, nothing is dropped."
+ ],
+ "watchlist": [
+  {
+   "title": "Bitcoin price on Jan 2, 2027? — $47,000 or above",
+   "cat": "Crypto",
+   "resolvesAt": "2027-01-02T13:00:00.000Z",
+   "predictor": "crypto_fair",
+   "status": "NO_EDGE",
+   "side": "no",
+   "price": 0.25,
+   "ev": 0.0527,
+   "url": "https://kalshi.com/markets/kxbtcd"
+  },
+  {
+   "title": "Will the temp in New York City be above 34.99° on Jan 2, 2027 at 8am EST? — 35° or above",
+   "cat": "Climate and Weather",
+   "resolvesAt": "2027-01-02T13:00:00.000Z",
+   "predictor": "weather_idx",
+   "status": "FAILURE_WORSE",
+   "side": "yes",
+   "price": 0.08,
+   "ev": 0.4149,
+   "url": "https://kalshi.com/markets/kxtempnychs"
+  },
+  {
+   "title": "Ethereum price at Jan 2, 2027 at 8am EST? — $1,535 or above",
+   "cat": "Crypto",
+   "resolvesAt": "2027-01-02T13:00:00.000Z",
+   "predictor": "crypto_fair",
+   "status": "NO_EDGE",
+   "side": "yes",
+   "price": 0.18,
+   "ev": 0.0515,
+   "url": "https://kalshi.com/markets/kxethd"
+  },
+  {
+   "title": "Will the temp in Miami be above 58.99° on Jan 2, 2027 at 8am EST? — 59° or above",
+   "cat": "Climate and Weather",
+   "resolvesAt": "2027-01-02T13:00:00.000Z",
+   "predictor": "weather_idx",
+   "status": "FAILURE_WORSE",
+   "side": "no",
+   "price": 0.3,
+   "ev": 0.3963,
+   "url": "https://kalshi.com/markets/kxtempmiah"
+  },
+  {
+   "title": "Will the temp in Miami be above 59.99° on Jan 2, 2027 at 8am EST? — 60° or above",
+   "cat": "Climate and Weather",
+   "resolvesAt": "2027-01-02T13:00:00.000Z",
+   "predictor": "weather_idx",
+   "status": "FAILURE_WORSE",
+   "side": "yes",
+   "price": 0.13,
+   "ev": 0.0255,
+   "url": "https://kalshi.com/markets/kxtempmiah"
+  },
+  {
+   "title": "Will the temp in Coastal Los Angeles be above 50.99° on Jan 2, 2027 at 8am EST? — 51° or above",
+   "cat": "Climate and Weather",
+   "resolvesAt": "2027-01-02T13:00:00.000Z",
+   "predictor": "weather_idx",
+   "status": "FAILURE_WORSE",
+   "side": "yes",
+   "price": 0.21,
+   "ev": 0.4501,
+   "url": "https://kalshi.com/markets/kxtemplaxhs"
+  },
+  {
+   "title": "Will the temp in Coastal Los Angeles be above 49.99° on Jan 2, 2027 at 8am EST? — 50° or above",
+   "cat": "Climate and Weather",
+   "resolvesAt": "2027-01-02T13:00:00.000Z",
+   "predictor": "weather_idx",
+   "status": "FAILURE_WORSE",
+   "side": "no",
+   "price": 0.08,
+   "ev": 0.1027,
+   "url": "https://kalshi.com/markets/kxtemplaxhs"
+  },
+  {
+   "title": "Will the temp in Chicago Metro Area be above 36.99° on Jan 2, 2027 at 8am EST? — 37° or above",
+   "cat": "Climate and Weather",
+   "resolvesAt": "2027-01-02T13:00:00.000Z",
+   "predictor": "weather_idx",
+   "status": "FAILURE_WORSE",
+   "side": "yes",
+   "price": 0.09,
+   "ev": 0.1891,
+   "url": "https://kalshi.com/markets/kxtempchihs"
+  }
+ ],
+ "checks": [
+  {
+   "name": "Pipeline ran recently",
+   "ok": true,
+   "detail": "last scan 3 min ago (cloud)"
+  },
+  {
+   "name": "Scans on schedule (every 10 min)",
+   "ok": false,
+   "detail": "2 scans in the last 3 h (expect ~18)"
+  },
+  {
+   "name": "Live daemon heartbeat",
+   "ok": false,
+   "detail": "no heartbeat (daemon not running; cloud fallback only)"
+  },
+  {
+   "name": "New predictions are being logged",
+   "ok": true,
+   "detail": "30 logged in the last hour"
+  },
+  {
+   "name": "Outcomes are being collected",
+   "ok": true,
+   "detail": "8599/8611 predictions due >24 h ago have an official result; 40 newer ones awaiting Kalshi's settlement"
+  },
+  {
+   "name": "Scorecard matches the logs",
+   "ok": true,
+   "detail": "scorecard counts 7130, log has 7130 (+1712 shadow rows scored separately)"
+  },
+  {
+   "name": "Leakage eval is 0 (no future data in predictions or training)",
+   "ok": true,
+   "detail": "0 violations across 7 checks"
+  },
+  {
+   "name": "No duplicate predictions",
+   "ok": true,
+   "detail": "34 repeat rows ignored (first logged row counts)"
+  },
+  {
+   "name": "Backtest sample unbiased",
+   "ok": true,
+   "detail": "YES 0.468 vs price 0.4693"
+  },
+  {
+   "name": "Network checked in the last 2 h",
+   "ok": true,
+   "detail": "trained 4 min ago on 24507 markets"
+  },
+  {
+   "name": "Bet-size safety held (≤5% per bet)",
+   "ok": true,
+   "detail": "largest bet 4.9324%"
+  },
+  {
+   "name": "Paper money adds up",
+   "ok": true,
+   "detail": "14 portfolios checked"
+  },
+  {
+   "name": "Outside data: Coinbase crypto agent",
+   "ok": true,
+   "detail": "11/11 markets got an outside estimate, 3 min ago"
+  },
+  {
+   "name": "Outside data: weather agent",
+   "ok": true,
+   "detail": "7/7 markets got an outside estimate, 3 min ago"
+  },
+  {
+   "name": "Storage has room (archive + limits)",
+   "ok": true,
+   "detail": "14.2568 MB in GitHub, ~2174 days to 1024 MB · 3 files archived"
+  }
+ ],
+ "problems": 2,
+ "needs": [
+  "The live daemon isn't running on your computer. Start it with start.sh (Mac/Linux) or start.cmd (Windows); see docs/manual.md. Until then only the 10-minute cloud fallback runs.",
+  "FYI: weather_idx — needs: whole peeking-safe range below 0 (upper end now +0.2368); picks' P&L range above 0 (lower end now -0.172) (the agent decides; see docs/lessons.md)"
+ ]
+}

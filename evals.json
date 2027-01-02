@@ -1,0 +1,2568 @@
+{
+ "at": "2027-01-02T12:07:24.113Z",
+ "cfg": 14,
+ "alpha": 0.05,
+ "family": 17,
+ "alphaEach": 0.0029411764705882353,
+ "frozenAt": "2026-11-12T03:00:00Z",
+ "note": "Verdicts come only from live predictions (logged before resolution by a model trained on earlier-settled markets), judged by a confidence sequence that stays valid under constant peeking. alpha is split across every predictor and variant ever tried (Bonferroni). Settings were chosen on data settled before frozenAt; nothing after it is used for tuning.",
+ "market": {
+  "n": 7038,
+  "events": 3795,
+  "brier": 0.142
+ },
+ "controls": {
+  "cash": {
+   "perPick": 0
+  },
+  "coinFlip": {
+   "n": 7038,
+   "perPick": -0.033321,
+   "sequence": {
+    "lo": -0.056445,
+    "hi": -0.011687
+   }
+  }
+ },
+ "shadow": {
+  "n": 1681,
+  "events": 1628,
+  "note": "Excluded categories, logged for comparison only. Not in any verdict, portfolio or training set. Ordinary 95% intervals: descriptive.",
+  "byCategory": [
+   {
+    "cat": "Sports",
+    "n": 1681,
+    "brierMarket": 0.1789
+   }
+  ],
+  "models": {
+   "ensemble": {
+    "n": 1681,
+    "diff": -0.0001,
+    "lo": -0.0004,
+    "hi": 0.0003
+   },
+   "calib": {
+    "n": 1681,
+    "diff": 0.0001,
+    "lo": -0.0007,
+    "hi": 0.0008
+   },
+   "nn": {
+    "n": 1681,
+    "diff": -0.0002,
+    "lo": -0.0005,
+    "hi": 0.0002
+   },
+   "ladder": {
+    "n": 349,
+    "diff": 0.0076,
+    "lo": -0.0035,
+    "hi": 0.0187
+   }
+  }
+ },
+ "models": {
+  "longshot": {
+   "model": "longshot",
+   "status": "RETIRED",
+   "n": 1015,
+   "events": 348,
+   "picks": 0,
+   "brier": 0.1543,
+   "brierMarket": 0.1542,
+   "vsMarket": {
+    "snapshot95": {
+     "diff": 0.0004,
+     "lo": -0.0006,
+     "hi": 0.0014,
+     "events": 348
+    },
+    "logLoss": {
+     "diff": 0.0017,
+     "lo": -0.0027,
+     "hi": 0.0062,
+     "events": 348
+    },
+    "sequence": {
+     "lo": -0.074581,
+     "hi": 0.075389,
+     "mean": 0.000404,
+     "alpha": 0.0029411764705882353,
+     "bound": 1,
+     "note": "valid however often it is looked at"
+    }
+   },
+   "money": {
+    "n": 0,
+    "wins": 0,
+    "total": 0,
+    "perPick": null,
+    "sequence": {
+     "lo": null,
+     "hi": null
+    }
+   },
+   "byCategory": [
+    {
+     "cat": "Sports",
+     "n": 368,
+     "diff": 0.0003,
+     "lo": -0.0013,
+     "hi": 0.0019,
+     "events": 192
+    },
+    {
+     "cat": "Crypto",
+     "n": 184,
+     "diff": 0.0028,
+     "lo": -0.0002,
+     "hi": 0.0058,
+     "events": 48
+    },
+    {
+     "cat": "Financials",
+     "n": 134,
+     "diff": 0,
+     "lo": -0.0046,
+     "hi": 0.0046,
+     "events": 16
+    },
+    {
+     "cat": "Commodities",
+     "n": 117,
+     "diff": -0.0009,
+     "lo": -0.0032,
+     "hi": 0.0015,
+     "events": 16
+    },
+    {
+     "cat": "?",
+     "n": 99,
+     "diff": -0.0012,
+     "lo": -0.0034,
+     "hi": 0.0011,
+     "events": 32
+    },
+    {
+     "cat": "Climate and Weather",
+     "n": 56,
+     "diff": 0.0014,
+     "lo": -0.002,
+     "hi": 0.0048,
+     "events": 22
+    },
+    {
+     "cat": "Economics",
+     "n": 42,
+     "diff": -0.001,
+     "lo": -0.0022,
+     "hi": 0.0001,
+     "events": 29
+    },
+    {
+     "cat": "Politics",
+     "n": 8,
+     "diff": 0.0023,
+     "lo": -0.0076,
+     "hi": 0.0123,
+     "events": 3
+    },
+    {
+     "cat": "Entertainment",
+     "n": 4,
+     "diff": 0.0055,
+     "lo": null,
+     "hi": null,
+     "events": 1
+    },
+    {
+     "cat": "Elections",
+     "n": 2,
+     "diff": -0.0011,
+     "lo": -0.0022,
+     "hi": -0.0001,
+     "events": 2
+    },
+    {
+     "cat": "Science and Technology",
+     "n": 1,
+     "diff": -0.0011,
+     "lo": null,
+     "hi": null,
+     "events": 1
+    }
+   ],
+   "byLead": [
+    {
+     "lead": ">240 min",
+     "n": 435,
+     "diff": -0.0012,
+     "lo": -0.0024,
+     "hi": -0.0001,
+     "events": 155
+    },
+    {
+     "lead": "≤60 min",
+     "n": 255,
+     "diff": 0.0012,
+     "lo": -0.0009,
+     "hi": 0.0033,
+     "events": 77
+    },
+    {
+     "lead": "≤240 min",
+     "n": 223,
+     "diff": 0.0018,
+     "lo": -0.0005,
+     "hi": 0.0042,
+     "events": 107
+    },
+    {
+     "lead": "≤30 min",
+     "n": 67,
+     "diff": -0.0011,
+     "lo": -0.0034,
+     "hi": 0.0013,
+     "events": 40
+    },
+    {
+     "lead": "≤120 min",
+     "n": 35,
+     "diff": 0.0056,
+     "lo": -0.0006,
+     "hi": 0.0118,
+     "events": 19
+    }
+   ],
+   "calibration": [
+    {
+     "bin": "0–10%",
+     "n": 197,
+     "said": 0.051,
+     "happened": 0.0508
+    },
+    {
+     "bin": "10–20%",
+     "n": 118,
+     "said": 0.1403,
+     "happened": 0.178
+    },
+    {
+     "bin": "20–30%",
+     "n": 92,
+     "said": 0.2466,
+     "happened": 0.2935
+    },
+    {
+     "bin": "30–40%",
+     "n": 74,
+     "said": 0.3584,
+     "happened": 0.4595
+    },
+    {
+     "bin": "40–50%",
+     "n": 101,
+     "said": 0.4505,
+     "happened": 0.4752
+    },
+    {
+     "bin": "50–60%",
+     "n": 100,
+     "said": 0.5463,
+     "happened": 0.67
+    },
+    {
+     "bin": "60–70%",
+     "n": 68,
+     "said": 0.6404,
+     "happened": 0.7353
+    },
+    {
+     "bin": "70–80%",
+     "n": 65,
+     "said": 0.7514,
+     "happened": 0.7538
+    },
+    {
+     "bin": "80–90%",
+     "n": 80,
+     "said": 0.8514,
+     "happened": 0.825
+    },
+    {
+     "bin": "90–100%",
+     "n": 120,
+     "said": 0.9507,
+     "happened": 0.9417
+    }
+   ],
+   "misses": [
+    {
+     "ticker": "KXITFDOUBLES-26NOV10KNIROBCARELA-CARELA",
+     "title": "Carroll / Elamin wins",
+     "said": 0.9786,
+     "market": 0.97,
+     "outcome": "no",
+     "worseBy": 0.3378
+    },
+    {
+     "ticker": "KXTRUMPAPPROVE-26NOV10-E38.8",
+     "title": "Will Trump's RCP approval average be exactly 38.8 on Nov 10, 2026? — 38.8%",
+     "said": 0.9746,
+     "market": 0.965,
+     "outcome": "no",
+     "worseBy": 0.3206
+    },
+    {
+     "ticker": "KXTRUMPAPPROVE-26NOV10-U38.8",
+     "title": "Will Trump's RCP approval average be below 38.8 on Nov 10, 2026? — Below 38.8%",
+     "said": 0.0254,
+     "market": 0.035,
+     "outcome": "yes",
+     "worseBy": 0.3206
+    },
+    {
+     "ticker": "KXITFDOUBLES-26NOV10KNIROBCARELA-KNIROB",
+     "title": "Knis / Robas wins",
+     "said": 0.0254,
+     "market": 0.035,
+     "outcome": "yes",
+     "worseBy": 0.3206
+    },
+    {
+     "ticker": "KXITFMATCH-26NOV10YMESNO-SNO",
+     "title": "Charlie Snow wins",
+     "said": 0.0336,
+     "market": 0.045,
+     "outcome": "yes",
+     "worseBy": 0.2921
+    }
+   ],
+   "why": "2026-11-10: FAILURE_RETIRE (no measurable edge after 832 resolved; backtest 1334, no difference). Owner approved."
+  },
+  "memory": {
+   "model": "memory",
+   "status": "RETIRED",
+   "n": 841,
+   "events": 281,
+   "picks": 125,
+   "brier": 0.1341,
+   "brierMarket": 0.1306,
+   "vsMarket": {
+    "snapshot95": {
+     "diff": 0.0023,
+     "lo": -0.001,
+     "hi": 0.0057,
+     "events": 281
+    },
+    "logLoss": {
+     "diff": 0.0139,
+     "lo": -0.0029,
+     "hi": 0.0308,
+     "events": 281
+    },
+    "sequence": {
+     "lo": -0.090697,
+     "hi": 0.095306,
+     "mean": 0.002305,
+     "alpha": 0.0029411764705882353,
+     "bound": 1,
+     "note": "valid however often it is looked at"
+    }
+   },
+   "money": {
+    "n": 125,
+    "wins": 52,
+    "total": -11.62,
+    "perPick": -0.025811,
+    "sequence": {
+     "lo": -0.569357,
+     "hi": 0.517735
+    }
+   },
+   "byCategory": [
+    {
+     "cat": "Crypto",
+     "n": 302,
+     "diff": 0.0045,
+     "lo": -0.0019,
+     "hi": 0.0109,
+     "events": 91
+    },
+    {
+     "cat": "Commodities",
+     "n": 135,
+     "diff": 0.0131,
+     "lo": -0.0049,
+     "hi": 0.0311,
+     "events": 29
+    },
+    {
+     "cat": "Climate and Weather",
+     "n": 113,
+     "diff": 0.0033,
+     "lo": -0.0026,
+     "hi": 0.0092,
+     "events": 47
+    },
+    {
+     "cat": "Economics",
+     "n": 100,
+     "diff": 0,
+     "lo": 0,
+     "hi": 0,
+     "events": 42
+    },
+    {
+     "cat": "Sports",
+     "n": 86,
+     "diff": -0.0061,
+     "lo": -0.0146,
+     "hi": 0.0024,
+     "events": 50
+    },
+    {
+     "cat": "Financials",
+     "n": 58,
+     "diff": 0.0009,
+     "lo": -0.0006,
+     "hi": 0.0024,
+     "events": 11
+    },
+    {
+     "cat": "Science and Technology",
+     "n": 34,
+     "diff": 0,
+     "lo": 0,
+     "hi": 0,
+     "events": 6
+    },
+    {
+     "cat": "Politics",
+     "n": 6,
+     "diff": 0,
+     "lo": 0,
+     "hi": 0,
+     "events": 2
+    },
+    {
+     "cat": "Entertainment",
+     "n": 5,
+     "diff": 0,
+     "lo": null,
+     "hi": null,
+     "events": 1
+    },
+    {
+     "cat": "Elections",
+     "n": 2,
+     "diff": 0,
+     "lo": 0,
+     "hi": 0,
+     "events": 2
+    }
+   ],
+   "byLead": [
+    {
+     "lead": "≤60 min",
+     "n": 375,
+     "diff": 0.0045,
+     "lo": -0.002,
+     "hi": 0.0111,
+     "events": 119
+    },
+    {
+     "lead": ">240 min",
+     "n": 185,
+     "diff": 0.0016,
+     "lo": -0.0027,
+     "hi": 0.006,
+     "events": 81
+    },
+    {
+     "lead": "≤30 min",
+     "n": 137,
+     "diff": 0.0047,
+     "lo": -0.0013,
+     "hi": 0.0106,
+     "events": 84
+    },
+    {
+     "lead": "≤240 min",
+     "n": 106,
+     "diff": -0.004,
+     "lo": -0.0101,
+     "hi": 0.0021,
+     "events": 57
+    },
+    {
+     "lead": "≤120 min",
+     "n": 38,
+     "diff": -0.0011,
+     "lo": -0.0053,
+     "hi": 0.0031,
+     "events": 24
+    }
+   ],
+   "calibration": [
+    {
+     "bin": "0–10%",
+     "n": 190,
+     "said": 0.0495,
+     "happened": 0.0368
+    },
+    {
+     "bin": "10–20%",
+     "n": 94,
+     "said": 0.1484,
+     "happened": 0.1596
+    },
+    {
+     "bin": "20–30%",
+     "n": 90,
+     "said": 0.2479,
+     "happened": 0.2889
+    },
+    {
+     "bin": "30–40%",
+     "n": 51,
+     "said": 0.3498,
+     "happened": 0.451
+    },
+    {
+     "bin": "40–50%",
+     "n": 69,
+     "said": 0.4451,
+     "happened": 0.5507
+    },
+    {
+     "bin": "50–60%",
+     "n": 48,
+     "said": 0.5532,
+     "happened": 0.6042
+    },
+    {
+     "bin": "60–70%",
+     "n": 47,
+     "said": 0.6372,
+     "happened": 0.6809
+    },
+    {
+     "bin": "70–80%",
+     "n": 41,
+     "said": 0.7468,
+     "happened": 0.8049
+    },
+    {
+     "bin": "80–90%",
+     "n": 66,
+     "said": 0.8527,
+     "happened": 0.7576
+    },
+    {
+     "bin": "90–100%",
+     "n": 145,
+     "said": 0.9486,
+     "happened": 0.9793
+    }
+   ],
+   "misses": [
+    {
+     "ticker": "KXHYPED-26NOV1018-T72.2499",
+     "title": "HYPE price on Nov 10, 2026? — $72.25 or above",
+     "said": 0.99,
+     "market": 0.915,
+     "outcome": "no",
+     "worseBy": 2.1401
+    },
+    {
+     "ticker": "KXHYPE-26NOV1017-B72",
+     "title": "HYPE price on Nov 10, 2026? — $72 to 72.9999",
+     "said": 0.0132,
+     "market": 0.09,
+     "outcome": "yes",
+     "worseBy": 1.9196
+    },
+    {
+     "ticker": "KXDOTA2MAP-26NOV101030ILTWROS-1-ILTW",
+     "title": "iLTW TEAM wins map 1",
+     "said": 0.9624,
+     "market": 0.85,
+     "outcome": "no",
+     "worseBy": 1.3836
+    },
+    {
+     "ticker": "KXGOLDH-26NOV1014-T4021.99",
+     "title": "Will the gold close price be above 4021.99 USD/ounce on November 10, 2026 at 2:00 PM ET? — Above $4021.99",
+     "said": 0.0698,
+     "market": 0.24,
+     "outcome": "yes",
+     "worseBy": 1.235
+    },
+    {
+     "ticker": "KXHYPED-26NOV1018-T72.4999",
+     "title": "HYPE price on Nov 10, 2026? — $72.5 or above",
+     "said": 0.8918,
+     "market": 0.815,
+     "outcome": "no",
+     "worseBy": 0.5364
+    }
+   ],
+   "why": "2026-11-12: turned off (config v10). 1,164 resolved live markets: Brier vs market +0.0031 (worse), no pick edge. memory.mjs stays as a feature source for the models."
+  },
+  "nn": {
+   "model": "nn",
+   "status": "NO_EDGE",
+   "n": 6343,
+   "events": 3555,
+   "picks": 25,
+   "brier": 0.1401,
+   "brierMarket": 0.1399,
+   "vsMarket": {
+    "snapshot95": {
+     "diff": 0.0002,
+     "lo": 0.0001,
+     "hi": 0.0004,
+     "events": 3555
+    },
+    "logLoss": {
+     "diff": 0.0006,
+     "lo": 0.0002,
+     "hi": 0.001,
+     "events": 3555
+    },
+    "sequence": {
+     "lo": -0.007119,
+     "hi": 0.007566,
+     "mean": 0.000223,
+     "alpha": 0.0029411764705882353,
+     "bound": 1,
+     "note": "valid however often it is looked at"
+    }
+   },
+   "money": {
+    "n": 25,
+    "wins": 19,
+    "total": 5.82,
+    "perPick": 0.276729,
+    "sequence": {
+     "lo": -1.07,
+     "hi": 1
+    }
+   },
+   "byCategory": [
+    {
+     "cat": "Crypto",
+     "n": 2426,
+     "diff": 0.0001,
+     "lo": -0.0002,
+     "hi": 0.0004,
+     "events": 1315
+    },
+    {
+     "cat": "Climate and Weather",
+     "n": 1462,
+     "diff": 0.0002,
+     "lo": 0,
+     "hi": 0.0004,
+     "events": 864
+    },
+    {
+     "cat": "Financials",
+     "n": 744,
+     "diff": 0.001,
+     "lo": 0.0006,
+     "hi": 0.0014,
+     "events": 435
+    },
+    {
+     "cat": "Commodities",
+     "n": 646,
+     "diff": 0.0005,
+     "lo": -0.0001,
+     "hi": 0.0011,
+     "events": 314
+    },
+    {
+     "cat": "Economics",
+     "n": 573,
+     "diff": 0.0001,
+     "lo": -0.0004,
+     "hi": 0.0005,
+     "events": 325
+    },
+    {
+     "cat": "Politics",
+     "n": 239,
+     "diff": 0.0001,
+     "lo": -0.0002,
+     "hi": 0.0005,
+     "events": 139
+    },
+    {
+     "cat": "Entertainment",
+     "n": 125,
+     "diff": -0.0006,
+     "lo": -0.0012,
+     "hi": -0.0001,
+     "events": 92
+    },
+    {
+     "cat": "Science and Technology",
+     "n": 101,
+     "diff": -0.0001,
+     "lo": -0.0002,
+     "hi": 0,
+     "events": 52
+    },
+    {
+     "cat": "?",
+     "n": 20,
+     "diff": -0.0018,
+     "lo": -0.0058,
+     "hi": 0.0022,
+     "events": 14
+    },
+    {
+     "cat": "Elections",
+     "n": 7,
+     "diff": 0.0007,
+     "lo": -0.0001,
+     "hi": 0.0015,
+     "events": 5
+    }
+   ],
+   "byLead": [
+    {
+     "lead": "≤60 min",
+     "n": 1900,
+     "diff": 0.0001,
+     "lo": -0.0002,
+     "hi": 0.0005,
+     "events": 1048
+    },
+    {
+     "lead": ">240 min",
+     "n": 1579,
+     "diff": 0.0001,
+     "lo": -0.0001,
+     "hi": 0.0004,
+     "events": 923
+    },
+    {
+     "lead": "≤240 min",
+     "n": 1348,
+     "diff": 0.0004,
+     "lo": 0.0001,
+     "hi": 0.0006,
+     "events": 818
+    },
+    {
+     "lead": "≤30 min",
+     "n": 881,
+     "diff": 0,
+     "lo": -0.0006,
+     "hi": 0.0005,
+     "events": 548
+    },
+    {
+     "lead": "≤120 min",
+     "n": 635,
+     "diff": 0.0005,
+     "lo": 0.0001,
+     "hi": 0.0009,
+     "events": 391
+    }
+   ],
+   "calibration": [
+    {
+     "bin": "0–10%",
+     "n": 1287,
+     "said": 0.0541,
+     "happened": 0.0427
+    },
+    {
+     "bin": "10–20%",
+     "n": 714,
+     "said": 0.1502,
+     "happened": 0.1373
+    },
+    {
+     "bin": "20–30%",
+     "n": 653,
+     "said": 0.2462,
+     "happened": 0.2389
+    },
+    {
+     "bin": "30–40%",
+     "n": 581,
+     "said": 0.3502,
+     "happened": 0.3821
+    },
+    {
+     "bin": "40–50%",
+     "n": 557,
+     "said": 0.4488,
+     "happened": 0.4596
+    },
+    {
+     "bin": "50–60%",
+     "n": 521,
+     "said": 0.5449,
+     "happened": 0.5605
+    },
+    {
+     "bin": "60–70%",
+     "n": 364,
+     "said": 0.6492,
+     "happened": 0.6484
+    },
+    {
+     "bin": "70–80%",
+     "n": 409,
+     "said": 0.7461,
+     "happened": 0.7824
+    },
+    {
+     "bin": "80–90%",
+     "n": 426,
+     "said": 0.8525,
+     "happened": 0.8568
+    },
+    {
+     "bin": "90–100%",
+     "n": 831,
+     "said": 0.9444,
+     "happened": 0.9663
+    }
+   ],
+   "misses": [
+    {
+     "ticker": "KXHYPE-26NOV1017-B72",
+     "title": "HYPE price on Nov 10, 2026? — $72 to 72.9999",
+     "said": 0.0659,
+     "market": 0.09,
+     "outcome": "yes",
+     "worseBy": 0.3117
+    },
+    {
+     "ticker": "KXNASDAQ100U-26NOV10H1600-T27659.99",
+     "title": "Will the Nasdaq-100 be above 27659.99 at the end of Nov 10, 2026 at 4pm EST? — 27,660 or above",
+     "said": 0.126,
+     "market": 0.155,
+     "outcome": "yes",
+     "worseBy": 0.2071
+    },
+    {
+     "ticker": "KXINXU-26NOV10H1300-T7489.9999",
+     "title": "Will the S&P 500 be above 7489.9999 on Nov 10, 2026 at 1pm EST? — 7,490 or above",
+     "said": 0.7339,
+     "market": 0.675,
+     "outcome": "no",
+     "worseBy": 0.2
+    },
+    {
+     "ticker": "KXHYPED-26NOV1013-T70.9999",
+     "title": "HYPE price on Nov 10, 2026? — $71 or above",
+     "said": 0.5779,
+     "market": 0.495,
+     "outcome": "no",
+     "worseBy": 0.1793
+    },
+    {
+     "ticker": "KXINXU-26NOV10H1300-T7494.9999",
+     "title": "Will the S&P 500 be above 7494.9999 on Nov 10, 2026 at 1pm EST? — 7,495 or above",
+     "said": 0.6247,
+     "market": 0.555,
+     "outcome": "no",
+     "worseBy": 0.1703
+    }
+   ],
+   "why": "needs: whole peeking-safe range below 0 (upper end now +0.0076); 75 more picks; picks' P&L range above 0 (lower end now -1.07)"
+  },
+  "crypto_fair": {
+   "model": "crypto_fair",
+   "status": "NO_EDGE",
+   "n": 1949,
+   "events": 1058,
+   "picks": 718,
+   "brier": 0.1692,
+   "brierMarket": 0.1647,
+   "vsMarket": {
+    "snapshot95": {
+     "diff": 0.0048,
+     "lo": 0.0019,
+     "hi": 0.0076,
+     "events": 1058
+    },
+    "logLoss": {
+     "diff": 0.0153,
+     "lo": 0.0064,
+     "hi": 0.0242,
+     "events": 1058
+    },
+    "sequence": {
+     "lo": -0.020319,
+     "hi": 0.029811,
+     "mean": 0.004765,
+     "alpha": 0.0029411764705882353,
+     "bound": 1,
+     "note": "valid however often it is looked at"
+    }
+   },
+   "money": {
+    "n": 718,
+    "wins": 296,
+    "total": -29.926,
+    "perPick": -0.041606,
+    "sequence": {
+     "lo": -0.113755,
+     "hi": 0.041489
+    }
+   },
+   "byCategory": [
+    {
+     "cat": "Crypto",
+     "n": 1949,
+     "diff": 0.0048,
+     "lo": 0.0019,
+     "hi": 0.0076,
+     "events": 1058
+    }
+   ],
+   "byLead": [
+    {
+     "lead": "≤60 min",
+     "n": 1000,
+     "diff": 0.0073,
+     "lo": 0.0035,
+     "hi": 0.0111,
+     "events": 542
+    },
+    {
+     "lead": "≤30 min",
+     "n": 441,
+     "diff": 0.0058,
+     "lo": -0.0004,
+     "hi": 0.0121,
+     "events": 263
+    },
+    {
+     "lead": ">240 min",
+     "n": 227,
+     "diff": 0.0033,
+     "lo": -0.004,
+     "hi": 0.0106,
+     "events": 123
+    },
+    {
+     "lead": "≤240 min",
+     "n": 148,
+     "diff": -0.0106,
+     "lo": -0.0195,
+     "hi": -0.0018,
+     "events": 84
+    },
+    {
+     "lead": "≤120 min",
+     "n": 133,
+     "diff": 0.0025,
+     "lo": -0.0076,
+     "hi": 0.0126,
+     "events": 81
+    }
+   ],
+   "calibration": [
+    {
+     "bin": "0–10%",
+     "n": 229,
+     "said": 0.054,
+     "happened": 0.0699
+    },
+    {
+     "bin": "10–20%",
+     "n": 336,
+     "said": 0.1544,
+     "happened": 0.1786
+    },
+    {
+     "bin": "20–30%",
+     "n": 304,
+     "said": 0.2499,
+     "happened": 0.2434
+    },
+    {
+     "bin": "30–40%",
+     "n": 208,
+     "said": 0.3512,
+     "happened": 0.3462
+    },
+    {
+     "bin": "40–50%",
+     "n": 212,
+     "said": 0.4492,
+     "happened": 0.3679
+    },
+    {
+     "bin": "50–60%",
+     "n": 199,
+     "said": 0.5488,
+     "happened": 0.5678
+    },
+    {
+     "bin": "60–70%",
+     "n": 172,
+     "said": 0.65,
+     "happened": 0.657
+    },
+    {
+     "bin": "70–80%",
+     "n": 120,
+     "said": 0.7456,
+     "happened": 0.8417
+    },
+    {
+     "bin": "80–90%",
+     "n": 83,
+     "said": 0.8449,
+     "happened": 0.9036
+    },
+    {
+     "bin": "90–100%",
+     "n": 86,
+     "said": 0.9513,
+     "happened": 0.9767
+    }
+   ],
+   "misses": [
+    {
+     "ticker": "KXBTCMAXH-BTC-26DEC1710-4580000",
+     "title": "Will BTC’s trimmed mean be above $45,800.00 before 10 AM EST? — Above $45,800.00",
+     "said": 0.0066,
+     "market": 0.095,
+     "outcome": "yes",
+     "worseBy": 2.2513
+    },
+    {
+     "ticker": "KXXRPD-27JAN0117-T0.7399",
+     "title": "Ripple price at Jan 1, 2027 at 5pm EST? — $0.73991 or above",
+     "said": 0.9798,
+     "market": 0.925,
+     "outcome": "no",
+     "worseBy": 1.3118
+    },
+    {
+     "ticker": "KXXRPD-26DEC1810-T0.7599",
+     "title": "Ripple price at Dec 18, 2026 at 10am EST? — $0.75991 or above",
+     "said": 0.005,
+     "market": 0.03,
+     "outcome": "yes",
+     "worseBy": 1.0986
+    },
+    {
+     "ticker": "KXBNBD-26DEC1810-T434.99",
+     "title": "BNB price on Dec 18, 2026? — $435 or above",
+     "said": 0.0159,
+     "market": 0.045,
+     "outcome": "yes",
+     "worseBy": 1.0403
+    },
+    {
+     "ticker": "KXBTCMAXH-BTC-26DEC3103-5120000",
+     "title": "Will BTC’s trimmed mean be above $51,200.00 before 3 AM EST? — Above $51,200.00",
+     "said": 0.0941,
+     "market": 0.24,
+     "outcome": "yes",
+     "worseBy": 0.9363
+    }
+   ],
+   "why": "needs: whole peeking-safe range below 0 (upper end now +0.0298); picks' P&L range above 0 (lower end now -0.1138)"
+  },
+  "weather_nws": {
+   "model": "weather_nws",
+   "status": "RETIRED",
+   "n": 56,
+   "events": 24,
+   "picks": 47,
+   "brier": 0.3971,
+   "brierMarket": 0.1358,
+   "vsMarket": {
+    "snapshot95": {
+     "diff": 0.2571,
+     "lo": 0.1245,
+     "hi": 0.3898,
+     "events": 24
+    },
+    "logLoss": {
+     "diff": 1.1878,
+     "lo": 0.5819,
+     "hi": 1.7938,
+     "events": 24
+    },
+    "sequence": {
+     "lo": -0.854913,
+     "hi": 1,
+     "mean": 0.257135,
+     "alpha": 0.0029411764705882353,
+     "bound": 1,
+     "note": "valid however often it is looked at"
+    }
+   },
+   "money": {
+    "n": 47,
+    "wins": 14,
+    "total": -2.55,
+    "perPick": -0.072188,
+    "sequence": {
+     "lo": -1.07,
+     "hi": 1
+    }
+   },
+   "byCategory": [
+    {
+     "cat": "Climate and Weather",
+     "n": 56,
+     "diff": 0.2571,
+     "lo": 0.1245,
+     "hi": 0.3898,
+     "events": 24
+    }
+   ],
+   "byLead": [
+    {
+     "lead": "≤60 min",
+     "n": 45,
+     "diff": 0.2208,
+     "lo": 0.0584,
+     "hi": 0.3831,
+     "events": 20
+    },
+    {
+     "lead": "≤30 min",
+     "n": 11,
+     "diff": 0.3609,
+     "lo": 0.0657,
+     "hi": 0.6561,
+     "events": 8
+    }
+   ],
+   "calibration": [
+    {
+     "bin": "0–10%",
+     "n": 8,
+     "said": 0.0319,
+     "happened": 0.25
+    },
+    {
+     "bin": "10–20%",
+     "n": 1,
+     "said": 0.128,
+     "happened": 0
+    },
+    {
+     "bin": "30–40%",
+     "n": 3,
+     "said": 0.3514,
+     "happened": 0.3333
+    },
+    {
+     "bin": "40–50%",
+     "n": 3,
+     "said": 0.4362,
+     "happened": 0
+    },
+    {
+     "bin": "60–70%",
+     "n": 2,
+     "said": 0.6945,
+     "happened": 0.5
+    },
+    {
+     "bin": "70–80%",
+     "n": 5,
+     "said": 0.7504,
+     "happened": 0.6
+    },
+    {
+     "bin": "80–90%",
+     "n": 3,
+     "said": 0.852,
+     "happened": 0.3333
+    },
+    {
+     "bin": "90–100%",
+     "n": 31,
+     "said": 0.9867,
+     "happened": 0.4839
+    }
+   ],
+   "misses": [
+    {
+     "ticker": "KXTEMPCHIHS-26NOV1019-T55.99",
+     "title": "Will the temp in Chicago Metro Area be above 55.99° on Nov 10, 2026 at 7pm EST? — 56° or above",
+     "said": 0.995,
+     "market": 0.03,
+     "outcome": "no",
+     "worseBy": 4.5747
+    },
+    {
+     "ticker": "KXTEMPNYCHS-26NOV1023-T52.99",
+     "title": "Will the temp in New York City be above 52.99° on Nov 10, 2026 at 11pm EST? — 53° or above",
+     "said": 0.995,
+     "market": 0.04,
+     "outcome": "no",
+     "worseBy": 4.5643
+    },
+    {
+     "ticker": "KXTEMPCHIHS-26NOV1100-T43.99",
+     "title": "Will the temp in Chicago Metro Area be above 43.99° on Nov 11, 2026 at 12am EST? — 44° or above",
+     "said": 0.995,
+     "market": 0.05,
+     "outcome": "no",
+     "worseBy": 4.5539
+    },
+    {
+     "ticker": "KXTEMPCHIHS-26NOV1019-T53.99",
+     "title": "Will the temp in Chicago Metro Area be above 53.99° on Nov 10, 2026 at 7pm EST? — 54° or above",
+     "said": 0.995,
+     "market": 0.07,
+     "outcome": "no",
+     "worseBy": 4.5326
+    },
+    {
+     "ticker": "KXTEMPCHIHS-26NOV1021-T47.99",
+     "title": "Will the temp in Chicago Metro Area be above 47.99° on Nov 10, 2026 at 9pm EST? — 48° or above",
+     "said": 0.9927,
+     "market": 0.07,
+     "outcome": "no",
+     "worseBy": 4.5326
+    }
+   ],
+   "why": "2026-11-12: turned OFF (config v10), not retired. +0.335 Brier vs market, 4/30 paper wins: it read one NWS airport station while Kalshi settles on a Synoptic Data metro index. Comes back only after a rebuild against the settlement methodology passes its regression test."
+  },
+  "ensemble": {
+   "model": "ensemble",
+   "status": "NO_EDGE",
+   "n": 5573,
+   "events": 3318,
+   "picks": 51,
+   "brier": 0.1427,
+   "brierMarket": 0.1426,
+   "vsMarket": {
+    "snapshot95": {
+     "diff": 0.0001,
+     "lo": -0.0002,
+     "hi": 0.0004,
+     "events": 3318
+    },
+    "logLoss": {
+     "diff": 0,
+     "lo": -0.0011,
+     "hi": 0.001,
+     "events": 3318
+    },
+    "sequence": {
+     "lo": -0.001527,
+     "hi": 0.001706,
+     "mean": 0.00011,
+     "alpha": 0.0029411764705882353,
+     "bound": 0.2,
+     "note": "valid however often it is looked at"
+    }
+   },
+   "money": {
+    "n": 51,
+    "wins": 32,
+    "total": 0.27,
+    "perPick": -0.026585,
+    "sequence": {
+     "lo": -0.722681,
+     "hi": 0.66801
+    }
+   },
+   "byCategory": [
+    {
+     "cat": "Crypto",
+     "n": 2125,
+     "diff": 0.0003,
+     "lo": -0.0004,
+     "hi": 0.001,
+     "events": 1228
+    },
+    {
+     "cat": "Climate and Weather",
+     "n": 1329,
+     "diff": 0,
+     "lo": -0.0004,
+     "hi": 0.0003,
+     "events": 813
+    },
+    {
+     "cat": "Financials",
+     "n": 704,
+     "diff": -0.0002,
+     "lo": -0.0007,
+     "hi": 0.0002,
+     "events": 425
+    },
+    {
+     "cat": "Commodities",
+     "n": 526,
+     "diff": 0,
+     "lo": -0.0007,
+     "hi": 0.0008,
+     "events": 292
+    },
+    {
+     "cat": "Economics",
+     "n": 445,
+     "diff": 0.0005,
+     "lo": -0.0002,
+     "hi": 0.0012,
+     "events": 268
+    },
+    {
+     "cat": "Politics",
+     "n": 232,
+     "diff": -0.0001,
+     "lo": -0.0009,
+     "hi": 0.0006,
+     "events": 137
+    },
+    {
+     "cat": "Entertainment",
+     "n": 120,
+     "diff": -0.0003,
+     "lo": -0.0008,
+     "hi": 0.0002,
+     "events": 91
+    },
+    {
+     "cat": "Science and Technology",
+     "n": 67,
+     "diff": -0.0005,
+     "lo": -0.0007,
+     "hi": -0.0003,
+     "events": 46
+    },
+    {
+     "cat": "?",
+     "n": 20,
+     "diff": -0.0009,
+     "lo": -0.0044,
+     "hi": 0.0026,
+     "events": 14
+    },
+    {
+     "cat": "Elections",
+     "n": 5,
+     "diff": -0.0003,
+     "lo": -0.0022,
+     "hi": 0.0017,
+     "events": 4
+    }
+   ],
+   "byLead": [
+    {
+     "lead": "≤60 min",
+     "n": 1504,
+     "diff": 0.0006,
+     "lo": -0.0001,
+     "hi": 0.0013,
+     "events": 916
+    },
+    {
+     "lead": ">240 min",
+     "n": 1440,
+     "diff": 0.0002,
+     "lo": -0.0002,
+     "hi": 0.0007,
+     "events": 864
+    },
+    {
+     "lead": "≤240 min",
+     "n": 1261,
+     "diff": -0.0004,
+     "lo": -0.0008,
+     "hi": 0,
+     "events": 774
+    },
+    {
+     "lead": "≤30 min",
+     "n": 764,
+     "diff": 0,
+     "lo": -0.0011,
+     "hi": 0.001,
+     "events": 475
+    },
+    {
+     "lead": "≤120 min",
+     "n": 604,
+     "diff": 0,
+     "lo": -0.0007,
+     "hi": 0.0007,
+     "events": 371
+    }
+   ],
+   "calibration": [
+    {
+     "bin": "0–10%",
+     "n": 1127,
+     "said": 0.0509,
+     "happened": 0.0444
+    },
+    {
+     "bin": "10–20%",
+     "n": 642,
+     "said": 0.151,
+     "happened": 0.1449
+    },
+    {
+     "bin": "20–30%",
+     "n": 562,
+     "said": 0.2457,
+     "happened": 0.2491
+    },
+    {
+     "bin": "30–40%",
+     "n": 513,
+     "said": 0.3512,
+     "happened": 0.3918
+    },
+    {
+     "bin": "40–50%",
+     "n": 497,
+     "said": 0.4502,
+     "happened": 0.4487
+    },
+    {
+     "bin": "50–60%",
+     "n": 467,
+     "said": 0.5452,
+     "happened": 0.5589
+    },
+    {
+     "bin": "60–70%",
+     "n": 324,
+     "said": 0.6493,
+     "happened": 0.6543
+    },
+    {
+     "bin": "70–80%",
+     "n": 369,
+     "said": 0.7482,
+     "happened": 0.7669
+    },
+    {
+     "bin": "80–90%",
+     "n": 343,
+     "said": 0.8528,
+     "happened": 0.8601
+    },
+    {
+     "bin": "90–100%",
+     "n": 729,
+     "said": 0.9477,
+     "happened": 0.9643
+    }
+   ],
+   "misses": [
+    {
+     "ticker": "KXBTCMAXH-BTC-26DEC1710-4580000",
+     "title": "Will BTC’s trimmed mean be above $45,800.00 before 10 AM EST? — Above $45,800.00",
+     "said": 0.0447,
+     "market": 0.095,
+     "outcome": "yes",
+     "worseBy": 0.7539
+    },
+    {
+     "ticker": "KXXRPD-27JAN0117-T0.7399",
+     "title": "Ripple price at Jan 1, 2027 at 5pm EST? — $0.73991 or above",
+     "said": 0.9554,
+     "market": 0.925,
+     "outcome": "no",
+     "worseBy": 0.5198
+    },
+    {
+     "ticker": "KXXRPD-26DEC1810-T0.7599",
+     "title": "Ripple price at Dec 18, 2026 at 10am EST? — $0.75991 or above",
+     "said": 0.0199,
+     "market": 0.03,
+     "outcome": "yes",
+     "worseBy": 0.4105
+    },
+    {
+     "ticker": "KXETHD-27JAN0117-T1589.99",
+     "title": "Ethereum price at Jan 1, 2027 at 5pm EST? — $1,590 or above",
+     "said": 0.95,
+     "market": 0.925,
+     "outcome": "no",
+     "worseBy": 0.4055
+    },
+    {
+     "ticker": "KXBNBD-26DEC1810-T434.99",
+     "title": "BNB price on Dec 18, 2026? — $435 or above",
+     "said": 0.0307,
+     "market": 0.045,
+     "outcome": "yes",
+     "worseBy": 0.3824
+    }
+   ],
+   "why": "needs: whole peeking-safe range below 0 (upper end now +0.0017); 49 more picks; picks' P&L range above 0 (lower end now -0.7227)"
+  },
+  "calib": {
+   "model": "calib",
+   "status": "NO_EDGE",
+   "n": 5573,
+   "events": 3318,
+   "picks": 5,
+   "brier": 0.143,
+   "brierMarket": 0.1426,
+   "vsMarket": {
+    "snapshot95": {
+     "diff": 0.0004,
+     "lo": 0.0001,
+     "hi": 0.0007,
+     "events": 3318
+    },
+    "logLoss": {
+     "diff": 0.0007,
+     "lo": -0.0003,
+     "hi": 0.0016,
+     "events": 3318
+    },
+    "sequence": {
+     "lo": -0.001263,
+     "hi": 0.002036,
+     "mean": 0.000388,
+     "alpha": 0.0029411764705882353,
+     "bound": 0.2,
+     "note": "valid however often it is looked at"
+    }
+   },
+   "money": {
+    "n": 5,
+    "wins": 3,
+    "total": 0.02,
+    "perPick": 0.004,
+    "sequence": {
+     "lo": -1.07,
+     "hi": 1
+    }
+   },
+   "byCategory": [
+    {
+     "cat": "Crypto",
+     "n": 2125,
+     "diff": 0.0007,
+     "lo": 0.0002,
+     "hi": 0.0013,
+     "events": 1228
+    },
+    {
+     "cat": "Climate and Weather",
+     "n": 1329,
+     "diff": 0.0002,
+     "lo": -0.0002,
+     "hi": 0.0007,
+     "events": 813
+    },
+    {
+     "cat": "Financials",
+     "n": 704,
+     "diff": -0.0006,
+     "lo": -0.0018,
+     "hi": 0.0005,
+     "events": 425
+    },
+    {
+     "cat": "Commodities",
+     "n": 526,
+     "diff": 0.0007,
+     "lo": -0.0006,
+     "hi": 0.002,
+     "events": 292
+    },
+    {
+     "cat": "Economics",
+     "n": 445,
+     "diff": 0.0007,
+     "lo": -0.0003,
+     "hi": 0.0018,
+     "events": 268
+    },
+    {
+     "cat": "Politics",
+     "n": 232,
+     "diff": 0.0002,
+     "lo": -0.0008,
+     "hi": 0.0012,
+     "events": 137
+    },
+    {
+     "cat": "Entertainment",
+     "n": 120,
+     "diff": 0.0003,
+     "lo": -0.0007,
+     "hi": 0.0012,
+     "events": 91
+    },
+    {
+     "cat": "Science and Technology",
+     "n": 67,
+     "diff": -0.0004,
+     "lo": -0.0006,
+     "hi": -0.0002,
+     "events": 46
+    },
+    {
+     "cat": "?",
+     "n": 20,
+     "diff": 0.0002,
+     "lo": -0.0058,
+     "hi": 0.0061,
+     "events": 14
+    },
+    {
+     "cat": "Elections",
+     "n": 5,
+     "diff": 0.0034,
+     "lo": -0.0027,
+     "hi": 0.0095,
+     "events": 4
+    }
+   ],
+   "byLead": [
+    {
+     "lead": "≤60 min",
+     "n": 1504,
+     "diff": 0.0008,
+     "lo": 0.0001,
+     "hi": 0.0014,
+     "events": 916
+    },
+    {
+     "lead": ">240 min",
+     "n": 1440,
+     "diff": 0.0007,
+     "lo": 0.0001,
+     "hi": 0.0013,
+     "events": 864
+    },
+    {
+     "lead": "≤240 min",
+     "n": 1261,
+     "diff": -0.0002,
+     "lo": -0.0007,
+     "hi": 0.0004,
+     "events": 774
+    },
+    {
+     "lead": "≤30 min",
+     "n": 764,
+     "diff": 0.0002,
+     "lo": -0.0008,
+     "hi": 0.0011,
+     "events": 475
+    },
+    {
+     "lead": "≤120 min",
+     "n": 604,
+     "diff": 0.0001,
+     "lo": -0.0008,
+     "hi": 0.0011,
+     "events": 371
+    }
+   ],
+   "calibration": [
+    {
+     "bin": "0–10%",
+     "n": 1105,
+     "said": 0.0531,
+     "happened": 0.048
+    },
+    {
+     "bin": "10–20%",
+     "n": 635,
+     "said": 0.1496,
+     "happened": 0.1323
+    },
+    {
+     "bin": "20–30%",
+     "n": 562,
+     "said": 0.2439,
+     "happened": 0.2473
+    },
+    {
+     "bin": "30–40%",
+     "n": 540,
+     "said": 0.3504,
+     "happened": 0.3722
+    },
+    {
+     "bin": "40–50%",
+     "n": 510,
+     "said": 0.4506,
+     "happened": 0.4667
+    },
+    {
+     "bin": "50–60%",
+     "n": 457,
+     "said": 0.548,
+     "happened": 0.5646
+    },
+    {
+     "bin": "60–70%",
+     "n": 313,
+     "said": 0.6495,
+     "happened": 0.6358
+    },
+    {
+     "bin": "70–80%",
+     "n": 373,
+     "said": 0.7468,
+     "happened": 0.7694
+    },
+    {
+     "bin": "80–90%",
+     "n": 343,
+     "said": 0.8534,
+     "happened": 0.8571
+    },
+    {
+     "bin": "90–100%",
+     "n": 735,
+     "said": 0.9478,
+     "happened": 0.9633
+    }
+   ],
+   "misses": [
+    {
+     "ticker": "KXAAAGASDWV-26NOV12-3.9700",
+     "title": "Will average **gas prices** be above $3.9700? — Above 3.9700",
+     "said": 0.9553,
+     "market": 0.94,
+     "outcome": "no",
+     "worseBy": 0.2944
+    },
+    {
+     "ticker": "KXXRPD-27JAN0117-T0.7399",
+     "title": "Ripple price at Jan 1, 2027 at 5pm EST? — $0.73991 or above",
+     "said": 0.9431,
+     "market": 0.925,
+     "outcome": "no",
+     "worseBy": 0.2762
+    },
+    {
+     "ticker": "KXDOGED-27JAN0117-T0.0449999",
+     "title": "Dogecoin price on Jan 1, 2027? — $0.045 or above",
+     "said": 0.9691,
+     "market": 0.96,
+     "outcome": "no",
+     "worseBy": 0.2581
+    },
+    {
+     "ticker": "KXUSDTWDAD-26DEC29-33.000",
+     "title": "Will USD/TWD be above 33.000 at 6:00 AM Taipei time on December 30, 2026? — Above 33.000",
+     "said": 0.9214,
+     "market": 0.9,
+     "outcome": "no",
+     "worseBy": 0.2408
+    },
+    {
+     "ticker": "KXETHD-27JAN0117-T1589.99",
+     "title": "Ethereum price at Jan 1, 2027 at 5pm EST? — $1,590 or above",
+     "said": 0.9409,
+     "market": 0.925,
+     "outcome": "no",
+     "worseBy": 0.2383
+    }
+   ],
+   "why": "needs: whole peeking-safe range below 0 (upper end now +0.002); 95 more picks; picks' P&L range above 0 (lower end now -1.07)"
+  },
+  "ladder": {
+   "model": "ladder",
+   "status": "NO_EDGE",
+   "n": 2467,
+   "events": 1359,
+   "picks": 51,
+   "brier": 0.1583,
+   "brierMarket": 0.1562,
+   "vsMarket": {
+    "snapshot95": {
+     "diff": 0.0023,
+     "lo": 0.0008,
+     "hi": 0.0037,
+     "events": 1359
+    },
+    "logLoss": {
+     "diff": 0.0055,
+     "lo": 0.002,
+     "hi": 0.009,
+     "events": 1359
+    },
+    "sequence": {
+     "lo": -0.017079,
+     "hi": 0.021607,
+     "mean": 0.002264,
+     "alpha": 0.0029411764705882353,
+     "bound": 1,
+     "note": "valid however often it is looked at"
+    }
+   },
+   "money": {
+    "n": 51,
+    "wins": 22,
+    "total": -2.07,
+    "perPick": -0.071768,
+    "sequence": {
+     "lo": -0.910702,
+     "hi": 0.767167
+    }
+   },
+   "byCategory": [
+    {
+     "cat": "Crypto",
+     "n": 1047,
+     "diff": 0.0001,
+     "lo": -0.0001,
+     "hi": 0.0002,
+     "events": 541
+    },
+    {
+     "cat": "Commodities",
+     "n": 414,
+     "diff": 0,
+     "lo": 0,
+     "hi": 0,
+     "events": 220
+    },
+    {
+     "cat": "Financials",
+     "n": 347,
+     "diff": 0.0002,
+     "lo": -0.0003,
+     "hi": 0.0006,
+     "events": 220
+    },
+    {
+     "cat": "Climate and Weather",
+     "n": 306,
+     "diff": 0.0157,
+     "lo": 0.005,
+     "hi": 0.0263,
+     "events": 182
+    },
+    {
+     "cat": "Economics",
+     "n": 217,
+     "diff": 0.0002,
+     "lo": -0.0001,
+     "hi": 0.0006,
+     "events": 120
+    },
+    {
+     "cat": "Politics",
+     "n": 66,
+     "diff": 0.0001,
+     "lo": -0.0013,
+     "hi": 0.0015,
+     "events": 35
+    },
+    {
+     "cat": "Science and Technology",
+     "n": 34,
+     "diff": -0.0001,
+     "lo": -0.0006,
+     "hi": 0.0004,
+     "events": 20
+    },
+    {
+     "cat": "Entertainment",
+     "n": 27,
+     "diff": 0.0076,
+     "lo": -0.0076,
+     "hi": 0.0229,
+     "events": 16
+    },
+    {
+     "cat": "?",
+     "n": 9,
+     "diff": -0.0001,
+     "lo": -0.0002,
+     "hi": 0.0001,
+     "events": 5
+    }
+   ],
+   "byLead": [
+    {
+     "lead": "≤60 min",
+     "n": 789,
+     "diff": 0.0004,
+     "lo": -0.0002,
+     "hi": 0.001,
+     "events": 435
+    },
+    {
+     "lead": ">240 min",
+     "n": 601,
+     "diff": 0.005,
+     "lo": 0.0002,
+     "hi": 0.0098,
+     "events": 344
+    },
+    {
+     "lead": "≤240 min",
+     "n": 493,
+     "diff": 0.0018,
+     "lo": -0.0019,
+     "hi": 0.0056,
+     "events": 284
+    },
+    {
+     "lead": "≤30 min",
+     "n": 354,
+     "diff": 0.0007,
+     "lo": -0.0006,
+     "hi": 0.0019,
+     "events": 191
+    },
+    {
+     "lead": "≤120 min",
+     "n": 230,
+     "diff": 0.009,
+     "lo": -0.0035,
+     "hi": 0.0215,
+     "events": 140
+    }
+   ],
+   "calibration": [
+    {
+     "bin": "0–10%",
+     "n": 325,
+     "said": 0.053,
+     "happened": 0.04
+    },
+    {
+     "bin": "10–20%",
+     "n": 227,
+     "said": 0.1458,
+     "happened": 0.1498
+    },
+    {
+     "bin": "20–30%",
+     "n": 214,
+     "said": 0.248,
+     "happened": 0.2336
+    },
+    {
+     "bin": "30–40%",
+     "n": 261,
+     "said": 0.3503,
+     "happened": 0.4023
+    },
+    {
+     "bin": "40–50%",
+     "n": 272,
+     "said": 0.4482,
+     "happened": 0.3934
+    },
+    {
+     "bin": "50–60%",
+     "n": 278,
+     "said": 0.5441,
+     "happened": 0.536
+    },
+    {
+     "bin": "60–70%",
+     "n": 228,
+     "said": 0.6455,
+     "happened": 0.6184
+    },
+    {
+     "bin": "70–80%",
+     "n": 223,
+     "said": 0.7435,
+     "happened": 0.7937
+    },
+    {
+     "bin": "80–90%",
+     "n": 174,
+     "said": 0.8495,
+     "happened": 0.908
+    },
+    {
+     "bin": "90–100%",
+     "n": 265,
+     "said": 0.9447,
+     "happened": 0.966
+    }
+   ],
+   "misses": [
+    {
+     "ticker": "KXRAIN-26DEC26-MCI",
+     "title": "Will it rain in Kansas City on Dec 26, 2026?",
+     "said": 0.1313,
+     "market": 0.835,
+     "outcome": "yes",
+     "worseBy": 1.8499
+    },
+    {
+     "ticker": "KXRAIN-26DEC21-ORL",
+     "title": "Will it rain in Orlando on Dec 21, 2026?",
+     "said": 0.1035,
+     "market": 0.585,
+     "outcome": "yes",
+     "worseBy": 1.732
+    },
+    {
+     "ticker": "KXRAINWKND-26NOV21-CMH",
+     "title": "Will it rain in Columbus between Nov 21 and Nov 22, 2026?",
+     "said": 0.136,
+     "market": 0.685,
+     "outcome": "yes",
+     "worseBy": 1.6168
+    },
+    {
+     "ticker": "KXRAIN-26DEC10-SDF",
+     "title": "Will it rain in Louisville on Dec 10, 2026?",
+     "said": 0.1556,
+     "market": 0.72,
+     "outcome": "yes",
+     "worseBy": 1.532
+    },
+    {
+     "ticker": "KXRAIN-26DEC22-IND",
+     "title": "Will it rain in Indianapolis on Dec 22, 2026?",
+     "said": 0.1209,
+     "market": 0.55,
+     "outcome": "yes",
+     "worseBy": 1.515
+    }
+   ],
+   "why": "needs: whole peeking-safe range below 0 (upper end now +0.0216); 49 more picks; picks' P&L range above 0 (lower end now -0.9107)"
+  },
+  "weather_idx": {
+   "model": "weather_idx",
+   "status": "FAILURE_WORSE",
+   "n": 409,
+   "events": 285,
+   "picks": 373,
+   "brier": 0.2596,
+   "brierMarket": 0.1242,
+   "vsMarket": {
+    "snapshot95": {
+     "diff": 0.1351,
+     "lo": 0.1086,
+     "hi": 0.1616,
+     "events": 285
+    },
+    "logLoss": {
+     "diff": 0.3397,
+     "lo": 0.2698,
+     "hi": 0.4096,
+     "events": 285
+    },
+    "sequence": {
+     "lo": 0.035267,
+     "hi": 0.236796,
+     "mean": 0.135054,
+     "alpha": 0.0029411764705882353,
+     "bound": 1,
+     "note": "valid however often it is looked at"
+    }
+   },
+   "money": {
+    "n": 373,
+    "wins": 61,
+    "total": -17.32,
+    "perPick": -0.055,
+    "sequence": {
+     "lo": -0.172007,
+     "hi": 0.062265
+    }
+   },
+   "byCategory": [
+    {
+     "cat": "Climate and Weather",
+     "n": 409,
+     "diff": 0.1351,
+     "lo": 0.1086,
+     "hi": 0.1616,
+     "events": 285
+    }
+   ],
+   "byLead": [
+    {
+     "lead": "≤60 min",
+     "n": 272,
+     "diff": 0.1281,
+     "lo": 0.0964,
+     "hi": 0.1598,
+     "events": 190
+    },
+    {
+     "lead": "≤30 min",
+     "n": 137,
+     "diff": 0.1489,
+     "lo": 0.1009,
+     "hi": 0.197,
+     "events": 95
+    }
+   ],
+   "calibration": [
+    {
+     "bin": "0–10%",
+     "n": 14,
+     "said": 0.0631,
+     "happened": 0.5714
+    },
+    {
+     "bin": "10–20%",
+     "n": 17,
+     "said": 0.1612,
+     "happened": 0.4118
+    },
+    {
+     "bin": "20–30%",
+     "n": 18,
+     "said": 0.2525,
+     "happened": 0.4444
+    },
+    {
+     "bin": "30–40%",
+     "n": 32,
+     "said": 0.3534,
+     "happened": 0.2813
+    },
+    {
+     "bin": "40–50%",
+     "n": 71,
+     "said": 0.4507,
+     "happened": 0.3662
+    },
+    {
+     "bin": "50–60%",
+     "n": 109,
+     "said": 0.5477,
+     "happened": 0.5505
+    },
+    {
+     "bin": "60–70%",
+     "n": 78,
+     "said": 0.6514,
+     "happened": 0.6538
+    },
+    {
+     "bin": "70–80%",
+     "n": 46,
+     "said": 0.745,
+     "happened": 0.6304
+    },
+    {
+     "bin": "80–90%",
+     "n": 20,
+     "said": 0.8438,
+     "happened": 0.55
+    },
+    {
+     "bin": "90–100%",
+     "n": 4,
+     "said": 0.9409,
+     "happened": 0.25
+    }
+   ],
+   "misses": [
+    {
+     "ticker": "KXTEMPLAXHS-26DEC2411-T45.99",
+     "title": "Will the temp in Coastal Los Angeles be above 45.99° on Dec 24, 2026 at 11am EST? — 46° or above",
+     "said": 0.0535,
+     "market": 0.82,
+     "outcome": "yes",
+     "worseBy": 2.7296
+    },
+    {
+     "ticker": "KXTEMPNYCHS-26DEC0918-T42.99",
+     "title": "Will the temp in New York City be above 42.99° on Dec 9, 2026 at 6pm EST? — 43° or above",
+     "said": 0.9439,
+     "market": 0.165,
+     "outcome": "no",
+     "worseBy": 2.7003
+    },
+    {
+     "ticker": "KXTEMPMIAH-26NOV1608-T72.99",
+     "title": "Will the temp in Miami be above 72.99° on Nov 16, 2026 at 8am EST? — 73° or above",
+     "said": 0.0605,
+     "market": 0.89,
+     "outcome": "yes",
+     "worseBy": 2.6886
+    },
+    {
+     "ticker": "KXTEMPMIAH-26DEC3111-T68.99",
+     "title": "Will the temp in Miami be above 68.99° on Dec 31, 2026 at 11am EST? — 69° or above",
+     "said": 0.0612,
+     "market": 0.705,
+     "outcome": "yes",
+     "worseBy": 2.4441
+    },
+    {
+     "ticker": "KXTEMPNYCHS-26DEC1312-T51.99",
+     "title": "Will the temp in New York City be above 51.99° on Dec 13, 2026 at 12pm EST? — 52° or above",
+     "said": 0.0856,
+     "market": 0.965,
+     "outcome": "yes",
+     "worseBy": 2.4224
+    }
+   ],
+   "why": "needs: whole peeking-safe range below 0 (upper end now +0.2368); picks' P&L range above 0 (lower end now -0.172)"
+  },
+  "llm": {
+   "model": "llm",
+   "status": "INSUFFICIENT",
+   "n": 0,
+   "events": 0,
+   "picks": 0,
+   "brier": 0,
+   "brierMarket": 0,
+   "vsMarket": {
+    "snapshot95": {
+     "diff": null,
+     "lo": null,
+     "hi": null,
+     "events": 0
+    },
+    "logLoss": {
+     "diff": null,
+     "lo": null,
+     "hi": null,
+     "events": 0
+    },
+    "sequence": {
+     "lo": null,
+     "hi": null,
+     "mean": null,
+     "alpha": 0.0029411764705882353,
+     "bound": 0.3,
+     "note": "valid however often it is looked at"
+    }
+   },
+   "money": {
+    "n": 0,
+    "wins": 0,
+    "total": 0,
+    "perPick": null,
+    "sequence": {
+     "lo": null,
+     "hi": null
+    }
+   },
+   "byCategory": [],
+   "byLead": [],
+   "calibration": [],
+   "misses": [],
+   "why": "needs: 100 more resolved markets; whole peeking-safe range below 0; 100 more picks; picks' P&L range above 0"
+  }
+ },
+ "cards": {
+  "longshot": {
+   "model": "longshot",
+   "hypothesis": "Favorite-longshot bias: cheap contracts are overpriced, so true probabilities are more extreme than prices.",
+   "verdict": "RETIRED",
+   "n": 1015,
+   "development": null,
+   "wouldChange": "the peeking-safe sequence excluding 0 on ≥ 100 live markets, plus profitable picks",
+   "kind": "retired",
+   "data": null,
+   "trainedOn": 0,
+   "features": []
+  },
+  "memory": {
+   "model": "memory",
+   "hypothesis": "Series memory: a series' own past gap between outcome and price persists, so shifting the price by that gap (shrunk when history is short) beats the price.",
+   "verdict": "RETIRED",
+   "n": 841,
+   "development": null,
+   "wouldChange": "the peeking-safe sequence excluding 0 on ≥ 100 live markets, plus profitable picks",
+   "kind": "retired",
+   "data": null,
+   "trainedOn": 0,
+   "features": []
+  },
+  "nn": {
+   "model": "nn",
+   "hypothesis": "A small neural network trained on settled markets (price, spread, time of day, category, series memory) can correct the market price. Starts equal to the market; judged only on data it never trained on.",
+   "verdict": "NO_EDGE",
+   "n": 6343,
+   "development": {
+    "what": "walk-forward on past markets (development evidence, not the verdict)",
+    "n": 19605,
+    "events": 17024,
+    "brierVsMarket": 0.0004,
+    "lo": 0.0002,
+    "hi": 0.0007
+   },
+   "wouldChange": "the peeking-safe sequence excluding 0 on ≥ 100 live markets, plus profitable picks",
+   "kind": "neural network [26,8,4,1], residual on the market, gated",
+   "data": {
+    "backtest": 18126,
+    "live": 6381,
+    "minuteSnapshots": 0,
+    "minuteMarkets": 0
+   },
+   "trainedOn": 24507,
+   "trained": "2027-01-02T12:03:33.017Z",
+   "features": [
+    "price (logit)",
+    "spread",
+    "distance from 50¢",
+    "hour (sin)",
+    "hour (cos)",
+    "cat: Crypto",
+    "cat: Financials",
+    "cat: Economics",
+    "cat: Commodities",
+    "cat: Climate and Weather",
+    "cat: Politics",
+    "cat: other",
+    "series gap (shrunk)",
+    "series history size",
+    "series YES rate",
+    "price move 30 min",
+    "has 30-min history",
+    "outside estimate − price",
+    "has outside data",
+    "minute volatility 30 min",
+    "has minute volatility",
+    "time left (log hours)",
+    "book imbalance (top 5)",
+    "has book",
+    "trade flow 30 min",
+    "has trades 30 min"
+   ],
+   "gate": "worse than market (out-of-sample)",
+   "limits": "returns the market price while its walk-forward test says 'worse'"
+  },
+  "crypto_fair": {
+   "model": "crypto_fair",
+   "hypothesis": "Outside data: a coin's Coinbase spot price and recent volatility (random-walk model) price Kalshi crypto strikes better than the market.",
+   "verdict": "NO_EDGE",
+   "n": 1949,
+   "development": {
+    "what": "walk-forward on past markets (development evidence, not the verdict)",
+    "n": 9870,
+    "events": 8778,
+    "brierVsMarket": 0.0028,
+    "lo": 0.0008,
+    "hi": 0.0047
+   },
+   "wouldChange": "the peeking-safe sequence excluding 0 on ≥ 100 live markets, plus profitable picks",
+   "kind": "random-walk fair value from Coinbase spot and 1-minute volatility",
+   "data": "outside data, no training",
+   "trainedOn": 0,
+   "features": [
+    "spot",
+    "σ per minute",
+    "minutes left",
+    "strike"
+   ],
+   "limits": "approximates Kalshi's CF Benchmarks settlement index"
+  },
+  "weather_nws": {
+   "model": "weather_nws",
+   "hypothesis": "Outside data: the latest NWS station observation plus the forecast's change to the target hour prices Kalshi hourly temperature markets better than the market.",
+   "verdict": "RETIRED",
+   "n": 56,
+   "development": null,
+   "wouldChange": "the peeking-safe sequence excluding 0 on ≥ 100 live markets, plus profitable picks",
+   "kind": "retired",
+   "data": null,
+   "trainedOn": 0,
+   "features": []
+  },
+  "ensemble": {
+   "model": "ensemble",
+   "hypothesis": "A logistic blend of the active models (calib, nn, crypto_fair) and the market, trained only on their out-of-sample estimates, beats the price. Capped at ±10 points from the market.",
+   "verdict": "NO_EDGE",
+   "n": 5573,
+   "development": {
+    "what": "walk-forward on past markets (development evidence, not the verdict)",
+    "n": 23910,
+    "events": 20267,
+    "brierVsMarket": -0.0002,
+    "lo": -0.0004,
+    "hi": 0
+   },
+   "wouldChange": "the peeking-safe sequence excluding 0 on ≥ 100 live markets, plus profitable picks",
+   "kind": "stacked logistic blend",
+   "data": {
+    "rows": 24310
+   },
+   "trainedOn": 24310,
+   "trained": "2027-01-02T12:04:19.806Z",
+   "features": [
+    "calib",
+    "nn",
+    "crypto_fair"
+   ],
+   "weights": {
+    "market": 1.0406,
+    "calib": 0,
+    "nn": -0.0882,
+    "crypto_fair": 0.2937
+   },
+   "limits": "±0.1 from the market"
+  },
+  "calib": {
+   "model": "calib",
+   "hypothesis": "A logistic correction of the market price (price, time left, spread, microprice, book imbalance, trade flow, volatility, outside data, series history, category) refit on every settlement beats the price. Capped at ±10 points from the market.",
+   "verdict": "NO_EDGE",
+   "n": 5573,
+   "development": {
+    "what": "walk-forward on past markets (development evidence, not the verdict)",
+    "n": 24207,
+    "events": 20564,
+    "brierVsMarket": 0.0002,
+    "lo": 0,
+    "hi": 0.0003
+   },
+   "wouldChange": "the peeking-safe sequence excluding 0 on ≥ 100 live markets, plus profitable picks",
+   "kind": "logistic market correction (Newton, L2 toward the market)",
+   "data": {
+    "live": 6670,
+    "backtest": 17837,
+    "minute": 0
+   },
+   "trainedOn": 24507,
+   "trained": "2027-01-02T12:04:53.052Z",
+   "features": [
+    "bias",
+    "logit(mid)",
+    "time left (log h)",
+    "spread",
+    "microprice − mid",
+    "book imbalance",
+    "trade flow 30 min",
+    "volatility 30 min",
+    "price move 30 min",
+    "outside estimate − price",
+    "series gap (shrunk)",
+    "cat: Crypto",
+    "cat: Financials",
+    "cat: Commodities",
+    "cat: Climate and Weather"
+   ],
+   "weights": [
+    0.115955,
+    1.03567,
+    0.019481,
+    -0.055002,
+    0,
+    0.064121,
+    -0.005984,
+    -0.076305,
+    0.028193,
+    0.169822,
+    0.065842,
+    -0.043421,
+    0.057023,
+    -0.033479,
+    -0.008757
+   ],
+   "limits": "±0.1 from the market"
+  },
+  "ladder": {
+   "model": "ladder",
+   "hypothesis": "Structure: across the strikes of one event, probabilities must be monotone (and a full set of ranges must sum to 1). A strike quoted off that curve moves back onto it.",
+   "verdict": "NO_EDGE",
+   "n": 2467,
+   "development": null,
+   "wouldChange": "the peeking-safe sequence excluding 0 on ≥ 100 live markets, plus profitable picks",
+   "kind": "rule",
+   "data": null,
+   "trainedOn": 0,
+   "features": []
+  },
+  "weather_idx": {
+   "model": "weather_idx",
+   "hypothesis": "Outside data: the average of the settlement index's own member airport stations (NWS observations), with the last hour's trend carried forward, prices hourly temperature markets. σ never below 2.5°F, estimates clamped to 3–97%. Scored on its own; no paper portfolio until it passes.",
+   "verdict": "FAILURE_WORSE",
+   "n": 409,
+   "development": null,
+   "wouldChange": "the peeking-safe sequence excluding 0 on ≥ 100 live markets, plus profitable picks",
+   "kind": "rule",
+   "data": null,
+   "trainedOn": 0,
+   "features": []
+  },
+  "llm": {
+   "model": "llm",
+   "hypothesis": "A language model that reads the rules, dated news facts and how similar past markets resolved (retrieved from memory, only items dated before the estimate) can correct the price. Local model by default; capped at ±15 points from the market. Only runs where a local model is available.",
+   "verdict": "INSUFFICIENT",
+   "n": 0,
+   "development": null,
+   "wouldChange": "the peeking-safe sequence excluding 0 on ≥ 100 live markets, plus profitable picks",
+   "kind": "rule",
+   "data": null,
+   "trainedOn": 0,
+   "features": []
+  }
+ },
+ "leakage": {
+  "at": "2027-01-02T12:07:24.113Z",
+  "total": 0,
+  "checks": [
+   {
+    "name": "prediction logged before its market resolved",
+    "violations": 0,
+    "of": 8842,
+    "examples": [],
+    "detail": "scored rows exclude these"
+   },
+   {
+    "name": "outside data timestamped at or before the prediction",
+    "violations": 0,
+    "of": 5283,
+    "examples": [],
+    "detail": ""
+   },
+   {
+    "name": "backtest snapshot taken before resolution",
+    "violations": 0,
+    "of": 19250,
+    "examples": [],
+    "detail": ""
+   },
+   {
+    "name": "minute snapshot taken at its lead time, before resolution",
+    "violations": 0,
+    "of": 0,
+    "examples": [],
+    "detail": ""
+   },
+   {
+    "name": "walk-forward training rows known before the test block",
+    "violations": 0,
+    "of": 1,
+    "examples": [],
+    "detail": "calib: 0"
+   },
+   {
+    "name": "retrieved memory dated before the prediction",
+    "violations": 0,
+    "of": 0,
+    "examples": [],
+    "detail": ""
+   },
+   {
+    "name": "news facts dated before the prediction",
+    "violations": 0,
+    "of": 0,
+    "examples": [],
+    "detail": ""
+   }
+  ]
+ },
+ "success": [],
+ "headline": "Nothing beats the market. 7038 live markets resolved; the market's own Brier is 0.142. Best so far: ensemble +0.0001 Brier vs market (not significant)."
+}
