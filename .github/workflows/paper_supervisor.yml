@@ -1,0 +1,27 @@
+# Separate timer so the supervisor can notice and restart a trader that is not running.
+name: kalshi-paper-supervisor
+on:
+  schedule: [{cron: "47 */2 * * *"}]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write   # only used to start the paper_lab.yml workflow
+concurrency: {group: paper-lab, cancel-in-progress: false}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python paper_supervisor.py
+      - run: |
+          git config user.name "paper-lab-bot"
+          git config user.email "paper-lab-bot@users.noreply.github.com"
+          for f in supervisor.md supervisor.json supervisor_log.jsonl; do [ -f "$f" ] && git add "$f"; done
+          git diff --cached --quiet || git commit -q -m "paper supervisor check"
+          git pull -q --rebase && git push -q || (sleep 15 && git pull -q --rebase && git push -q)

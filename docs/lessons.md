@@ -163,3 +163,11 @@ What we changed because the data (or a mistake) taught us something. Newest firs
   `.github/workflows/pages.yml` now deploys the `site` branch itself after every "Kalshi feed" run and on every push to `site`.
   Verified 08:34 UTC: it deployed with the Pages settings as they were (no owner step) and the page showed data 1 minute old.
   Undo: delete the workflow.
+- 2027-01-02 (**paper sports bot + supervisor**; owner asked for both). Separate from the referee and from `data/`: `paper_lab.py` (trader +
+  practice), `paper_supervisor.py` (goal, progress, flags, safe fixes), `paper_goal.json` (the one goal and rule set both read).
+  Why: the old crypto Paper Desk lost $24.43 over 118 paper bets. Its models expected 47 wins, prices implied 21, it got 26; the 36 bets of
+  5+ contracts lost $34.49 while the rest made $10.06; the bets covered only 20 events; balances were topped up, which hid the loss.
+  So: 1 contract always, one bet per game, no top-ups, hard stop at half, 80-95¢ only, nothing called proven before 300 bets over 30 days.
+  The 80-95¢ sports rule is a **hypothesis, not an edge** (about +2.5% over 283 markets, within luck). Timed jobs start hours late on GitHub,
+  so the trader also runs after each feed run and the supervisor restarts it. Tests: `python3 tests/paper_bot_test.py`.
+  Undo: disable the `kalshi-paper-lab` and `kalshi-paper-supervisor` workflows.

@@ -1,41 +1,24 @@
 #!/usr/bin/env python3
-"""Kalshi Paper Lab - two agents, zero AI tokens, stdlib only.
+"""Paper sports bot: trader + practice tester. Paper only, no AI tokens, stdlib only.
 
-TRADER  : runs simple algorithms on live Kalshi markets and places PAPER bets
-          (fills at the ask, pays Kalshi's fee) sized by fractional Kelly.
-SCOREKEEPER: settles bets from real results, tracks profit/loss per algorithm and
-          per market series, and learns (Thompson sampling) which trades have a real
-          edge. It also measures which series are easiest to predict from open data
-          (lowest Brier score of the market price).
+Reads its goal and rules from paper_goal.json (shared with paper_supervisor.py), obeys a
+pause written by the supervisor, and writes paper_state.json + scorecard.md.
 
-Run every 30 min (GitHub Actions). State lives in paper_state.json, report in scorecard.md.
+TRADER   : buys 1 contract at the ask, pays Kalshi's fee, from a pretend $10 that is never topped up.
+PRACTICE : logs more qualifying games at the same rule, outside the $10, as extra evidence.
+One bet per GAME (totals, spreads and winners of one game are one story, not three bets).
 """
-import calendar, json, math, os, random, time, urllib.error, urllib.parse, urllib.request
+import calendar, collections, json, math, os, random, re, time, urllib.error, urllib.parse, urllib.request
 
 API = "https://api.elections.kalshi.com/trade-api/v2"
-STATE, SCORE = "paper_state.json", "scorecard.md"
-START_BANK = float(os.getenv("START_BANK", "10"))
-HOURS_AHEAD = float(os.getenv("HOURS_AHEAD", "24"))   # only short-duration markets
-MAX_BETS = int(os.getenv("MAX_BETS_PER_RUN", "8"))
-MAX_STAKE = float(os.getenv("MAX_STAKE_FRAC", "0.05"))  # max 5% of bankroll per bet
-MIN_VOL = int(os.getenv("MIN_VOLUME", "100"))
-CATEGORY = os.getenv("CATEGORY", "Sports")
-STRATEGIES = os.getenv("STRATEGIES", "favorite").split(",")
+GOAL, STATE, CONTROL, SCORE = "paper_goal.json", "paper_state.json", "supervisor.json", "scorecard.md"
 
 
-def volume(m):
-    return float(m.get("volume_fp") or m.get("volume") or 0)
-
-
-def ends(m):
-    """Sports close_time is ~14 days after the game, so use the expected end when it is earlier."""
-    t = [m[k] for k in ("close_time", "expected_expiration_time") if m.get(k)]
-    return min(calendar.timegm(time.strptime(x[:19], "%Y-%m-%dT%H:%M:%S")) for x in t)
-
-
-def allowed_series():
-    with open("data/series.json") as f:
-        return {k for k, v in json.load(f)["map"].items() if v == CATEGORY}
+def load(path, default):
+    if not os.path.exists(path):
+        return default
+    with open(path) as f:
+        return json.load(f)
 
 
 def get(path, **q):
@@ -52,10 +35,14 @@ def get(path, **q):
             time.sleep(wait)
 
 
-def markets(pages=5, **q):
+def open_markets(now, hours):
     out, cursor = [], None
-    for _ in range(pages):
-        d = get("/markets", limit=1000, mve_filter="exclude", **q, **({"cursor": cursor} if cursor else {}))
+    for _ in range(100):
+        q = dict(limit=1000, mve_filter="exclude", status="open", min_close_ts=int(now),
+                 max_close_ts=int(now + hours * 3600 + 16 * 86400))
+        if cursor:
+            q["cursor"] = cursor
+        d = get("/markets", **q)
         out += d.get("markets", [])
         cursor = d.get("cursor")
         if not cursor:
@@ -63,173 +50,189 @@ def markets(pages=5, **q):
     return out
 
 
-def px(m, k):  # price in dollars; handles new *_dollars fields and old cent fields
+def num(m, k):
     v = m.get(k + "_dollars")
-    if v not in (None, ""):
-        return float(v)
-    v = m.get(k)
-    return v / 100 if isinstance(v, (int, float)) and v else None
+    return float(v) if v not in (None, "") else None
 
 
-def fee(contracts, p):  # Kalshi taker fee, rounded up to the cent
-    return math.ceil(0.07 * contracts * p * (1 - p) * 100) / 100
+def volume(m):
+    return float(m.get("volume_fp") or m.get("volume") or 0)
 
 
-def series(m):
-    return (m.get("event_ticker") or m["ticker"]).split("-")[0]
+def series(ticker):
+    return ticker.split("-")[0]
 
 
-# ---------- TRADER: the algorithms (opposite pairs, so the learner finds which side wins)
-def signals(m):
-    ya, na = px(m, "yes_ask"), px(m, "no_ask")
-    last, prev = px(m, "last_price"), px(m, "previous_price")
-    out = []
-    for side, a in (("yes", ya), ("no", na)):
-        if a and 0.80 <= a <= 0.95:
-            out.append(("favorite", side, a))
-        if a and 0.03 <= a <= 0.15:
-            out.append(("longshot", side, a))
-    if last and prev and abs(last - prev) >= 0.05:
-        up = last > prev
-        mom, rev = ("yes", "no") if up else ("no", "yes")
-        for strat, side in (("momentum", mom), ("reversion", rev)):
-            a = ya if side == "yes" else na
-            if a and 0.20 <= a <= 0.80:
-                out.append((strat, side, a))
-    return out
+def game(ticker):
+    """Same game across markets: KXNBATOTAL-27JAN02MIANOP-209 and KXNBASPREAD-27JAN02MIANOP-MIA4 match."""
+    p = ticker.split("-")
+    if len(p) > 1 and re.match(r"^\d\d[A-Z]{3}\d\d\w*[A-Z]{3,}", p[1]):
+        return p[1]
+    return ticker.rsplit("-", 1)[0]
 
 
-# ---------- SCOREKEEPER helpers
-def stat(st, key):
-    return st["stats"].setdefault(key, {"n": 0, "wins": 0, "cost": 0.0, "pnl": 0.0, "edge": 0.0})
+def ends(m):
+    """Sports close_time is ~14 days after the game, so use the expected end when it is earlier."""
+    t = [m[k] for k in ("close_time", "expected_expiration_time") if m.get(k)]
+    return min(calendar.timegm(time.strptime(x[:19], "%Y-%m-%dT%H:%M:%S")) for x in t)
 
 
-def sampled_edge(st, strat, ser):
-    """Thompson sample of edge per contract (win rate minus price), shrunk toward 0."""
-    s = stat(st, f"{strat}|{ser}")
-    if s["n"] < 5:
-        s = stat(st, f"{strat}|*")
-    n = s["n"]
-    return random.gauss(s["edge"] / (n + 5), 0.5 / math.sqrt(n + 5))
+def fee(p):  # Kalshi taker fee on one contract, rounded up to the cent
+    return math.ceil(round(7 * p * (1 - p), 6)) / 100
 
 
-def settle(st, now):
-    open_bets = [b for b in st["bets"] if b["result"] is None]
-    watch = st["watch"]
-    if not open_bets and not watch:
-        return
-    want = list(dict.fromkeys([b["ticker"] for b in open_bets] + [t for t, w in watch.items() if w["close_ts"] < now]))
-    done = {}
-    for i in range(0, len(want), 100):
-        for m in get("/markets", limit=1000, tickers=",".join(want[i:i + 100])).get("markets", []):
-            done[m["ticker"]] = m
-    for b in open_bets:  # fallback lookup for bets long past close
-        if b["ticker"] not in done and now > b["close_ts"] + 12 * 3600:
-            try:
-                m = get(f"/markets/{b['ticker']}")["market"]
-                if m.get("result") in ("yes", "no"):
-                    done[m["ticker"]] = m
-            except Exception:
-                pass
-    for b in open_bets:
-        m = done.get(b["ticker"])
-        if not m or m.get("result") not in ("yes", "no"):
+def equity(st):
+    return st["bank"] + sum(b["cost"] for b in st["bets"] if b["result"] is None)
+
+
+def settle(rows, now, st=None):
+    """Settle open rows from official results. Returns how many settled."""
+    todo = [r for r in rows if r["result"] is None and now > r["close_ts"] - 3 * 3600]
+    found, n = {}, 0
+    for i in range(0, len(todo), 100):
+        for m in get("/markets", limit=1000, tickers=",".join(r["ticker"] for r in todo[i:i + 100])).get("markets", []):
+            found[m["ticker"]] = m
+    for r in todo:
+        m = found.get(r["ticker"]) or {}
+        if m.get("result") in ("yes", "no"):
+            payout, result = (1.0 if m["result"] == r["side"] else 0.0), m["result"]
+        elif m.get("status") in ("finalized", "settled") and num(m, "settlement_value") is not None:
+            v = num(m, "settlement_value")  # cancelled or split market: paid at a set value
+            payout, result = (v if r["side"] == "yes" else 1 - v), "void"
+        else:
             continue
-        won = m["result"] == b["side"]
-        payout = b["contracts"] * 1.0 if won else 0.0
-        pnl = payout - b["cost"]
-        b.update(result=m["result"], pnl=round(pnl, 2))
-        st["bank"] += payout
-        for key in (f"{b['strategy']}|{b['series']}", f"{b['strategy']}|*"):
-            s = stat(st, key)
-            s["n"] += 1; s["wins"] += won; s["cost"] += b["cost"]; s["pnl"] += pnl
-            s["edge"] += (1.0 if won else 0.0) - b["price"]
-    for t in list(watch):  # predictability: Brier score of the market's own price
-        m = done.get(t)
-        if m and m.get("result") in ("yes", "no"):
-            w = watch.pop(t)
-            y = 1.0 if m["result"] == "yes" else 0.0
-            e = st["easy"].setdefault(w["series"], {"n": 0, "brier": 0.0})
-            e["n"] += 1; e["brier"] += (w["p"] - y) ** 2
-        elif now > watch[t]["close_ts"] + 48 * 3600:
-            watch.pop(t)
+        r.update(result=result, pnl=round(payout - r["cost"], 4), settled_ts=int(now))
+        n += 1
+        if st is not None:
+            st["bank"] = round(st["bank"] + payout, 4)
+    return n
 
 
-def trade(st, now):
-    ok = allowed_series()
-    live = markets(pages=100, status="open", min_close_ts=int(now), max_close_ts=int(now + HOURS_AHEAD * 3600 + 16 * 86400))
-    live = [m for m in live if series(m) in ok and now < ends(m) <= now + HOURS_AHEAD * 3600]
-    held = {b["ticker"] for b in st["bets"] if b["result"] is None}
-    events = {b["ticker"].rsplit("-", 1)[0] for b in st["bets"] if b["result"] is None}  # one bet per event
-    cands = []
+def candidates(live, rules, sports, now):
+    """Every qualifying pick, plus a count of why the others were skipped."""
+    why, out = collections.Counter(), []
     for m in live:
-        if volume(m) < MIN_VOL or series(m) not in ok:
+        if series(m["ticker"]) not in sports:
             continue
-        ser = series(m)
-        close_ts = ends(m)
-        yb, ya = px(m, "yes_bid"), px(m, "yes_ask")
-        if yb and ya and len(st["watch"]) < 3000:
-            st["watch"].setdefault(m["ticker"], {"series": ser, "p": round((yb + ya) / 2, 4), "close_ts": close_ts})
-        if m["ticker"] in held:
+        end = ends(m)
+        if not now < end <= now + rules["hours_ahead"] * 3600:
             continue
-        for strat, side, price in signals(m):
-            if strat not in STRATEGIES:
+        ya, na = num(m, "yes_ask"), num(m, "no_ask")
+        for side, price in (("yes", ya), ("no", na)):
+            if not price or not rules["price_min"] <= price <= rules["price_max"]:
                 continue
-            e = random.random()  # fixed-rule test: take qualifying games in random order
-            cands.append((e, m, ser, close_ts, strat, side, price))
-    cands.sort(key=lambda c: -c[0])
-    placed = 0
-    for e, m, ser, close_ts, strat, side, price in cands:
-        ev = m["ticker"].rsplit("-", 1)[0]
-        if placed >= MAX_BETS or m["ticker"] in held or ev in events:
-            continue
-        c = 1  # flat size so the rule, not the sizing, is tested
-        cost = round(price + fee(1, price), 2)
-        if cost > st["bank"]:
-            continue
-        st["bank"] -= cost
-        held.add(m["ticker"]); events.add(ev)
-        st["bets"].append({"ts": int(now), "ticker": m["ticker"], "series": ser, "title": m.get("title", "")[:80],
-                           "strategy": strat, "side": side, "price": price, "contracts": c, "cost": cost,
-                           "close_ts": close_ts, "result": None, "pnl": None})
-        placed += 1
-    return len(live), placed
+            if end < now + rules["min_minutes_left"] * 60:
+                why["too late"] += 1
+            elif volume(m) < rules["min_volume"]:
+                why["too thin"] += 1
+            elif not ya or not na or round((ya + na - 1) * 100, 6) > rules["max_gap_cents"]:
+                why["wide price gap"] += 1
+            else:
+                out.append((m, side, price, end))
+    return out, why
 
 
-def report(st):
+def trade(st, rules, goal_version, sports, now, allowed):
+    live = open_markets(now, rules["hours_ahead"])
+    picks, why = candidates(live, rules, sports, now)
+    random.shuffle(picks)  # no hidden preference between qualifying games
+    bet_on, practiced_on = ({game(r["ticker"]) for r in st[k]} for k in ("bets", "practice"))
+    per = collections.Counter(series(b["ticker"]) for b in st["bets"] if b["result"] is None)
+    placed = practiced = 0
+    qualifying = len({game(p[0]["ticker"]) for p in picks})
+    for m, side, price, end in picks:
+        t = m["ticker"]
+        g = game(t)
+        if g in bet_on:
+            why["same game"] += 1
+            continue
+        cost = round(price + fee(price), 2)
+        row = {"ts": int(now), "ticker": t, "title": m.get("title", "")[:80], "side": side, "price": price,
+               "cost": cost, "close_ts": end, "result": None, "pnl": None, "rule": goal_version}
+        if allowed and placed < rules["max_bets_per_run"] and cost <= st["bank"] and per[series(t)] < rules["max_open_per_series"]:
+            st["bank"] = round(st["bank"] - cost, 4)
+            st["bets"].append(row)
+            per[series(t)] += 1
+            placed += 1
+            bet_on.add(g)
+        elif g not in practiced_on and practiced < rules["max_practice_per_run"]:
+            row.pop("title")
+            st["practice"].append(row)
+            practiced += 1
+            practiced_on.add(g)
+    return dict(scanned=len(live), qualifying=qualifying, placed=placed, practice=practiced, skipped=dict(why))
+
+
+def summary(rows, version, z=1.96):
+    """Results for one rule version. Each row is a different game; cost includes the fee."""
+    done = [r for r in rows if r["rule"] == version and r["result"] in ("yes", "no")]
+    n = len(done)
+    if not n:
+        return dict(n=0, days=0, wins=0, need=0.0, pnl=0.0, roi=None, lo=None, hi=None)
+    wins = sum(r["result"] == r["side"] for r in done)
+    cost, pnl = sum(r["cost"] for r in done), sum(r["pnl"] for r in done)
+    # luck range for a win rate (Wilson, 95% by default), so a lucky streak with zero losses is not called certain
+    p = wins / n
+    mid, half = (p + z * z / (2 * n)) / (1 + z * z / n), z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / (1 + z * z / n)
+    avg = cost / n
+    return dict(n=n, days=len({time.strftime("%Y-%m-%d", time.gmtime(r["close_ts"])) for r in done}), wins=wins,
+                need=round(cost, 1), pnl=round(pnl, 2), roi=pnl / cost, lo=(mid - half) / avg - 1, hi=(mid + half) / avg - 1)
+
+
+def report(st, goal):
+    v, pct = goal["version"], lambda x: "-" if x is None else f"{x:+.1%}"
     open_b = [b for b in st["bets"] if b["result"] is None]
-    done = [b for b in st["bets"] if b["result"] is not None]
-    at_risk = sum(b["cost"] for b in open_b)
-    pnl = sum(b["pnl"] for b in done)
-    L = [f"# Kalshi Paper Lab scorecard\nUpdated {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())}\n",
-         f"Cash **${st['bank']:.2f}** · open bets {len(open_b)} (${at_risk:.2f} at risk) · "
-         f"equity ${st['bank'] + at_risk:.2f} · start ${START_BANK:.2f} · settled {len(done)} · realized P/L **${pnl:+.2f}**\n",
-         "## Algorithms (all series)\n| algo | bets | win % | ROI | edge/contract |\n|---|---|---|---|---|"]
-    rows = [(k.split("|")[0], s) for k, s in st["stats"].items() if k.endswith("|*") and s["n"]]
-    for k, s in sorted(rows, key=lambda r: -r[1]["pnl"]):
-        L.append(f"| {k} | {s['n']} | {100*s['wins']/s['n']:.0f}% | {100*s['pnl']/s['cost']:+.0f}% | {s['edge']/s['n']:+.3f} |")
-    L.append("\n## Best trades found (algo + series, 10+ bets, by ROI)\n| algo | series | bets | ROI |\n|---|---|---|---|")
-    best = [(k, s) for k, s in st["stats"].items() if not k.endswith("|*") and s["n"] >= 10]
-    for k, s in sorted(best, key=lambda r: -r[1]["pnl"] / r[1]["cost"])[:15]:
-        a, ser = k.split("|")
-        L.append(f"| {a} | {ser} | {s['n']} | {100*s['pnl']/s['cost']:+.0f}% |")
-    L.append("\n## Easiest series to predict (market Brier, lower = easier, 20+ settled)\n| series | markets | Brier |\n|---|---|---|")
-    easy = [(k, e) for k, e in st["easy"].items() if e["n"] >= 20]
-    for k, e in sorted(easy, key=lambda r: r[1]["brier"] / r[1]["n"])[:15]:
-        L.append(f"| {k} | {e['n']} | {e['brier']/e['n']:.3f} |")
-    L.append("\nPaper trading only. A result counts only after enough settled bets; early numbers are noise.")
-    open(SCORE, "w").write("\n".join(L) + "\n")
+    L = [f"# Paper sports bot scorecard\nUpdated {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime(st['runs'][-1]['ts']))}"
+         " · pretend money only · see [supervisor.md](supervisor.md) for what it means\n",
+         f"Equity **${equity(st):.2f}** (started ${goal['rules']['start_bank']:.2f}, never topped up) · cash ${st['bank']:.2f} · {len(open_b)} open bets\n",
+         "| | Settled | Won | Wins needed to break even | Profit | Return | Likely range |\n|---|---|---|---|---|---|---|"]
+    for name, rows in (("Paper bets", st["bets"]), ("Practice (outside the $10)", st["practice"])):
+        s = summary(rows, v)
+        L.append(f"| {name} | {s['n']} | {s['wins']} | {s['need']} | ${s['pnl']:+.2f} | {pct(s['roi'])} | {pct(s['lo'])} to {pct(s['hi'])} |")
+    L.append("\n## Open bets\n| Bet | Side | Cost |\n|---|---|---|")
+    L += [f"| {b['title'].replace('|', '/')} | {b['side'].upper()} | ${b['cost']:.2f} |" for b in open_b]
+    L.append("\n## Last 15 settled\n| Bet | Side | Cost | Result | Profit |\n|---|---|---|---|---|")
+    done = sorted((b for b in st["bets"] if b["result"]), key=lambda b: -b.get("settled_ts", 0))[:15]
+    L += [f"| {b['title'].replace('|', '/')} | {b['side'].upper()} | ${b['cost']:.2f} | {b['result'].upper()} | ${b['pnl']:+.2f} |" for b in done]
+    with open(SCORE, "w") as f:
+        f.write("\n".join(L) + "\n")
+
+
+def migrate(st):
+    """Version 1 (the first 8 bets) kept a big price log; drop it and keep the bets."""
+    for k in ("watch", "easy", "stats"):
+        st.pop(k, None)
+    for b in st["bets"]:
+        b.setdefault("rule", 1)
+    st.setdefault("practice", [])
+    st.setdefault("runs", [])
+    return st
 
 
 def main():
-    st = json.load(open(STATE)) if os.path.exists(STATE) else {"bank": START_BANK, "bets": [], "stats": {}, "watch": {}, "easy": {}}
-    now = time.time()
-    settle(st, now)
-    n_live, placed = trade(st, now)
-    st["bets"] = [b for b in st["bets"] if b["result"] is None or now - b["ts"] < 30 * 86400]  # keep 30 days of detail
-    json.dump(st, open(STATE, "w"), separators=(",", ":"))
-    report(st)
-    print(f"markets scanned {n_live}, bets placed {placed}, cash ${st['bank']:.2f}")
+    goal = load(GOAL, None)
+    if not goal:
+        raise SystemExit("paper_goal.json is missing: the bot will not trade without its goal and rules")
+    rules, now = goal["rules"], time.time()
+    st = migrate(load(STATE, {"bank": rules["start_bank"], "bets": []}))
+    if st["runs"] and now - st["runs"][-1]["ts"] < 20 * 60 and not os.getenv("FORCE"):
+        print("ran less than 20 minutes ago, skipping")
+        return
+    settled = settle(st["bets"], now, st) + settle(st["practice"], now)
+    floor = rules["start_bank"] * rules["stop_at_fraction"]
+    if equity(st) <= floor and not st.get("stopped"):
+        st["stopped"] = f"equity ${equity(st):.2f} reached the ${floor:.2f} stop"
+    ctl = load(CONTROL, {})
+    blocked = st.get("stopped") or (ctl.get("pause") and ctl.get("why"))
+    with open("data/series.json") as f:
+        sports = {k for k, v in json.load(f)["map"].items() if v == rules["category"]}
+    run = trade(st, rules, goal["version"], sports, now, not blocked)
+    run.update(ts=int(now), settled=settled, blocked=blocked or None, goal_version=goal["version"], cash=st["bank"])
+    st["runs"] = (st["runs"] + [run])[-60:]
+    with open(STATE, "w") as f:
+        json.dump(st, f, separators=(",", ":"))
+    report(st, goal)
+    print(json.dumps(run))
 
 
 if __name__ == "__main__":

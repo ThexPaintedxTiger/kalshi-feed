@@ -1,22 +1,35 @@
-# Put at .github/workflows/paper_lab.yml in kalshi-feed. Free on a public repo.
+# Paper sports bot (pretend money only). GitHub starts timed jobs late, so it also runs after each feed run
+# and the supervisor can start it. paper_lab.py skips itself if it ran under 20 minutes ago.
 name: kalshi-paper-lab
 on:
-  schedule: [{cron: "*/30 * * * *"}]
+  schedule: [{cron: "17 * * * *"}]
+  workflow_run: {workflows: ["Kalshi feed"], types: [completed]}
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: paper-lab
+concurrency: {group: paper-lab, cancel-in-progress: false}
 jobs:
   run:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: python paper_lab.py
+      - id: trader
+        continue-on-error: true
+        env:
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+        run: python paper_lab.py
+      - env:
+          TRADER_FAILED: ${{ steps.trader.outcome == 'failure' && '1' || '0' }}
+        run: python paper_supervisor.py
       - run: |
           git config user.name "paper-lab-bot"
           git config user.email "paper-lab-bot@users.noreply.github.com"
-          git add paper_state.json scorecard.md
-          git diff --cached --quiet || git commit -m "paper lab update"
-          git pull --rebase && git push || (sleep 15 && git pull --rebase && git push)
+          for f in paper_state.json scorecard.md supervisor.md supervisor.json supervisor_log.jsonl; do [ -f "$f" ] && git add "$f"; done
+          git diff --cached --quiet || git commit -q -m "paper lab update"
+          git pull -q --rebase && git push -q || (sleep 15 && git pull -q --rebase && git push -q)
+      - if: steps.trader.outcome == 'failure'
+        run: echo "The trader crashed. See the trader step and supervisor.md." && exit 1

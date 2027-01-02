@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "goal": "Find out, with pretend money only, whether buying likely sports outcomes at 80-95 cents makes money after fees.",
+  "success": "300 settled paper bets over at least 30 days, with profit still above zero after allowing for luck.",
+  "not_the_goal": "Winning often, betting more, or reaching a dollar target. No real money until the owner approves it.",
+  "targets": {"bets": 300, "days": 30, "early_fail_bets": 100},
+  "rules": {
+    "start_bank": 10.0,
+    "stop_at_fraction": 0.5,
+    "contracts_per_bet": 1,
+    "price_min": 0.80,
+    "price_max": 0.95,
+    "hours_ahead": 24,
+    "min_minutes_left": 10,
+    "min_volume": 500,
+    "max_gap_cents": 3,
+    "max_open_per_series": 3,
+    "max_bets_per_run": 8,
+    "max_practice_per_run": 30,
+    "category": "Sports"
+  }
+}
