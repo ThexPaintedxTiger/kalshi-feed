@@ -1,12 +1,12 @@
 # Paper sports bot scorecard
-Updated 2027-01-02 11:01 UTC · pretend money only · see [supervisor.md](supervisor.md) for what it means
+Updated 2027-01-02 12:07 UTC · pretend money only · see [supervisor.md](supervisor.md) for what it means
 
-Equity **$10.00** (started $10.00, never topped up) · cash $0.07 · 11 open bets
+Equity **$10.17** (started $10.00, never topped up) · cash $0.25 · 11 open bets
 
 | | Settled | Won | Wins needed to break even | Profit | Return | Likely range |
 |---|---|---|---|---|---|---|
 | Paper bets | 0 | 0 | 0.0 | $+0.00 | - | - to - |
-| Practice (outside the $10) | 7 | 7 | 6.3 | $+0.73 | +11.6% | -27.9% to +11.6% |
+| Practice (outside the $10) | 11 | 11 | 9.9 | $+1.08 | +10.9% | -17.8% to +10.9% |
 
 ## Open bets
 | Bet | Side | Cost |
@@ -18,11 +18,12 @@ Equity **$10.00** (started $10.00, never topped up) · cash $0.07 · 11 open bet
 | Final score Brentford FC wins 3-1? | NO | $0.95 |
 | Full Game: Over 23.5 points scored | YES | $0.90 |
 | Cagliari wins by more than 1.5 goals? | NO | $0.88 |
-| Will Alexander Shevchenko win set 1 in the Ben Shelton vs Alexander Shevchenko m | NO | $0.83 |
 | Jacksonville wins by over 27.5 points? | NO | $0.96 |
 | Will Ryan Joyce win the Ross Smith vs Ryan Joyce darts match? | NO | $0.84 |
 | Final score Liverpool FC wins 3-1? | NO | $0.93 |
+| Dallas wins by over 5.5 points | NO | $0.82 |
 
 ## Last 15 settled
 | Bet | Side | Cost | Result | Profit |
 |---|---|---|---|---|
+| Will Alexander Shevchenko win set 1 in the Ben Shelton vs Alexander Shevchenko m | NO | $0.83 | NO | $+0.17 |
