@@ -1,7 +1,7 @@
 # Kalshi Paper Lab scorecard
-Updated 2027-01-02 08:06 UTC
+Updated 2027-01-02 08:09 UTC
 
-Cash **$10.00** · open bets 0 ($0.00 at risk) · equity $10.00 · start $10.00 · settled 0 · realized P/L **$+0.00**
+Cash **$2.80** · open bets 8 ($7.20 at risk) · equity $10.00 · start $10.00 · settled 0 · realized P/L **$+0.00**
 
 ## Algorithms (all series)
 | algo | bets | win % | ROI | edge/contract |
