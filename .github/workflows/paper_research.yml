@@ -1,0 +1,24 @@
+# Collects old market prices for testing paper rules (paper_history.py). Runs only when the side branch claude/paper-research is pushed.
+# The data goes to the branch paper-data as one commit, so main stays small.
+name: paper-research
+on:
+  push: {branches: [claude/paper-research]}
+permissions:
+  contents: write
+concurrency: {group: paper-research, cancel-in-progress: true}
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python -u paper_history.py
+      - env:
+          TOKEN: ${{ github.token }}
+        run: |
+          mkdir /tmp/o && cp history.jsonl.xz history_meta.json /tmp/o && cd /tmp/o && git init -q -b paper-data
+          git config user.name "paper-lab-bot" && git config user.email "paper-lab-bot@users.noreply.github.com"
+          git add . && git commit -q -m "old market prices for paper rule tests"
+          git push -q -f "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY" paper-data
