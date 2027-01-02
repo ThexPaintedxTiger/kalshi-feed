@@ -41,3 +41,11 @@ Dated, sourced observations. Facts here are verified unless marked *hypothesis*.
   fallbacks are: localhost stream → published `live.json` (≤ 2 min). There is no direct browser-to-Kalshi fallback.
 - Hourly temperature markets: rules say "as reported by Synoptic Data … Kalshi Weather Index Methodology" for a metro area
   (contract terms `CHIMETROWINDEX.pdf`). `api.synopticdata.com` needs a token (HTTP 401 without one).
+
+## 2027-01-02 — Old sports prices (from the paper-research runs)
+- `/markets` only lists markets settled after `GET /historical/cutoff` → `market_settled_ts` (2026-11-27 today, about five weeks back). Older ones are in `/historical/markets`.
+- Without a key, 8 calls a second from GitHub had 41% refused (HTTP 429). Spacing that starts at 0.3 s and adapts had 2% refused.
+- Fees: all 1,293 sports series seen have the standard taker fee (`fee_type: quadratic`, multiplier 1). 29 big-league series also charge waiting
+  (maker) orders (`quadratic_with_maker_fees`); the rest charge them nothing.
+- Cancelled matches: `result: "scalar"` with `settlement_value_dollars` (1.8% of finished sports markets). `paper_lab.settle()` pays that value.
+- Sports markets really close about 1 hour before `expected_expiration_time` (middle half: 2.0 to 0.5 hours before).

@@ -61,6 +61,67 @@ d, c = chk(hist(40, 1, 6), trader_failed=True); assert d["flags"][0]["level"] ==
 s = hist(40, 1, 6); s["stopped"] = "equity hit stop"; d, c = chk(s); assert d["status"] == "PAUSED"
 with tempfile.TemporaryDirectory() as tmp:
     os.chdir(tmp); sup.write(goal, chk(hist(40, .9, 6))[0], state(), now); assert "## The goal" in open("supervisor.md").read()
+# practice tests: scored alone, one order per game, filled only by later trades, and they can never change the main test
+import copy, json
+import paper_tests as pt
+cfg, cats = lab.load(ROOT + "/paper_tests.json", None), lab.load(ROOT + "/data/series.json", None)["map"]
+assert len({t["id"] for t in cfg["tests"]}) == len(cfg["tests"]) and all(set(t["rules"]["categories"]) <= set(cats.values()) for t in cfg["tests"])
+fights = [t["rules"]["only"] for t in cfg["tests"] if "only" in t["rules"]][0]
+assert all(bool(pt.re.search(fights, s)) == y for s, y in (("KXUFCFIGHT", 1), ("KXBOXINGMOV", 1), ("KXPREMMATCH", 0), ("KXWTTTEAMMATCH", 0)))
+base = dict(categories=["Sports"], sides=["no"], price_min=.8, price_max=.95, hours_min=4, hours_max=24, volume_min=500, gap_min_cents=1, gap_max_cents=6, wait_hours=6)
+one = lambda i, **k: dict(id=i, name=i, since="x", rule="x", old_data="x", bets=300, days=30, early_fail_bets=100, rules=dict(base, **k))
+demo = dict(z=2.24, max_new_per_run=5, maker_fee_series=["KXNFLGAME"], dropped=["x"], main_rule_on_old_games="x",
+            tests=[one("join", better_by_cents=0), one("step", better_by_cents=1, gap_min_cents=2)])
+cat = {"KXNBAGAME": "Sports", "KXNBASPREAD": "Sports", "KXNFLGAME": "Sports", "KXBTCD": "Crypto"}
+far = 10 * 3600
+scan = [mk("KXNBAGAME-27JAN02MIANOP-MIA", .10, .92, end=far), mk("KXNBASPREAD-27JAN02MIANOP-MIA4", .10, .92, end=far), mk("KXNFLGAME-27JAN02LALBOS-LAL", .10, .91, end=far),
+        mk("KXNBAGAME-27JAN02CHINYK-CHI", .10, .92, end=3600), mk("KXBTCD-27JAN02-T1", .10, .92, end=far), mk("KXNBAGAME-27JAN02AAABBB-AAA", .40, .62, end=far)]
+trades = {}   # ticker -> [(minutes after now, yes price)]
+
+
+def fake(p, **q):
+    t = q.get("tickers", q.get("market_tickers", "")).split(",")
+    if p == "/markets":
+        return {"markets": [dict(ticker=x, result="no", status="finalized") for x in t] if fake.over else []}
+    return {"markets": [dict(market_ticker=x, candlesticks=[dict(end_period_ts=(int(now) // 60 + 1 + m) * 60, price=dict(low_dollars=str(y), high_dollars=str(y)))
+                                                            for m, y in trades.get(x, [])]) for x in t]}
+
+
+with tempfile.TemporaryDirectory() as tmp:
+    os.chdir(tmp)
+    json.dump(demo, open(pt.TESTS, "w"))
+    main_st = hist(20, .9, 6); before = copy.deepcopy(main_st)
+    lab.get, fake.over = fake, False
+    r = pt.run(scan, cat, main_st, now); assert r["new"] == {"join": 2, "step": 1}, r   # two games each at most; the 1-cent gap is no use to "step"
+    o = {(x["rule"], lab.game(x["ticker"])): x for x in lab.load(pt.STATE, None)["orders"]}
+    a, b, c = o["join", "27JAN02MIANOP"], o["step", "27JAN02MIANOP"], o["join", "27JAN02LALBOS"]
+    assert (a["price"], b["price"]) == (.90, .91) and a["until"] <= now + 6 * 3600 and b["until"] <= b["close_ts"] - 3 * 3600, (a, b)
+    r = pt.run(scan, cat, main_st, now + 60); assert r["new"] == {}, r                  # never the same game twice
+    # a trade before the order, and one exactly at our price, fill nothing at the back of the line but do fill "step" at the front
+    trades = {t["ticker"]: [(-3, .30), (5, .10)] for t in scan}
+    r = pt.run(scan, cat, main_st, now + 1800); assert (r["waiting"], r["open"]) == (2, 1), r
+    trades = {t["ticker"]: [(40, .11)] if "MIANOP" in t["ticker"] else [] for t in scan}   # price trades through ours: filled; the other game never does
+    r = pt.run(scan, cat, main_st, now + 7 * 3600); assert (r["waiting"], r["open"], r["finished"]) == (0, 2, 1), r
+    fake.over = True
+    r = pt.run([], cat, main_st, now + 9 * 3600); rows = pt.log_rows()
+    assert main_st == before and sorted((x["rule"], x["result"], x["pnl"]) for x in rows) == [("join", "no", .1), ("join", "unfilled", 0), ("step", "no", .09)], rows
+    assert "| join | 0 | 0 | 1 | 1 |" in open(pt.REPORT).read() and "1 of 2" in open(pt.REPORT).read()
+    assert pt.maker_fee("KXNFLGAME-X", .9, demo) == .01 and pt.maker_fee("KXNBAGAME-X", .9, demo) == 0
+    # second look: agrees when Kalshi still says the same, shouts when the result or the fee is off, also for the main test's bets
+    good = dict(ts=now, ticker="KXNBAGAME-G-A", side="no", price=.9, cost=.91, close_ts=now, result="no", pnl=.09, settled_ts=int(now), rule=V)
+    late = now + 23 * 3600
+    a = pt.audit(dict(bets=[good, dict(good, result="yes", pnl=-.91), dict(good, cost=.95, pnl=.05)], practice=[]), rows, {}, late, demo)
+    assert a["ok"] == 3 and len(a["bad"]) == 2, a
+    d, c = chk(hist(40, 1, 6), extra=dict(ts=now, audit=a)); assert d["flags"][0]["level"] == "RED" and not c["pause"], d["flags"]
+    # a losing practice test stops itself and nothing else
+    bad = [dict(x, rule="join") for x in hist(120, .6, 10)["bets"]]
+    assert pt.status(demo["tests"][0], bad, 2.24)[1].startswith("FAILED") and pt.status(demo["tests"][1], bad, 2.24)[0]
+    sup.write(goal, chk(hist(40, .9, 6))[0], state(), now, lab.load(pt.STATE, None)); assert "## Practice tests" in open("supervisor.md").read()
+    # a broken practice file must not stop the main test from saving
+    os.mkdir("data"); json.dump({"map": cat}, open("data/series.json", "w")); json.dump(goal, open(lab.GOAL, "w")); open(pt.TESTS, "w").write("{broken")
+    lab.open_markets = lambda n, h: scan
+    lab.main(); saved = lab.load(lab.STATE, None); assert saved["runs"] and saved["practice"] + saved["bets"], saved
+os.chdir(ROOT)
 # false alarms: a rule that exactly breaks even should rarely be called a winner or a loser
 pas = los = 0
 for _ in range(400):

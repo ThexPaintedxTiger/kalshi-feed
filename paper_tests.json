@@ -1,0 +1,103 @@
+{
+ "about": "Separate practice tests: pretend money only, outside the $10 and the main 300-bet test. Never edit a running test's rules (that mixes two rules): switch it off with \"on\": false and add a new id.",
+ "z": 2.24,
+ "max_new_per_run": 60,
+ "main_rule_on_old_games": "This same rule on 12,677 old games (late November to January 2) returned -1.9% after fees, likely range -2.6% to -1.2%. Replaying 300-bet tests on those games, about 1 in 1,000 passed and 7 in 10 hit the $5 stop first.",
+ "tests": [
+  {
+   "id": "wait-no-6h-1",
+   "name": "Wait for a better price",
+   "since": "2027-01-02",
+   "bets": 1000,
+   "days": 30,
+   "early_fail_bets": 200,
+   "rule": "Bet NO when NO costs 80-95 cents, 9 to 24 hours before the game is due to end, any sport. Do not pay the asking price: offer the best current bid and wait up to 6 hours. Not filled, no bet.",
+   "old_data": "+1.7% on older games (916 bets), then +3.8% on 331 bets from games it had not seen; both together +2.2%, likely range +0.2% to +4.1%. Promising, not proven: about 1,000 rules were tried to find it.",
+   "rules": {
+    "categories": [
+     "Sports"
+    ],
+    "sides": [
+     "no"
+    ],
+    "price_min": 0.8,
+    "price_max": 0.95,
+    "hours_min": 9,
+    "hours_max": 24,
+    "volume_min": 500,
+    "gap_min_cents": 1,
+    "gap_max_cents": 6,
+    "better_by_cents": 0,
+    "wait_hours": 6
+   }
+  },
+  {
+   "id": "fights-1",
+   "name": "Fight favorites, one cent better",
+   "since": "2027-01-02",
+   "bets": 300,
+   "days": 30,
+   "early_fail_bets": 100,
+   "rule": "UFC, MMA and boxing only: back the 80-95 cent side, 4 to 24 hours before the scheduled end. Offer one cent more than the best bid and wait until about the start.",
+   "old_data": "+5.8% on older fights (108 bets), then +7.5% on 27 bets it had not seen. The second sample is tiny, so this is a long shot.",
+   "rules": {
+    "categories": [
+     "Sports"
+    ],
+    "only": "^KX(BOXING|UFC|MMA)",
+    "sides": [
+     "yes",
+     "no"
+    ],
+    "price_min": 0.8,
+    "price_max": 0.95,
+    "hours_min": 4,
+    "hours_max": 24,
+    "volume_min": 500,
+    "gap_min_cents": 2,
+    "gap_max_cents": 6,
+    "better_by_cents": 1,
+    "wait_hours": 24
+   }
+  }
+ ],
+ "dropped": [
+  "Paying the asking price for favorites, sports: every price band from 50 to 99 cents lost 1% to 5% after fees. None of 340 league, side and timing slices stood out.",
+  "Paying the asking price for favorites (80-95 cents, 30 minutes before the end): crypto -3.3% on 1,462 events, weather -2.0% on 1,006.",
+  "Waiting for a better price in crypto (-4.7%, 181 bets) and weather (between -3% and +2%, no clear gain).",
+  "Exact-score NO bets, one cent better: +3.1% on older games, -5.4% on unseen ones.",
+  "NO at 90-98 cents, one cent better: +1.0% on older games, -1.3% on unseen ones.",
+  "\"Cricket\": my group wrongly mixed in Saudi soccer and German basketball, so the result means nothing."
+ ],
+ "maker_fee_series": [
+  "KXATPMATCH",
+  "KXBUNDESLIGAGAME",
+  "KXEPLGAME",
+  "KXF1RACE",
+  "KXF1RACEPODIUM",
+  "KXLALIGAGAME",
+  "KXLIGUE1GAME",
+  "KXNBAGAME",
+  "KXNBASPREAD",
+  "KXNBATOTAL",
+  "KXNCAAFACC",
+  "KXNCAAFB10",
+  "KXNCAAFB12",
+  "KXNCAAFGAME",
+  "KXNCAAFSEC",
+  "KXNCAAFSPREAD",
+  "KXNCAAFTOTAL",
+  "KXNCAAMBGAME",
+  "KXNCAAMBSPREAD",
+  "KXNCAAMBTOTAL",
+  "KXNFLFIRSTTD",
+  "KXNFLGAME",
+  "KXNFLSPREAD",
+  "KXNFLTOTAL",
+  "KXNHLGAME",
+  "KXPGATOUR",
+  "KXSERIEAGAME",
+  "KXUCLGAME",
+  "KXWTAMATCH"
+ ]
+}

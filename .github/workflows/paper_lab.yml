@@ -28,7 +28,7 @@ jobs:
       - run: |
           git config user.name "paper-lab-bot"
           git config user.email "paper-lab-bot@users.noreply.github.com"
-          for f in paper_state.json scorecard.md supervisor.md supervisor.json supervisor_log.jsonl; do [ -f "$f" ] && git add "$f"; done
+          for f in paper_state.json scorecard.md supervisor.md supervisor.json supervisor_log.jsonl paper_tests_state.json paper_tests_log.jsonl paper_tests.md; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet || git commit -q -m "paper lab update"
           git pull -q --rebase && git push -q || (sleep 15 && git pull -q --rebase && git push -q)
       - if: steps.trader.outcome == 'failure'

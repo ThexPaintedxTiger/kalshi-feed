@@ -49,6 +49,7 @@ is money: ask). How decisions are made dependably:
 | `llm.mjs`, `agent.mjs`, `agentjobs.mjs`, `rag.mjs` | LLM interface + cap, LLM jobs, hourly LLM jobs, retrieval memory. |
 | `paper.mjs`, `maker.mjs` | Taker paper portfolios; maker (resting order) paper portfolio. |
 | `score.mjs`, `progress.mjs`, `status.mjs`, `dashboard.mjs` | Scorecard, health/trend, watchdog + plain-English status, `site/app.json`. |
+| `paper_lab.py`, `paper_supervisor.py`, `paper_tests.py`, `paper_research.py` | Paper sports bot (pretend $10), its supervisor, separate practice tests, rule tests on old games. Start with `supervisor.md`. |
 | `publish.mjs` | `main` = code + logs; `site` = one force-pushed commit of derived files (GitHub Pages). |
 | `dashboard.html`, `manifest.webmanifest`, `sw.js`, `icon.svg` | The dashboard (PWA). |
 | `mcp/server.mjs` | Read-only MCP server (12 tools). |

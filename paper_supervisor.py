@@ -9,6 +9,7 @@ Writes supervisor.md (plain English), supervisor.json (pause switch) and supervi
 """
 import collections, glob, json, os, time, urllib.request
 import paper_lab as lab
+import paper_tests as tests
 
 LOG, REPORT = "supervisor_log.jsonl", "supervisor.md"
 H = 3600
@@ -48,7 +49,7 @@ def restart_trader():
         return False
 
 
-def check(goal, st, ctl, now, trader_failed=False, restart=restart_trader, feed=None):
+def check(goal, st, ctl, now, trader_failed=False, restart=restart_trader, feed=None, extra=None):
     """Pure decision step. Returns (report data, new control file)."""
     rules, tgt, v = goal["rules"], goal["targets"], goal["version"]
     flags, fixes, pause = [], [], []
@@ -75,6 +76,11 @@ def check(goal, st, ctl, now, trader_failed=False, restart=restart_trader, feed=
     if now - fts > 12 * H:
         flag("YELLOW", f"The Kalshi data feed last updated {ago(fts, now)}", "the cloud timer is late and the computer's daemon looks off",
              "the paper bot gets its own prices, so it keeps working; run start.cmd on the computer for fresh feed data")
+
+    if extra and last and last["ts"] - extra.get("ts", 0) > H:   # information only: practice tests never pause the main test
+        flag("YELLOW", "The practice tests did not update on the last run", "they crashed or were skipped", "the main test is not affected; they retry next run")
+    if extra and extra.get("audit", {}).get("bad"):
+        flag("RED", "A settled bet did not match on its second look", ", ".join(b["ticker"] for b in extra["audit"]["bad"][:5]), "ask Claude to look before trusting the results")
 
     # 2. Is it obeying the rules?
     mine = [b for b in st["bets"] if b["rule"] == v]
@@ -158,11 +164,11 @@ def check(goal, st, ctl, now, trader_failed=False, restart=restart_trader, feed=
                 eta=eta, last=last, feed=fts, need=need, age=age), new
 
 
-def write(goal, d, st, now):
+def write(goal, d, st, now, extra=None):
     t, pct = goal["targets"], lambda x: "-" if x is None else f"{x:+.1%}"
     b, p = d["bets"], d["practice"]
     bar = lambda x, n: "█" * round(10 * min(x / n, 1)) + "░" * (10 - round(10 * min(x / n, 1)))
-    v = goal["version"]
+    v, cfg = goal["version"], lab.load(tests.TESTS, None)
     saw = d["last"] and d["last"].get("goal_version") == v
     L = [f"# Supervisor report\nChecked {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime(now))} · pretend money only\n",
          f"## {d['status']}\n{d['say']}\n",
@@ -174,6 +180,7 @@ def write(goal, d, st, now):
          f"| Return after fees | {pct(b['roi'])} | likely range above 0% | {pct(b['lo'])} to {pct(b['hi'])} |",
          f"| Pretend money | ${d['eq']:.2f} | stops at ${goal['rules']['start_bank'] * goal['rules']['stop_at_fraction']:.2f} | {d['open']} bets open |",
          "\n" + (f"At this pace: about **{d['eta']:.0f} more days**.\n" if d["eta"] is not None else "Too early to estimate a finish date.\n"),
+         *([f"What old games say: {cfg['main_rule_on_old_games']}\n"] if cfg else []),
          "## The team\n| Bot | Job | On the same goal? | Last seen |\n|---|---|---|---|",
          f"| Trader | places paper bets from the $10 | {'yes' if saw else 'not yet'} | {ago(d['last'] and d['last']['ts'], now)} |",
          f"| Practice tester | same rule, outside the $10: {p['n']} settled, {pct(p['roi'])} | {'yes' if saw else 'not yet'} | {ago(d['last'] and d['last']['ts'], now)} |",
@@ -182,6 +189,10 @@ def write(goal, d, st, now):
          "| Old Paper Desk (crypto) | retired: it lost $24.43 in pretend money | no | off |",
          "\n## Flags"]
     L += [f"- **{f['level']}: {f['what']}.** Why: {f['why']}. Fix: {f['fix']}." for f in d["flags"]] or ["- None."]
+    if cfg and extra:
+        L += ["\n## Practice tests (separate, never touch the $10)"] + tests.table(cfg, extra, tests.log_rows()) + ["\nDetails: [paper_tests.md](paper_tests.md)"]
+    if extra and "audit" in extra:
+        L += ["\n## Were bets settled correctly?", tests.audit_line(extra["audit"])]
     L += ["\n## Fixed this check"] + ([f"- {x}" for x in d["fixes"]] or ["- Nothing needed fixing."])
     if d["last"] and d["last"]["skipped"]:
         L += ["\n## Why the last run skipped bets", ", ".join(f"{k}: {n}" for k, n in sorted(d["last"]["skipped"].items(), key=lambda x: -x[1])) + "."]
@@ -194,8 +205,9 @@ def main():
     if not goal:
         raise SystemExit("paper_goal.json is missing")
     st, ctl = lab.migrate(lab.load(lab.STATE, {"bank": goal["rules"]["start_bank"], "bets": []})), lab.load(lab.CONTROL, {})
-    d, new = check(goal, st, ctl, now, trader_failed=os.getenv("TRADER_FAILED") == "1")
-    write(goal, d, st, now)
+    extra = lab.load(tests.STATE, None)
+    d, new = check(goal, st, ctl, now, trader_failed=os.getenv("TRADER_FAILED") == "1", extra=extra)
+    write(goal, d, st, now, extra)
     with open(lab.CONTROL, "w") as f:
         json.dump(new, f, indent=1)
     names = [f["what"] for f in d["flags"]]

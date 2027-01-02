@@ -171,3 +171,19 @@ What we changed because the data (or a mistake) taught us something. Newest firs
   The 80-95¢ sports rule is a **hypothesis, not an edge** (about +2.5% over 283 markets, within luck). Timed jobs start hours late on GitHub,
   so the trader also runs after each feed run and the supervisor restarts it. Tests: `python3 tests/paper_bot_test.py`.
   Undo: disable the `kalshi-paper-lab` and `kalshi-paper-supervisor` workflows.
+- 2027-01-02 (**paper rules tested on old games; two practice tests added; main test untouched**; owner: paper-only pushes need no asking, any category
+  may be practiced, the $10 stays on sports). New, all free to run: `paper_history.py` + workflow `paper-research` (collects finished markets
+  with hourly prices into the branch `paper-data`), `paper_research.py` (scores rules, one result per game), `paper_tests.py` + `paper_tests.json`
+  (separate practice tests, run after the main test is saved), and a second look at every settled bet 12+ hours later (`audit()`).
+  Data: 191,760 finished markets, mostly Nov 27 to Jan 2. About 1,000 variants were tried on games before Dec 18. Five were fixed in
+  `paper_shortlist.json` (commit f5af82b) before the later games were opened, once. Bar set beforehand: proven = one-sided p < 0.01 on unseen games;
+  practice test = made money again on unseen games; else dropped.
+  **Main rule (pay the ask, 80-95¢): −1.90% ± 0.69% over 12,677 games** (older −2.20%, unseen −1.07%). Replayed 300-bet tests: 0.1% pass, 69% hit
+  the $5 stop first. No "pay the ask" rule beat its costs in 340 league, side and timing slices: prices are fair to about half a cent, the ask
+  plus the fee cost about two. So the kept rules wait at their own price instead (most sports series charge waiting orders nothing).
+  Unseen results: wait-no-6h +3.77% ± 3.73% (331 bets), kept; fights +7.5% ± 9.2% (27), kept as a long shot; exact score −5.4% (28) and
+  NO 90-98¢ one cent better −1.3% (432), dropped. **None met the bar for proven.** Crypto and weather: paying the ask −3.3% (1,462 events) and −2.0%
+  (1,006); waiting −4.7% (181) and about zero; nothing worth a practice test.
+  Mistakes: the "cricket" group matched Saudi soccer (`IPL`) and German basketball (`BBL`), so that result is void: print a group's series before
+  using it. The first collector run wasted two hours (every crypto market, calls too fast, 41% refused, then a crash at the end).
+  Undo: `"on": false` for a test in `paper_tests.json`, or remove the last `try` block in `paper_lab.main()`.

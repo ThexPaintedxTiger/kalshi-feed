@@ -1,22 +1,21 @@
-# Collects old market prices for testing paper rules (paper_history.py). Runs only when the side branch claude/paper-research is pushed.
-# The data goes to the branch paper-data as one commit, so main stays small.
+# Collects old market prices for testing paper rules (paper_history.py, about an hour, free). Start it by hand: Actions > paper-research > Run.
+# The data goes to the branch paper-data as one commit, so main stays small. Score rules with paper_research.py.
 name: paper-research
 on:
-  push: {branches: [claude/paper-research]}
+  workflow_dispatch:
 permissions:
   contents: write
 concurrency: {group: paper-research, cancel-in-progress: true}
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 170
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: git fetch -q origin paper-data && for f in history.jsonl.xz history_meta.json; do git show FETCH_HEAD:$f > $f; done
-      - env: {MODE: fills}
-        run: python -u paper_history.py
+      - run: python -u paper_history.py
+      - run: MODE=fills python -u paper_history.py
       - env:
           TOKEN: ${{ github.token }}
         run: |

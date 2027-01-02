@@ -12,6 +12,7 @@ import calendar, collections, json, math, os, random, re, time, urllib.error, ur
 
 API = "https://api.elections.kalshi.com/trade-api/v2"
 GOAL, STATE, CONTROL, SCORE = "paper_goal.json", "paper_state.json", "supervisor.json", "scorecard.md"
+SCAN = []  # the last scan, shared with paper_tests.py so Kalshi is only asked once
 
 
 def load(path, default):
@@ -47,6 +48,7 @@ def open_markets(now, hours):
         cursor = d.get("cursor")
         if not cursor:
             break
+    SCAN[:] = out
     return out
 
 
@@ -225,7 +227,8 @@ def main():
     ctl = load(CONTROL, {})
     blocked = st.get("stopped") or (ctl.get("pause") and ctl.get("why"))
     with open("data/series.json") as f:
-        sports = {k for k, v in json.load(f)["map"].items() if v == rules["category"]}
+        cats = json.load(f)["map"]
+    sports = {k for k, v in cats.items() if v == rules["category"]}
     run = trade(st, rules, goal["version"], sports, now, not blocked)
     run.update(ts=int(now), settled=settled, blocked=blocked or None, goal_version=goal["version"], cash=st["bank"])
     st["runs"] = (st["runs"] + [run])[-60:]
@@ -233,6 +236,11 @@ def main():
         json.dump(st, f, separators=(",", ":"))
     report(st, goal)
     print(json.dumps(run))
+    try:  # separate practice tests: everything above is already saved, and a crash here must never touch the main test
+        import paper_tests
+        print("practice tests:", json.dumps(paper_tests.run(SCAN, cats, st, time.time())))
+    except Exception as e:
+        print("practice tests crashed (main test is fine):", repr(e))
 
 
 if __name__ == "__main__":
